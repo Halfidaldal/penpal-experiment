@@ -1,0 +1,148 @@
+# PENPAL-RECEPTION configuration: the round-2 reception task's stimulus pipeline.
+# Every step reads this file; scripts/ are thin drivers, logic lives in src/.
+# Everything is seeded. Nothing in data/stimuli/<version>/ is edited by hand.
+
+version: v1
+
+paths:
+  emnlp_data: ../penpal-emnlp/data          # EMNLP filtered interim CSVs (eligibility, spell-corrected text)
+  firestore_raw: data/raw/firestore         # step 01 output (raw text exactly as the model saw it)
+  interim: data/interim
+  stimuli: data/stimuli                     # data/stimuli/<version>/{client,analysis,private}
+  app_targets:                              # step 09 copies client/ to <app>/public/reception/<version>/
+    - ../PENPAL_experiment/wt/reception-ha
+    - ../PENPAL_experiment/wt/reception-hh
+
+firestore:
+  project: the-never-ending-story-a7b5f
+  collections:
+    ha_stories: stories_TEXT
+    ha_turns: story_data_TEXT
+    hh_sessions: sessions_TEXT              # turns live in the `turns` subcollection
+
+# ---------------------------------------------------------------------------
+# A1: corpus
+# ---------------------------------------------------------------------------
+corpus:
+  # HA stories that began before Cloud Run revision never-ending-story-00079
+  # (2025-10-21 14:43 UTC) ran other models (Claude 3.5 Haiku, gpt-4o-mini
+  # model names, older slot-4 models) and other hyperparameters. These are the
+  # 5 stories with 47-64-word AI turns; both rules are applied and logged.
+  ha_min_story_start_utc: "2025-10-21T14:43:00Z"
+  ha_max_ai_turn_words: 46
+  # A slot-2/3/4 story with an OpenAI conversation id has an inconsistent
+  # llm_type (one such story in the EMNLP set); excluded.
+  drop_llm_type_conversation_mismatch: true
+  baseline_text: "This is the story of"
+
+# llm_type -> the model and transport the live HA app actually used.
+# Source: Cloud Run audit log (DeleteService of never-ending-story, 2026-05-26)
+# plus server/config/models.ts on Co-narratives main.
+models:
+  "1":
+    id: gpt-4o
+    # Live: models.ts read MODEL1_MODEL_NAME (unset) -> default 'gpt-4o'.
+    # The alias's snapshot in Oct 2025-Mar 2026 is unrecorded; every sample
+    # records the snapshot the API reports (response.model).
+    model_name: gpt-4o
+    provider: openai
+    transport: openai_conversation          # threaded Responses API, seeded history
+    env_key: OPENAI_API_KEY
+  "2":
+    id: claude-sonnet-4-5-20250929
+    model_name: claude-sonnet-4-5-20250929
+    provider: openai_compat
+    base_url: https://api.anthropic.com/v1/  # same as live MODEL2_BASE_URL
+    transport: chat_compat
+    env_key: ANTHROPIC_API_KEY
+  "3":
+    id: llama-3.3-70b
+    model_name: meta-llama/Llama-3.3-70B-Instruct
+    provider: openai_compat
+    base_url: https://router.huggingface.co/v1
+    transport: chat_compat
+    env_key: HF_API_KEY
+  "4":
+    id: qwen-2.5-72b
+    # Live: HF router, Qwen/Qwen2.5-72B-Instruct. HF no longer serves it;
+    # OpenRouter, as in the cross-model simulation. Transport difference logged.
+    model_name: qwen/qwen-2.5-72b-instruct
+    provider: openai_compat
+    base_url: https://openrouter.ai/api/v1
+    transport: chat_compat
+    env_key: OPENROUTER_API_KEY
+    live_differs: "live used HF router Qwen/Qwen2.5-72B-Instruct"
+
+# ---------------------------------------------------------------------------
+# A2/A3: targets and what readers see
+# ---------------------------------------------------------------------------
+targets:
+  seed: 20261003
+  turn_min: 7          # 1-based index across both authors (20 turns per story)
+  turn_max: 14
+  max_per_story: 2
+  n_type_a_hh: 60
+  n_type_a_ha: 60
+  n_type_b: 60         # stratified over the four HA models
+  window_turns: 3      # turns shown before the target, joined as plain prose
+  # Type A counterfactual model per target, balanced over these llm_type keys.
+  # DECISION PENDING: "1" here means gpt-4o (what HA participants wrote with).
+  # Swap in a gpt-4.1 entry if Type A should match the AA condition instead.
+  type_a_models: ["1", "2", "3", "4"]
+
+# ---------------------------------------------------------------------------
+# A4: resampling
+# ---------------------------------------------------------------------------
+generation:
+  n_samples: 15
+  # Human turns are shorter than typical AI output (normalised ~138 vs ~170
+  # chars), so at 15 samples only ~half of Type A targets would keep >= 5
+  # samples inside the fixed +/-15% caliper (estimate from real HA AI turn
+  # lengths, 2026-10-03). Drawing more samples keeps the caliper unchanged.
+  n_samples_by_type: {A_HH: 30, A_HA: 30, B: 15}
+  temperature: 1.0
+  max_tokens: 35
+  char_limit: 12000    # trimMessagesToCharLimit in server/utils/messages.ts
+  max_retries: 5
+  echo_cosine_threshold: 0.85
+  # Live quirk reproduced for Type B on slots 2-4: the client sends history
+  # that already ends with the current user turn and the server appends
+  # userInput again, so the model saw that turn twice in a row.
+  replicate_duplicate_user_turn: true
+
+qc:  # meta-language patterns are fixed in normalize.py
+  refusal_patterns: ["I can't", "I cannot", "I'm sorry", "As an AI", "I won't"]
+
+
+# ---------------------------------------------------------------------------
+# A5/A6: normalisation and option sets
+# ---------------------------------------------------------------------------
+normalize:
+  wordlist_lang: en
+  ellipsis: " …"
+
+optionsets:
+  seed: 7
+  length_caliper: 0.15          # fixed before generation; never tuned afterwards
+  max_pair_cosine: 0.90
+  embedding_model: Kingsoft-LLM/QZhou-Embedding   # as in penpal-emnlp; fallback below
+  embedding_fallback: sentence-transformers/all-mpnet-base-v2
+  n_main_samples: 3             # set size 4 = real + 3; set size 2 = real + the first
+  n_secondary_samples: 2
+  min_accepted_samples: 5
+  decoy_position_window: 2      # decoy turn index within +/- this of the target's
+  decoy_length_caliper: 0.15
+
+# ---------------------------------------------------------------------------
+# A8: lists
+# ---------------------------------------------------------------------------
+lists:
+  seed: 11
+  n_lists: 240
+  blocks_per_list: 10
+  type_a_hh_per_list: 3
+  type_a_ha_per_list: 3
+  type_b_per_list: 4
+  size2_per_list: 5
+  decoy_blocks_per_list: 2
+  max_restarts: 500

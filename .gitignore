@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/raw/
+data/interim/
+# Frozen stimulus sets ARE committed (data/stimuli/vN/), except private salts.
+data/stimuli/*/private/
+.pytest_cache/
+.DS_Store
+data/stimuli/dev/

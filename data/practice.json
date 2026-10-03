@@ -1,0 +1,17 @@
+{
+ "_note": "Practice block (not analysed): one easy pair, a coherent continuation vs an off-topic one. Written for this task, not taken from the corpus. Shown first in every list.",
+ "block_id": "practice",
+ "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+ "full": "",
+ "trials": [
+  {
+   "trial_id": "practice-1",
+   "role": "practice",
+   "target_id": null,
+   "options": [
+    {"stim_id": "practice-coherent", "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"},
+    {"stim_id": "practice-offtopic", "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"}
+   ]
+  }
+ ]
+}
