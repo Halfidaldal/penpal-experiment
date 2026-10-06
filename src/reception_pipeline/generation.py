@@ -166,46 +166,117 @@ class Caller:
         return {"raw_text": raw, "finish_reason": finish, "resolved_model": resolved, **post}
 
 
+# Transient failures worth retrying with backoff. "conversation with id" covers
+# OpenAI occasionally answering 404 for a Conversation created a moment earlier.
+TRANSIENT = ("429", "rate", "timeout", "timed out", "overloaded", "503", "502", "500",
+             "connection", "conversation with id")
+
+
 def _with_retry(fn, max_retries: int):
     for attempt in range(max_retries):
         try:
             return fn()
         except Exception as e:  # noqa: BLE001
             msg = str(e).lower()
-            transient = any(s in msg for s in ("429", "rate", "timeout", "overloaded", "503", "502", "500"))
+            transient = any(s in msg for s in TRANSIENT)
             if not transient or attempt == max_retries - 1:
                 raise
             time.sleep(2 * (2 ** attempt) + random.random())
 
 
+def repair_tail(path: Path) -> int:
+    """
+    Drop a half-written last line left by a killed run (no trailing newline),
+    so the next append starts on a clean line. Returns bytes removed.
+    """
+    if not path.exists() or path.stat().st_size == 0:
+        return 0
+    data = path.read_bytes()
+    if data.endswith(b"\n"):
+        return 0
+    cut = data.rfind(b"\n") + 1
+    path.write_bytes(data[:cut])
+    return len(data) - cut
+
+
+def read_checkpoint(path: Path) -> Dict[str, object]:
+    """Completed (target_id, sample_idx) keys plus counts; unparseable lines are skipped."""
+    done, errors, bad = set(), 0, 0
+    if path.exists():
+        for line in open(path):
+            try:
+                rec = json.loads(line)
+            except json.JSONDecodeError:
+                bad += 1
+                continue
+            if rec.get("error"):
+                errors += 1
+            else:
+                done.add((rec["target_id"], rec["sample_idx"]))
+    return {"done": done, "errors": errors, "bad_lines": bad}
+
+
 def done_keys(path: Path) -> set:
-    if not path.exists():
-        return set()
-    keys = set()
-    for line in open(path):
-        rec = json.loads(line)
-        if not rec.get("error"):
-            keys.add((rec["target_id"], rec["sample_idx"]))
-    return keys
+    return read_checkpoint(path)["done"]
+
+
+def planned(requests: List[Request], cfg: Dict) -> List[tuple]:
+    """Every (request, sample_idx) the run should produce."""
+    by_type = cfg["generation"].get("n_samples_by_type", {})
+    return [(r, i) for r in requests for i in range(by_type.get(r.target_type, cfg["generation"]["n_samples"]))]
+
+
+def status(requests: List[Request], cfg: Dict, out_path: Path) -> Dict[str, object]:
+    """Progress of a (possibly running) generation, from the checkpoint alone."""
+    ck = read_checkpoint(out_path)
+    plan = planned(requests, cfg)
+    by_model: Dict[str, List[int]] = {}
+    for r, i in plan:
+        d = by_model.setdefault(r.model_id, [0, 0])
+        d[1] += 1
+        d[0] += (r.target_id, i) in ck["done"]
+    n_done = sum(v[0] for v in by_model.values())
+    return {"done": n_done, "total": len(plan), "pct": round(100 * n_done / max(1, len(plan)), 1),
+            "errors_logged": ck["errors"], "bad_lines": ck["bad_lines"],
+            "by_model": {m: f"{d}/{t}" for m, (d, t) in sorted(by_model.items())}}
 
 
 def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = False) -> Dict[str, int]:
-    """Draw n_samples per request, appending to out_path. mock=True fabricates text (pipeline tests only)."""
-    by_type = cfg["generation"].get("n_samples_by_type", {})
+    """
+    Draw the planned samples, appending each one to out_path as soon as it
+    arrives, so an interrupted run loses at most the sample in flight.
+    Re-running resumes: completed samples are skipped, failed ones retried.
+    mock=True fabricates text (pipeline tests only).
+    """
+    from tqdm import tqdm
+
+    requests = list(requests)
+    removed = repair_tail(out_path)
+    if removed:
+        print(f"  repaired checkpoint: dropped a half-written last line ({removed} bytes)")
     have = done_keys(out_path)
     caller = None if mock else Caller(cfg)
+    todo = []
     stats = {"written": 0, "skipped_done": 0, "skipped_no_key": 0, "errors": 0}
+    for req, i in planned(requests, cfg):
+        if (req.target_id, i) in have:
+            stats["skipped_done"] += 1
+        elif caller is not None and not caller.available(req.gen_llm_type):
+            stats["skipped_no_key"] += 1
+        else:
+            todo.append((req, i))
+    total = stats["skipped_done"] + len(todo) + stats["skipped_no_key"]
+    if stats["skipped_done"]:
+        print(f"  resuming: {stats['skipped_done']}/{total} samples already saved, {len(todo)} to go")
+    if stats["skipped_no_key"]:
+        print(f"  skipping {stats['skipped_no_key']} samples whose model has no API key in .env")
+
     rng = random.Random(0)
-    with open(out_path, "a") as f:
-        for req in requests:
-            n = by_type.get(req.target_type, cfg["generation"]["n_samples"])
-            if caller is not None and not caller.available(req.gen_llm_type):
-                stats["skipped_no_key"] += n
-                continue
-            for i in range(n):
-                if (req.target_id, i) in have:
-                    stats["skipped_done"] += 1
-                    continue
+    bar = tqdm(total=total, initial=stats["skipped_done"], unit="sample", dynamic_ncols=True, smoothing=0.05)
+    try:
+        with open(out_path, "a") as f:
+            for req, i in todo:
+                bar.set_postfix_str(f"{req.model_id} {req.target_id} errors={stats['errors']}", refresh=False)
                 rec = {"target_id": req.target_id, "sample_idx": i, "model_id": req.model_id,
                        "transport": req.transport, "payload_hash": req.payload_hash(),
                        "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "mock": mock}
@@ -228,4 +299,8 @@ def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = Fal
                     stats["errors"] += 1
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 f.flush()
+                os.fsync(f.fileno())
+                bar.update(1)
+    finally:
+        bar.close()
     return stats

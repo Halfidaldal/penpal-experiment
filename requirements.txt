@@ -4,6 +4,7 @@ pyyaml>=6
 numpy>=1.26
 openai>=1.99     # Responses + Conversations APIs
 python-dotenv>=1.0
+tqdm>=4.66
 wordfreq>=3.1
 requests>=2.32
 pytest>=8
