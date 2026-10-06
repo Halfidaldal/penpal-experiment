@@ -10,8 +10,8 @@ paths:
   interim: data/interim
   stimuli: data/stimuli                     # data/stimuli/<version>/{client,analysis,private}
   app_targets:                              # step 09 copies client/ to <app>/public/reception/<version>/
-    - ../PENPAL_experiment/wt/reception-ha
-    - ../PENPAL_experiment/wt/reception-hh
+    - ../PENPAL_experiment/humanhuman/human-ai      # Co-narratives checkout (monorepo)
+    - ../PENPAL_experiment/humanhuman/human-human
 
 firestore:
   project: the-never-ending-story-a7b5f

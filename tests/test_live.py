@@ -10,7 +10,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from reception_pipeline import live  # noqa: E402
 
-APP = Path(__file__).resolve().parents[2] / "PENPAL_experiment" / "wt" / "reception-ha"
+APP = Path(__file__).resolve().parents[2] / "PENPAL_experiment" / "humanhuman" / "human-ai"
 
 
 def test_system_prompt_is_trimmed_like_server():

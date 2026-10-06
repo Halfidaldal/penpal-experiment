@@ -6,8 +6,8 @@ is the turn that was actually written; the others are fresh samples from the
 same models under the same settings. Used by the Decision Making exam (Luce /
 choice noise) and the PenPal paper (production vs reception).
 
-The app side lives in Co-narratives (`src/reception/` on `main` = HA and
-`human-human-experiment` = HH).
+The app side lives in Co-narratives (`human-ai/src/reception/` and
+`human-human/src/reception/`, one branch).
 
 ## Steps
 
