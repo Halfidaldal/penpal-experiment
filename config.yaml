@@ -12,6 +12,7 @@ paths:
   app_targets:                              # step 09 copies client/ to <app>/public/reception/<version>/
     - ../PENPAL_experiment/humanhuman/human-ai      # Co-narratives checkout (monorepo)
     - ../PENPAL_experiment/humanhuman/human-human
+    - ../PENPAL_experiment/humanhuman/reception-standalone
 
 firestore:
   project: the-never-ending-story-a7b5f
