@@ -148,8 +148,12 @@ def correct_human_turns(turns: pd.DataFrame, cfg: Dict, checkpoint: Path, worker
     with open(checkpoint, "a") as f:
         def work(job):
             sid, idx, ctx, raw, emnlp = job
-            out = corrector(ctx, raw)
-            res = enforce(raw, out, gcfg)
+            try:
+                out = corrector(ctx, raw)
+                res = enforce(raw, out, gcfg)
+            except Exception as e:  # noqa: BLE001  (e.g. malformed JSON after retries)
+                out = None
+                res = {"text": None, "status": "llm_error", "notes": [type(e).__name__]}
             final = res["text"] if res["text"] is not None else " ".join(emnlp.split())
             rec = {"story_id": sid, "turn_index": idx, "original": raw, "emnlp": emnlp, "llm": out,
                    "final": final, "status": res["status"], "similarity": res.get("similarity"),
