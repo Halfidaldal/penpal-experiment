@@ -124,12 +124,21 @@ def build_hh(cfg: Dict, emnlp: Path, raw: Path) -> Tuple[pd.DataFrame, pd.DataFr
     for cid, g in csv.sort_values(["conversation_id", "interaction_count"]).groupby("conversation_id", sort=False):
         g = g.reset_index(drop=True)
         starter_slot = g.starter.iloc[0]
-        order = [starter_slot, "author_2" if starter_slot == "author_1" else "author_1"]
         fs_texts = set(fs[fs.session_id == cid].text.astype(str)) if len(fs) else set()
         idx = 0
         for _, r in g.iterrows():
-            for slot in order:
-                raw_text = r[f"{slot}_raw"]
+            # In EMNLP interaction_level_stories_filtered:
+            # author_1_raw is always Turn 1 of the exchange (written by respondent_id_u1).
+            # author_2_raw is always Turn 2 of the exchange (written by respondent_id_u2).
+            # When starter == 'author_2', randomize_author_assignment swapped the display
+            # text columns (author_2 holds Turn 1 display text, author_1 holds Turn 2).
+            disp1 = r.author_2 if starter_slot == "author_2" else r.author_1
+            disp2 = r.author_1 if starter_slot == "author_2" else r.author_2
+            exchanges = [
+                ("author_1", r.author_1_raw, disp1, r.respondent_id_u1),
+                ("author_2", r.author_2_raw, disp2, r.respondent_id_u2),
+            ]
+            for seat, raw_text, disp_text, resp_id in exchanges:
                 if not isinstance(raw_text, str) or not raw_text.strip():
                     continue
                 if fs_texts and raw_text not in fs_texts:
@@ -137,10 +146,10 @@ def build_hh(cfg: Dict, emnlp: Path, raw: Path) -> Tuple[pd.DataFrame, pd.DataFr
                 idx += 1
                 turns.append(dict(
                     story_id=cid, platform="hh", turn_index=idx, interaction_count=int(r.interaction_count),
-                    author_type="human", seat=slot,
-                    respondent_id=r[f"respondent_id_u{slot[-1]}"],
+                    author_type="human", seat=seat,
+                    respondent_id=resp_id,
                     text_raw=raw_text, live_user=None,
-                    text_display=r[slot] if isinstance(r[slot], str) else raw_text,
+                    text_display=disp_text if isinstance(disp_text, str) else raw_text,
                     llm_type=None, resimulated=False,
                 ))
         reasons = ["text_qc_flagged"] if cid in flagged else []

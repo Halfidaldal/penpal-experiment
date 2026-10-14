@@ -147,13 +147,6 @@ def client_list(list_spec: Dict, sets_df: pd.DataFrame, targets: pd.DataFrame, s
         main_ids = [s.real_stim] + list(s.main_samples[: (1 if b["set_size"] == 2 else 3)])
         trials = [{"trial_id": f"{code}-m", "role": "main", "target_id": code,
                    "options": [{"stim_id": x, "text": text[x]} for x in main_ids]}]
-        if b["decoy"]:
-            pair = [s.decoy_stim, s.secondary_samples[0]]
-            trials.append({"trial_id": f"{code}-d", "role": "decoy", "target_id": code,
-                           "options": [{"stim_id": x, "text": text[x]} for x in pair]})
-        else:
-            trials.append({"trial_id": f"{code}-s", "role": "secondary", "target_id": code,
-                           "options": [{"stim_id": x, "text": text[x]} for x in s.secondary_samples]})
         blocks.append({"block_id": code, "window": tg.window_text + " …",
                        "full": tg.full_prefix_text + " …", "trials": trials})
     return {"schema": 1, "stimulus_version": version, "list_id": list_spec["list_id"],

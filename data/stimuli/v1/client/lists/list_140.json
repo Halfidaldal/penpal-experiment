@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "stimulus_version": "v1",
+ "list_id": 140,
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfd4fbb60fe5",
+   "window": "sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had been hurt. She calmed the rabbit, singing a lullaby. She saw a little river nearby, the sweet sound of the water running over stones. …",
+   "full": "This is the story of a girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek for someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colors, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had been hurt. She calmed the rabbit, singing a lullaby. She saw a little river nearby, the sweet sound of the water running over stones. …",
+   "trials": [
+    {
+     "trial_id": "sfd4fbb60fe5-m",
+     "role": "main",
+     "target_id": "sfd4fbb60fe5",
+     "options": [
+      {
+       "stim_id": "s7abf68b74fb",
+       "text": "She pulled the rabbit into her arms and walked to the river, gently placing its paw in the soothing water. She looked towards …"
+      },
+      {
+       "stim_id": "s59d19ccc88a",
+       "text": "was soothing, and she gently washed the rabbit's paw, cleaning the wound. The rabbit's eyes, once filled with fear, now shone with gratitude as it …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7c5ff4e7383",
+   "window": "back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty.\" Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "full": "This is the story of two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him. back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty.\" Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "trials": [
+    {
+     "trial_id": "s7c5ff4e7383-m",
+     "role": "main",
+     "target_id": "s7c5ff4e7383",
+     "options": [
+      {
+       "stim_id": "s4845144b7b0",
+       "text": "out whether Ian had meant her or her friend Brian. Hopefully time would tell, after all the year had just …"
+      },
+      {
+       "stim_id": "s37b5f0a7fe1",
+       "text": "out why she kept glancing back towards where Ian had been standing. The summer sun seemed a little brighter, and the air, a little lighter …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd87d4794628",
+   "window": "tv of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen. when backpacking across the country after graduating from university, exactly as the 60s were ending. They were both biologists, fully invested in the emerging ecological movement. to save the environment from being destroyed by human beings. Lisa thought that was a bit dramatic. Like …",
+   "full": "This is the story of A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love. , starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap she thought. Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the tv of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen. when backpacking across the country after graduating from university, exactly as the 60s were ending. They were both biologists, fully invested in the emerging ecological movement. to save the environment from being destroyed by human beings. Lisa thought that was a bit dramatic. Like …",
+   "trials": [
+    {
+     "trial_id": "sd87d4794628-m",
+     "role": "main",
+     "target_id": "sd87d4794628",
+     "options": [
+      {
+       "stim_id": "sa55b055647f",
+       "text": "Many of her friends, she had adopted a sort of pragmatic and techno-optimist POV on the ecological situation. Surely, she thought, these problems could be solved through new technology …"
+      },
+      {
+       "stim_id": "s14773891588",
+       "text": "her grandfather always saying that the fate of the world rested on the shoulders of their generation, that they were the last hope to reverse the damage that had been done. She remembered …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s415d5d526c7",
+   "window": "his voice rising above the murmur of the villagers, who leaned in closer, their faces aglow with a mix of curiosity and skepticism. The peddler's words hung in the air while as the sound of murmuring and festive villagers halted to a complete silence. Then a sea of eyes waved towards him demanding him to continue, their gazes piercing through the dimly lit tavern like a cold winter breeze, and the peddler, seeming to savor the attention, took a deep breath …",
+   "full": "This is the story of a young girl named Aria who lived in a small village surrounded by vast, rolling hills and dense forests. The villagers often spoke of strange occurrences and unexplained events that took place in a distant land that few knew of. The stories were never thought of as true and only as myths until a peddler appeared in one of the village's taverns, carrying a large sack slung over his shoulder and a worn leather map case in his hand. His eyes gleamed with a knowing spark as tinders take flame in a dry bonfire after a spark of striking flint. \"The seas are no longer ours for I have seen it with my own eyes,\" he exclaimed. his voice rising above the murmur of the villagers, who leaned in closer, their faces aglow with a mix of curiosity and skepticism. The peddler's words hung in the air while as the sound of murmuring and festive villagers halted to a complete silence. Then a sea of eyes waved towards him demanding him to continue, their gazes piercing through the dimly lit tavern like a cold winter breeze, and the peddler, seeming to savor the attention, took a deep breath …",
+   "trials": [
+    {
+     "trial_id": "s415d5d526c7-m",
+     "role": "main",
+     "target_id": "s415d5d526c7",
+     "options": [
+      {
+       "stim_id": "se89d4fe2148",
+       "text": "and then slung open the map onto the wooden table. It groaned painfully as his heavy case impacted its top and he swiped open the map from its casing. He …"
+      },
+      {
+       "stim_id": "s8fc23f94273",
+       "text": "and unfurled the leather map case with trembling fingers. The parchment within was yellowed and cracked, marked with symbols that seemed to writhe in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s66b4703645a",
+   "window": "but essential. She scouts from above, tracking the movements of scattered deer, guiding lost wolf pups back to their packs, noting where the wild horses gather near water She is able to use fairy dust to airlift most animals, but sea animals are the really tricky part. For those, she has to work with the water-speakers—fairies who gave up flight long ago to develop gills and webbed fingers. They meet her at the shoreline of the great …",
+   "full": "This is the story of The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist. the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find supplies the ground crews cannot reach—medical kits sealed in pharmacies thirty floors up, solar batteries from rooftop installations, sometimes even books from the upper floors of collapsed libraries. They use books and supplies to create magic spells for restoring the world after it was broken by humans. Luckily, they had discovered that certain pre-Breaking texts—technical manuals, chemistry textbooks, even poetry collections—contained the linguistic keys to reconstruction magic. The words themselves held power when used correctly. Michelle is working in the re-population department where she helps animals find herds. It is tedious work. but essential. She scouts from above, tracking the movements of scattered deer, guiding lost wolf pups back to their packs, noting where the wild horses gather near water She is able to use fairy dust to airlift most animals, but sea animals are the really tricky part. For those, she has to work with the water-speakers—fairies who gave up flight long ago to develop gills and webbed fingers. They meet her at the shoreline of the great …",
+   "trials": [
+    {
+     "trial_id": "s66b4703645a-m",
+     "role": "main",
+     "target_id": "s66b4703645a",
+     "options": [
+      {
+       "stim_id": "sbfdd4552108",
+       "text": "ocean. From here they work together to move fish, whales, and shellfish. They have to work together to create water bubbles to transport …"
+      },
+      {
+       "stim_id": "s25489b2308d",
+       "text": "inland sea, where the remnants of an old city pier jut out like broken fingers. There, they discuss the best methods to guide schools of fish and pods of dolphins …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8729366ef33",
+   "window": "was following her. The moon cast long, eerie shadows on the cobblestone path, and the sound of the waves seemed to whisper secrets in the night air. Eliana kept looking around but nobody was there. As she was walking faster away, a sound came from behind. A hand wrapped around her bicep and stopped her from walking. Eliana spun around, her heart pounding in her chest. The mysterious man from the tavern stood before her, his face now softened by concern. \"I didn't mean …",
+   "full": "This is the story of Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up she dreamed of traveling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the tavern, his eyes as deep and unreadable as the sea on a stormy night. He wore a cloak that seemed to blend with the shadows, and his presence was enchanting. Throughout the evening she kept stealing glances at him. Their eyes connected and sparks flew between them. As she walked home she got a feeling someone was following her. The moon cast long, eerie shadows on the cobblestone path, and the sound of the waves seemed to whisper secrets in the night air. Eliana kept looking around but nobody was there. As she was walking faster away, a sound came from behind. A hand wrapped around her bicep and stopped her from walking. Eliana spun around, her heart pounding in her chest. The mysterious man from the tavern stood before her, his face now softened by concern. \"I didn't mean …",
+   "trials": [
+    {
+     "trial_id": "s8729366ef33-m",
+     "role": "main",
+     "target_id": "s8729366ef33",
+     "options": [
+      {
+       "stim_id": "saa9927c0f1c",
+       "text": "to scare you, but have we met before?\" a deep raspy voice said. Suppressing a scream, she managed a small \"No.\" Searching her face, he …"
+      },
+      {
+       "stim_id": "se5bd8b7673d",
+       "text": "to frighten you,\" he said, his voice low and soothing. \"But I couldn't let you walk alone. There are dangers in this village that you don …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s51888110d80",
+   "window": "miracles. But the little woman missed painting with her tongue. She loved spending time alone in the forest painting the leaves and flowers with vibrant colors, leaving trails of beauty wherever she went. It was her secret joy, a way to connect with nature on a deeper level. As the time passed she got so popular for her healing powers that she didn't get a single moment for herself. She just wanted to feel the soft …",
+   "full": "This is the story of a small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use them to create dishes that are not only delicious but also nourishing. People from nearby villages often come to her small cottage, seeking her culinary wisdom and the healing properties of her tongue. She can with a single lick heal wounds and even broken bones. She was not born with these healing abilities nor was she always a resident of the forest. Years ago, she stumbled upon an ancient book hidden deep within the woods, its pages filled with forgotten recipes and remedies. As she experimented with different techniques she found out that it worked best when she used her tongue. On day a young boy from the village arrived at her door, his leg badly injured from a fall. With nothing else to try, she gently licked the wound, and to everyone’s surprise the wound healed. People were flabbergasted. The little woman smiled with young boys' blood on her teeth. word of her miraculous healing spread far and wide. Despite the initial shock, people began to see her as a guardian angel of the forest. Her small cottage became a place of miracles. But the little woman missed painting with her tongue. She loved spending time alone in the forest painting the leaves and flowers with vibrant colors, leaving trails of beauty wherever she went. It was her secret joy, a way to connect with nature on a deeper level. As the time passed she got so popular for her healing powers that she didn't get a single moment for herself. She just wanted to feel the soft …",
+   "trials": [
+    {
+     "trial_id": "s51888110d80-m",
+     "role": "main",
+     "target_id": "s51888110d80",
+     "options": [
+      {
+       "stim_id": "sd4c87a74417",
+       "text": "brush of the forest floor under her feet and the quiet hum of the forest around her. One day, she decided to take a walk deep into the woods, leaving a note …"
+      },
+      {
+       "stim_id": "s33175a8d9a9",
+       "text": "petals of a flower beneath her tongue, to taste the sweetness of a ripe berry, and to let her creativity flow freely once more. One day, she decided to slip …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc9d35322e29",
+   "window": "ophone played sweetly, as the old friend she'd never known. But there, there in the corner sat a creature, much unlike her usual shape. But then again, how unlike her old being wasn't she? now? The creature—small, furred, with eyes like polished stones—raised its head and spoke in a voice that resonated with the same frequency as her deep longing for company, for reflection, for a sky or heaven able to provide an image of her soul. And so she sang, of nothing in particular, and gentle waves brushed and nurtured the …",
+   "full": "This is the story of A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back. to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she paused for a moment, feeling the air on her skin, and a calm coolness within. Then as if drawn to the sound, she walked, no, floated, drifted towards it. the lighthouse door, which hung open like an invitation. Inside, dust motes danced in the thin beam of moonlight that pierced the tower's heights. The gram ophone played sweetly, as the old friend she'd never known. But there, there in the corner sat a creature, much unlike her usual shape. But then again, how unlike her old being wasn't she? now? The creature—small, furred, with eyes like polished stones—raised its head and spoke in a voice that resonated with the same frequency as her deep longing for company, for reflection, for a sky or heaven able to provide an image of her soul. And so she sang, of nothing in particular, and gentle waves brushed and nurtured the …",
+   "trials": [
+    {
+     "trial_id": "sc9d35322e29-m",
+     "role": "main",
+     "target_id": "sc9d35322e29",
+     "options": [
+      {
+       "stim_id": "s6354cf3d7df",
+       "text": "rocks below. The creature listened without judgment, its small body swaying to her improvised aria. When she finished, it smiled—or seemed to—and gestured towar …"
+      },
+      {
+       "stim_id": "sf19ef207536",
+       "text": "shore, as if echoing the vibrations of her voice. The creature, entranced, listened with an intensity that made Claire feel seen, felt, and understood. Its eyes …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sed367270f8f",
+   "window": "as he approached he looked at her like an old friend. \"I am new to these parts,\" he said. \"Could you please show me the way to the village?\" he asked, his voice low and smooth, with a hint of a distant accent that Emily couldn't quite place. She nodded, feeling an inexplicable sense of wonder and bewilderment. \"You'd better follow me, sir,\" Emily said. As they walked towards the village, Emily asked the stranger what he was doing in …",
+   "full": "This is the story of There once was a thatched cottage in a small village in the south of England. In this cottage lived a young girl named Emily, who spent most of her days exploring the rolling hills and green pastures that surrounded the village. She was a curious and adventurous child, with a wild mane One day Emily was roaming the moors, as a figure approached her. The tall man had light hair and a soft smile, and his eyes seemed to hold a deep kindness as he gazed at Emily. He wore a long, worn coat that flapped in the gentle breeze, and as he approached he looked at her like an old friend. \"I am new to these parts,\" he said. \"Could you please show me the way to the village?\" he asked, his voice low and smooth, with a hint of a distant accent that Emily couldn't quite place. She nodded, feeling an inexplicable sense of wonder and bewilderment. \"You'd better follow me, sir,\" Emily said. As they walked towards the village, Emily asked the stranger what he was doing in …",
+   "trials": [
+    {
+     "trial_id": "sed367270f8f-m",
+     "role": "main",
+     "target_id": "sed367270f8f",
+     "options": [
+      {
+       "stim_id": "s05c3da50df4",
+       "text": "these remote parts, and the stranger's smile grew wider as he replied, \"I'm a traveler, a collector of stories and tales, and I've heard that this village …"
+      },
+      {
+       "stim_id": "s4c6b4cea0c8",
+       "text": "these parts. \"I'm on a journey to find something very important,\" he replied, his eyes twinkling with a mysterious light. \"But I think I might have found …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s88e2f8f2bf9",
+   "window": "her father's old bracelet hanging on the wall. The light moved, as if it had come to life. Emily was stunned by the sight, a mix of recognition and disbelief flooding her senses. Her father’s bracelet had always been his good luck charm. The light seemed to pulse warmly, illuminating a path that showed her deeper into the cave. Emily picked up the bracelet, put it on and followed the light. An underground sea paradise came to sight and …",
+   "full": "This is the story of a small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining light. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind, and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silent as possible, but with no luck. The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave’s entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed her father's old bracelet hanging on the wall. The light moved, as if it had come to life. Emily was stunned by the sight, a mix of recognition and disbelief flooding her senses. Her father’s bracelet had always been his good luck charm. The light seemed to pulse warmly, illuminating a path that showed her deeper into the cave. Emily picked up the bracelet, put it on and followed the light. An underground sea paradise came to sight and …",
+   "trials": [
+    {
+     "trial_id": "s88e2f8f2bf9-m",
+     "role": "main",
+     "target_id": "s88e2f8f2bf9",
+     "options": [
+      {
+       "stim_id": "s1fff35c9556",
+       "text": "sparkled with hues of aquamarine and gold. Bioluminescent plants lined the edges, casting a soft glow. In the center, a small pedestal held a …"
+      },
+      {
+       "stim_id": "s6f6e9d95ad0",
+       "text": "the warm glow of luminescent fish and soft, ethereal music filled the air. A figure, shrouded in mist, stood at the edge of the shimmering …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

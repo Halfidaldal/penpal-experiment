@@ -87,6 +87,14 @@ def select_targets(turns: pd.DataFrame, stories: pd.DataFrame, cfg: Dict) -> pd.
     b = out.target_type == "B"
     out.loc[b, "gen_llm_type"] = out.loc[b, "llm_type"]
 
+    curated = tcfg.get("curated_targets")
+    if curated:
+        out = out[out.target_id.isin(curated.keys())].reset_index(drop=True)
+        out["gen_main"] = out.target_id.map(curated).astype(str)
+        out["gen_llm_type"] = out["gen_main"]
+    else:
+        out["gen_main"] = out["gen_llm_type"]
+
     # What readers see.
     windows = []
     for _, r in out.iterrows():
@@ -100,18 +108,17 @@ def select_targets(turns: pd.DataFrame, stories: pd.DataFrame, cfg: Dict) -> pd.
 
 def assign_generator_slots(targets: pd.DataFrame, cfg: Dict) -> pd.DataFrame:
     """
-    Three generator models per target, never the original author's model, so
-    no option is a near-copy of the real turn:
-      gen_main   writes the sample in the (binary) main trial
-      gen_sec1/2 write the two samples of the secondary pair (two different
-                 models, so that pair is not near-identical either)
-    Type A (human original): gen_main = the v1 assignment (gen_llm_type), so
-    those v1 samples can be reused; the two secondary models rotate over the
-    remaining three. Type B (AI original): the three other models, with the
-    main slot rotating among them. Balanced within each type.
+    Assign generator slots. In single-slot binary mode with curated targets,
+    ensures gen_main matches the configured mapping.
     """
-    models = [str(m) for m in cfg["targets"]["type_a_models"]]
     out = targets.copy()
+    curated = cfg.get("targets", {}).get("curated_targets")
+    if curated:
+        out["gen_main"] = out.target_id.map(curated).astype(str)
+        out["gen_llm_type"] = out["gen_main"]
+        return out
+
+    models = [str(m) for m in cfg["targets"]["type_a_models"]]
     for col in ("gen_main", "gen_sec1", "gen_sec2"):
         out[col] = None
     for ttype, grp in out.groupby("target_type"):

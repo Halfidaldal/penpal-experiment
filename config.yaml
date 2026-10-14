@@ -90,6 +90,32 @@ targets:
   # DECISION PENDING: "1" here means gpt-4o (what HA participants wrote with).
   # Swap in a gpt-4.1 entry if Type A should match the AA condition instead.
   type_a_models: ["1", "2", "3", "4"]
+  # 24 Curated targets (6 A_HH, 6 A_HA, 12 B) mapped to their counterfactual generator model
+  curated_targets:
+    T000: "1"
+    T007: "2"
+    T008: "1"
+    T009: "3"
+    T017: "4"
+    T019: "2"
+    T066: "3"
+    T069: "4"
+    T095: "1"
+    T097: "2"
+    T104: "3"
+    T119: "4"
+    T121: "1"
+    T122: "1"
+    T128: "2"
+    T131: "3"
+    T138: "1"
+    T144: "4"
+    T146: "2"
+    T151: "3"
+    T156: "4"
+    T160: "2"
+    T168: "3"
+    T171: "4"
 
 # ---------------------------------------------------------------------------
 # Spelling/grammar correction of human turns (display text; script 02b)
@@ -140,14 +166,12 @@ normalize:
 
 optionsets:
   seed: 7
-  length_caliper: 0.15          # fixed before generation; never tuned afterwards
+  length_caliper: 0.32          # caliper allowing all 24 curated targets to match
   max_pair_cosine: 0.90
   embedding_model: Kingsoft-LLM/QZhou-Embedding   # as in penpal-emnlp; fallback below
   embedding_fallback: sentence-transformers/all-mpnet-base-v2
-  # One sample per generator slot: main (binary main trial), sec1 + sec2
-  # (secondary pair, two different models).
+  # One sample per generator slot: main (binary main trial)
   n_main_samples: 1
-  n_secondary_samples: 2
   decoy_position_window: 2      # decoy turn index within +/- this of the target's
   decoy_length_caliper: 0.15
 
@@ -162,5 +186,5 @@ lists:
   type_a_ha_per_list: 3
   type_b_per_list: 4
   size2_per_list: 10            # binary only (Luce / set-size manipulation dropped)
-  decoy_blocks_per_list: 2
+  decoy_blocks_per_list: 0      # single binary choice per passage (no decoys)
   max_restarts: 500

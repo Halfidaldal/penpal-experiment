@@ -26,7 +26,7 @@ import pandas as pd
 from .normalize import normalize
 
 
-GEN_SLOTS = (("main", "gen_main"), ("sec1", "gen_sec1"), ("sec2", "gen_sec2"))
+GEN_SLOTS = (("main", "gen_main"),)
 
 
 def stim_id(salt: str, *parts: object) -> str:
@@ -104,6 +104,7 @@ def build_optionsets(targets: pd.DataFrame, samples: pd.DataFrame, turns: pd.Dat
             sub = pool[pool.model_id == model_id]
             order = list(sub.index)
             rng.shuffle(order)
+            order.sort(key=lambda i: abs(len(sub.loc[i, "text_norm"]) - real_len))
             if not order:
                 break
             vecs = embed([rn["text_norm"]] + [pool.loc[c, "text_norm"] for _, c in chosen] +
@@ -143,17 +144,20 @@ def build_optionsets(targets: pd.DataFrame, samples: pd.DataFrame, turns: pd.Dat
                               text_unnormalised=smp.text, text_norm=smp.text_norm,
                               ragged_word_dropped=smp.ragged_word_dropped, slot=slot))
         main = [ids["main"]]
-        secondary = [ids["sec1"], ids["sec2"]]
         sets.append(dict(target_id=tg.target_id, target_type=tg.target_type, story_id=tg.story_id,
-                         real_stim=real_id, main_samples=main, secondary_samples=secondary,
+                         real_stim=real_id, main_samples=main,
                          real_len=real_len))
 
     sets_df = pd.DataFrame(sets)
     stims_df = pd.DataFrame(stims)
-    decoys, n_no_decoy = _attach_decoys(sets_df, targets, turns, cfg, salt, rng)
-    stims_df = pd.concat([stims_df, pd.DataFrame(decoys["stims"])], ignore_index=True)
-    sets_df["decoy_stim"] = sets_df.target_id.map(decoys["by_target"])
-    log["targets_without_decoy"] = n_no_decoy
+    if not sets_df.empty and cfg.get("lists", {}).get("decoy_blocks_per_list", 0) > 0:
+        decoys, n_no_decoy = _attach_decoys(sets_df, targets, turns, cfg, salt, rng)
+        stims_df = pd.concat([stims_df, pd.DataFrame(decoys["stims"])], ignore_index=True)
+        sets_df["decoy_stim"] = sets_df.target_id.map(decoys["by_target"])
+        log["targets_without_decoy"] = n_no_decoy
+    else:
+        sets_df["decoy_stim"] = None
+        log["targets_without_decoy"] = len(sets_df)
     log["targets_kept"] = len(sets_df)
     return sets_df, stims_df, log
 

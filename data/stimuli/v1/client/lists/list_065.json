@@ -1,0 +1,249 @@
+{
+ "schema": 1,
+ "stimulus_version": "v1",
+ "list_id": 65,
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfd4fbb60fe5",
+   "window": "sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had been hurt. She calmed the rabbit, singing a lullaby. She saw a little river nearby, the sweet sound of the water running over stones. …",
+   "full": "This is the story of a girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek for someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colors, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had been hurt. She calmed the rabbit, singing a lullaby. She saw a little river nearby, the sweet sound of the water running over stones. …",
+   "trials": [
+    {
+     "trial_id": "sfd4fbb60fe5-m",
+     "role": "main",
+     "target_id": "sfd4fbb60fe5",
+     "options": [
+      {
+       "stim_id": "s7abf68b74fb",
+       "text": "She pulled the rabbit into her arms and walked to the river, gently placing its paw in the soothing water. She looked towards …"
+      },
+      {
+       "stim_id": "s59d19ccc88a",
+       "text": "was soothing, and she gently washed the rabbit's paw, cleaning the wound. The rabbit's eyes, once filled with fear, now shone with gratitude as it …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7c5ff4e7383",
+   "window": "back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty.\" Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "full": "This is the story of two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him. back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty.\" Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "trials": [
+    {
+     "trial_id": "s7c5ff4e7383-m",
+     "role": "main",
+     "target_id": "s7c5ff4e7383",
+     "options": [
+      {
+       "stim_id": "s4845144b7b0",
+       "text": "out whether Ian had meant her or her friend Brian. Hopefully time would tell, after all the year had just …"
+      },
+      {
+       "stim_id": "s37b5f0a7fe1",
+       "text": "out why she kept glancing back towards where Ian had been standing. The summer sun seemed a little brighter, and the air, a little lighter …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd87d4794628",
+   "window": "tv of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen. when backpacking across the country after graduating from university, exactly as the 60s were ending. They were both biologists, fully invested in the emerging ecological movement. to save the environment from being destroyed by human beings. Lisa thought that was a bit dramatic. Like …",
+   "full": "This is the story of A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love. , starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap she thought. Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the tv of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen. when backpacking across the country after graduating from university, exactly as the 60s were ending. They were both biologists, fully invested in the emerging ecological movement. to save the environment from being destroyed by human beings. Lisa thought that was a bit dramatic. Like …",
+   "trials": [
+    {
+     "trial_id": "sd87d4794628-m",
+     "role": "main",
+     "target_id": "sd87d4794628",
+     "options": [
+      {
+       "stim_id": "sa55b055647f",
+       "text": "Many of her friends, she had adopted a sort of pragmatic and techno-optimist POV on the ecological situation. Surely, she thought, these problems could be solved through new technology …"
+      },
+      {
+       "stim_id": "s14773891588",
+       "text": "her grandfather always saying that the fate of the world rested on the shoulders of their generation, that they were the last hope to reverse the damage that had been done. She remembered …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s415d5d526c7",
+   "window": "his voice rising above the murmur of the villagers, who leaned in closer, their faces aglow with a mix of curiosity and skepticism. The peddler's words hung in the air while as the sound of murmuring and festive villagers halted to a complete silence. Then a sea of eyes waved towards him demanding him to continue, their gazes piercing through the dimly lit tavern like a cold winter breeze, and the peddler, seeming to savor the attention, took a deep breath …",
+   "full": "This is the story of a young girl named Aria who lived in a small village surrounded by vast, rolling hills and dense forests. The villagers often spoke of strange occurrences and unexplained events that took place in a distant land that few knew of. The stories were never thought of as true and only as myths until a peddler appeared in one of the village's taverns, carrying a large sack slung over his shoulder and a worn leather map case in his hand. His eyes gleamed with a knowing spark as tinders take flame in a dry bonfire after a spark of striking flint. \"The seas are no longer ours for I have seen it with my own eyes,\" he exclaimed. his voice rising above the murmur of the villagers, who leaned in closer, their faces aglow with a mix of curiosity and skepticism. The peddler's words hung in the air while as the sound of murmuring and festive villagers halted to a complete silence. Then a sea of eyes waved towards him demanding him to continue, their gazes piercing through the dimly lit tavern like a cold winter breeze, and the peddler, seeming to savor the attention, took a deep breath …",
+   "trials": [
+    {
+     "trial_id": "s415d5d526c7-m",
+     "role": "main",
+     "target_id": "s415d5d526c7",
+     "options": [
+      {
+       "stim_id": "se89d4fe2148",
+       "text": "and then slung open the map onto the wooden table. It groaned painfully as his heavy case impacted its top and he swiped open the map from its casing. He …"
+      },
+      {
+       "stim_id": "s8fc23f94273",
+       "text": "and unfurled the leather map case with trembling fingers. The parchment within was yellowed and cracked, marked with symbols that seemed to writhe in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8729366ef33",
+   "window": "was following her. The moon cast long, eerie shadows on the cobblestone path, and the sound of the waves seemed to whisper secrets in the night air. Eliana kept looking around but nobody was there. As she was walking faster away, a sound came from behind. A hand wrapped around her bicep and stopped her from walking. Eliana spun around, her heart pounding in her chest. The mysterious man from the tavern stood before her, his face now softened by concern. \"I didn't mean …",
+   "full": "This is the story of Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up she dreamed of traveling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the tavern, his eyes as deep and unreadable as the sea on a stormy night. He wore a cloak that seemed to blend with the shadows, and his presence was enchanting. Throughout the evening she kept stealing glances at him. Their eyes connected and sparks flew between them. As she walked home she got a feeling someone was following her. The moon cast long, eerie shadows on the cobblestone path, and the sound of the waves seemed to whisper secrets in the night air. Eliana kept looking around but nobody was there. As she was walking faster away, a sound came from behind. A hand wrapped around her bicep and stopped her from walking. Eliana spun around, her heart pounding in her chest. The mysterious man from the tavern stood before her, his face now softened by concern. \"I didn't mean …",
+   "trials": [
+    {
+     "trial_id": "s8729366ef33-m",
+     "role": "main",
+     "target_id": "s8729366ef33",
+     "options": [
+      {
+       "stim_id": "saa9927c0f1c",
+       "text": "to scare you, but have we met before?\" a deep raspy voice said. Suppressing a scream, she managed a small \"No.\" Searching her face, he …"
+      },
+      {
+       "stim_id": "se5bd8b7673d",
+       "text": "to frighten you,\" he said, his voice low and soothing. \"But I couldn't let you walk alone. There are dangers in this village that you don …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbb8a31ebf20",
+   "window": "to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close. until one evening, when they both found themselves sitting alone at a small café, each lost in their own thoughts. The atmosphere was quiet and intimate, and somehow, it seemed …",
+   "full": "This is the story of There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her. with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close. until one evening, when they both found themselves sitting alone at a small café, each lost in their own thoughts. The atmosphere was quiet and intimate, and somehow, it seemed …",
+   "trials": [
+    {
+     "trial_id": "sbb8a31ebf20-m",
+     "role": "main",
+     "target_id": "sbb8a31ebf20",
+     "options": [
+      {
+       "stim_id": "s0572c95f661",
+       "text": "as if they were destined to meet. They started talking and soon found out they had a lot in common. They started meeting more and over time they …"
+      },
+      {
+       "stim_id": "sb2ec8a5e1cb",
+       "text": "like the perfect opportunity to bridge the silence. Tentatively, she glanced over and offered a small smile. \"Rough day?\" she asked gently, breaking the ice …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s28d5c2c0dcd",
+   "window": "it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara loved to listen to his stories. They met up regularly next to the lakes and spent most of their time just reading by each other. On this day, Elara was waiting …",
+   "full": "This is the story of a princess. She was headstrong but also kind and caring. She loved her life and her favorite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara loved to listen to his stories. They met up regularly next to the lakes and spent most of their time just reading by each other. On this day, Elara was waiting …",
+   "trials": [
+    {
+     "trial_id": "s28d5c2c0dcd-m",
+     "role": "main",
+     "target_id": "s28d5c2c0dcd",
+     "options": [
+      {
+       "stim_id": "s3a8272db55f",
+       "text": "for Aiden to arrive so they could embark on another of their shared adventures. As she sat by the boat, she noticed a mysterious, folded piece of paper tucked under the …"
+      },
+      {
+       "stim_id": "s87ec316d926",
+       "text": "for him as usual, but he didn't appear at their appointed time. She grew concerned as the afternoon light began to fade. Finally, she spotted a figure emerging from the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s475a34eb3de",
+   "window": "in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "full": "This is the story of Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkle people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s475a34eb3de-m",
+     "role": "main",
+     "target_id": "s475a34eb3de",
+     "options": [
+      {
+       "stim_id": "s53ec3c4f181",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "sa66939038c3",
+       "text": "Determined, she pushed aside her doubts and continued her search. As she approached the ancient library, a place untouched by time, the air grew colder, and the lantern flick …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2ca63ddf7b6",
+   "window": ". I also kept dreaming - of course - of escaping the little town and starting my explorations of the rest of the world. I knew that when I would finally leave, it wouldn't be easy, but the promise of adventure was too strong to resist. The day came when I had to make a choice: stay and help my family or start my new life in another place. A teacher who knew my interest and talent arranged that I was offered a chance to join a boarding school which …",
+   "full": "This is the story of my life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bed-side story read to us from one of the many books that was left from my grand-dad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us from the harsh realities of growing up. As the years passed, the farm struggled, and the town began to shrink as more and more people moved away in search of better opportunities . I also kept dreaming - of course - of escaping the little town and starting my explorations of the rest of the world. I knew that when I would finally leave, it wouldn't be easy, but the promise of adventure was too strong to resist. The day came when I had to make a choice: stay and help my family or start my new life in another place. A teacher who knew my interest and talent arranged that I was offered a chance to join a boarding school which …",
+   "trials": [
+    {
+     "trial_id": "s2ca63ddf7b6-m",
+     "role": "main",
+     "target_id": "s2ca63ddf7b6",
+     "options": [
+      {
+       "stim_id": "sa927dd39aec",
+       "text": "would provide me with a scholarship. It was a difficult decision, filled with uncertainty and fear, but also a glimmer of hope. With a heavy heart, I bid farewell …"
+      },
+      {
+       "stim_id": "s5b610a19c9e",
+       "text": "would prepare me for university in the city. The news filled me with both excitement and guilt. My parents, despite their struggles, smiled when I told them. \"Go …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s62ecb648b6b",
+   "window": "In the middle of its face were old-fashioned goggles, as the balloon came to a halt in the air above her, the creature lifted them. and peered down at the young girl with an unblinking gaze, its eyes gleaming with a mixture of curiosity and mischief, as it removed the goggles to reveal eyes that shone bright yellow in the early morning light. She peered up at the creature with curious eyes. \"Good …",
+   "full": "This is the story of A young girl, riding her bike down the main street, as she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket. an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed in a long, velvet coat with brass buttons, and a top hat that seemed to be tilted at a rakish angle, giving the creature an air of whimsy and sophistication In the middle of its face were old-fashioned goggles, as the balloon came to a halt in the air above her, the creature lifted them. and peered down at the young girl with an unblinking gaze, its eyes gleaming with a mixture of curiosity and mischief, as it removed the goggles to reveal eyes that shone bright yellow in the early morning light. She peered up at the creature with curious eyes. \"Good …",
+   "trials": [
+    {
+     "trial_id": "s62ecb648b6b-m",
+     "role": "main",
+     "target_id": "s62ecb648b6b",
+     "options": [
+      {
+       "stim_id": "s201e0cea904",
+       "text": "morning to you, young one,\" the creature replied in a low, raspy voice, its tone surprisingly warm and gentle, as it tipped its top hat in a courteous …"
+      },
+      {
+       "stim_id": "se47478b48b8",
+       "text": "morning,\" the creature called down in a voice surprisingly warm and melodic. \"I am Fizzlewhip, the traveler of skies. Would you care for a closer look …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

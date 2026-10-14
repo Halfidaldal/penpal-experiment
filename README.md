@@ -38,6 +38,9 @@ API keys go in `.env` (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `HF_API_KEY`,
 - **HA slot 1 was `gpt-4o`**, not gpt-4.1: `models.ts` reads
   `MODEL1_MODEL_NAME` (default `gpt-4o`) and the deployed env only set
   `OPENAI_MODEL_NAME`. Every sample records the snapshot the API reports.
+- **HA slot 2 was `claude-sonnet-4-5-20250929` (Sonnet 4.5)**: never Claude 3.5.
+- **HA slot 3 was `meta-llama/Llama-3.3-70B-Instruct` (Llama 3.3 70B)**.
+- **HA slot 4 was `qwen/qwen-2.5-72b-instruct` (Qwen 2.5 72B)**.
 - Live system prompt = `llmPrompt` + pacing note, then `.trim()`; pacing
   number = `interaction_count - 1`.
 - Slots 2–4 saw the current user turn **twice** (client history already ends

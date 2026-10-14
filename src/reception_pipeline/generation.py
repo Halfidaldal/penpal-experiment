@@ -76,7 +76,7 @@ def _ha_history_before(turns: pd.DataFrame, story: pd.Series, interaction_count:
     return hist
 
 
-SLOTS = (("main", "gen_main"), ("sec1", "gen_sec1"), ("sec2", "gen_sec2"))
+SLOTS = (("main", "gen_main"),)
 
 
 def _request_for(tg: pd.Series, model_key: str, slot: str, turns: pd.DataFrame, story: pd.Series, cfg: Dict) -> Request:
@@ -119,7 +119,7 @@ def _request_for(tg: pd.Series, model_key: str, slot: str, turns: pd.DataFrame, 
 
 
 def build_requests(targets: pd.DataFrame, turns: pd.DataFrame, stories: pd.DataFrame, cfg: Dict) -> List[Request]:
-    """Three requests per target, one per generator slot (never the original author's model)."""
+    """One request per target for the counterfactual generator model (never the original author's model)."""
     stories = stories.set_index("story_id", drop=False)
     reqs: List[Request] = []
     for _, tg in targets.iterrows():
