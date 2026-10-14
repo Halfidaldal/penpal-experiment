@@ -96,3 +96,46 @@ def select_targets(turns: pd.DataFrame, stories: pd.DataFrame, cfg: Dict) -> pd.
     out["full_prefix_text"] = [w["full"] for w in windows]
     out["window_start_index"] = [w["window_start_index"] for w in windows]
     return out
+
+
+def assign_generator_slots(targets: pd.DataFrame, cfg: Dict) -> pd.DataFrame:
+    """
+    Three generator models per target, never the original author's model, so
+    no option is a near-copy of the real turn:
+      gen_main   writes the sample in the (binary) main trial
+      gen_sec1/2 write the two samples of the secondary pair (two different
+                 models, so that pair is not near-identical either)
+    Type A (human original): gen_main = the v1 assignment (gen_llm_type), so
+    those v1 samples can be reused; the two secondary models rotate over the
+    remaining three. Type B (AI original): the three other models, with the
+    main slot rotating among them. Balanced within each type.
+    """
+    models = [str(m) for m in cfg["targets"]["type_a_models"]]
+    out = targets.copy()
+    for col in ("gen_main", "gen_sec1", "gen_sec2"):
+        out[col] = None
+    for ttype, grp in out.groupby("target_type"):
+        for k, (i, r) in enumerate(grp.sort_values(["story_id", "turn_index"]).iterrows()):
+            if ttype == "B":
+                others = [m for m in models if m != str(r.llm_type)]
+                main = others[k % len(others)]
+            else:
+                main = str(r.gen_llm_type)
+                others = [m for m in models if m != main]
+            rest = [m for m in others if m != main]
+            if len(rest) > 2:  # Type A: drop one of the three, rotating
+                rest = [m for j, m in enumerate(rest) if j != k % len(rest)]
+            out.loc[i, ["gen_main", "gen_sec1", "gen_sec2"]] = [main, rest[0], rest[1]]
+    return out
+
+
+def refresh_windows(targets: pd.DataFrame, turns: pd.DataFrame, cfg: Dict) -> pd.DataFrame:
+    """Recompute what readers see after the display text of turns changed."""
+    out = targets.copy()
+    by_story = {sid: st for sid, st in turns.groupby("story_id")}
+    disp = turns.set_index(["story_id", "turn_index"]).text_display
+    w = [prefix_texts(by_story[r.story_id], r.turn_index, cfg["targets"]["window_turns"]) for _, r in out.iterrows()]
+    out["window_text"] = [x["window"] for x in w]
+    out["full_prefix_text"] = [x["full"] for x in w]
+    out["text_display"] = [disp.loc[(r.story_id, r.turn_index)] for _, r in out.iterrows()]
+    return out

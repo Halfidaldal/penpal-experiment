@@ -74,8 +74,8 @@ def freeze(out: Path, cfg: Dict, client_lists: List[Dict], list_specs: List[Dict
     return full
 
 
-def publish(out: Path, version: str, app_roots: List[Path]) -> List[Path]:
-    """Copy client/ to <app>/public/reception/<version>/ (refuses to overwrite a different frozen copy)."""
+def publish(out: Path, version: str, app_roots: List[Path], force: bool = False) -> List[Path]:
+    """Copy client/ to <app>/public/reception/<version>/ (refuses to overwrite a different copy unless force)."""
     src = out / "client"
     done = []
     for app in app_roots:
@@ -83,7 +83,7 @@ def publish(out: Path, version: str, app_roots: List[Path]) -> List[Path]:
         if dst.exists():
             same = (dst / "manifest.json").exists() and \
                 json.load(open(dst / "manifest.json"))["files"] == json.load(open(src / "manifest.json"))["files"]
-            if not same:
+            if not same and not force:
                 raise RuntimeError(f"{dst} exists with different content; never change a published version")
             shutil.rmtree(dst)
         shutil.copytree(src, dst)

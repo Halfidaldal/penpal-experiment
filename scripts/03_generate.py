@@ -17,12 +17,13 @@ from dotenv import load_dotenv
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from reception_pipeline.config import ROOT, cli_config, interim_dir  # noqa: E402
-from reception_pipeline.generation import build_requests, run, status  # noqa: E402
+from reception_pipeline.generation import build_requests, import_reusable, run, status  # noqa: E402
 
 cfg, args = cli_config(__doc__, lambda ap: (
     ap.add_argument("--mode", choices=["dry-run", "mock", "run", "status"], default="dry-run"),
     ap.add_argument("--limit", type=int, help="only the first N targets"),
     ap.add_argument("--from-version", default="v1", help="interim version holding targets.parquet"),
+    ap.add_argument("--reuse-from", help="earlier samples_raw JSONL; identical requests are imported, not re-paid"),
 ))
 src = interim_dir({**cfg, "version": args.from_version})
 out = interim_dir(cfg)
@@ -48,6 +49,9 @@ with open(out / "requests.jsonl", "w") as f:
 print(f"{len(reqs)} requests -> {out / 'requests.jsonl'}")
 print(pd.Series([(r.target_type, r.model_id, r.transport) for r in reqs]).value_counts().to_string())
 
+if args.reuse_from:
+    n = import_reusable(Path(args.reuse_from), reqs, out / "samples_raw.jsonl")
+    print(f"reused {n} samples from {args.reuse_from}")
 if args.mode == "dry-run":
     sys.exit(0)
 load_dotenv(ROOT / ".env")

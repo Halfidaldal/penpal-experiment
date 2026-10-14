@@ -12,10 +12,9 @@ from reception_pipeline.freeze import freeze  # noqa: E402
 from reception_pipeline.lists import build_lists, client_list  # noqa: E402
 from reception_pipeline.optionsets import stim_id  # noqa: E402
 
-cfg, args = cli_config(__doc__, lambda ap: ap.add_argument("--force", action="store_true",
-                                                           help="overwrite (dev versions only)"))
-if args.force and cfg["version"] != "dev":
-    sys.exit("--force is only for the dev version; frozen versions are never changed")
+cfg, args = cli_config(__doc__, lambda ap: ap.add_argument(
+    "--force", action="store_true",
+    help="overwrite an already frozen version (test phase only: never once a version has been distributed)"))
 out = interim_dir(cfg)
 stim_dir = stimuli_dir(cfg)
 salt = json.load(open(stim_dir / "private" / "salt.json"))["salt"]

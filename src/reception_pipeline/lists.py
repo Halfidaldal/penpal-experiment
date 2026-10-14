@@ -3,15 +3,13 @@ A8: build the participant lists.
 
 A list = 1 practice block + `blocks_per_list` blocks. A block is one target's
 prefix with two trials:
-  main       real turn + samples, set size 2 (real + first main sample) or
-             4 (real + all three main samples)
+  main       real turn vs one sample (binary; set_size 2). The code still
+             supports size-4 sets when size2_per_list < blocks_per_list.
   secondary  two other samples from the same pool (AI-AI within source), or
              in `decoy_blocks_per_list` blocks a decoy pair instead
              (a real turn from another story + one of the target's samples)
 
-Balancing, per type pool: every target appears equally often (+/-1), and its
-main trial is shown at size 2 and size 4 equally often (+/-1) across lists --
-the between-participant manipulation for the Luce / IIA test. Within a list
+Balancing, per type pool: every target appears equally often (+/-1). Within a list
 no story appears twice. Order is not fixed here; the app shuffles block
 order, trial order and option positions from a per-session seed.
 """
@@ -31,6 +29,8 @@ def _size2_quotas(cfg: Dict, list_idx: int) -> Dict[str, int]:
     """Per-type size-2 counts for one list; rotates so each type is half size-2 over lists."""
     l = cfg["lists"]
     k = {"A_HH": l["type_a_hh_per_list"], "A_HA": l["type_a_ha_per_list"], "B": l["type_b_per_list"]}
+    if l["size2_per_list"] >= sum(k.values()):  # binary-only design: every main trial is a pair
+        return dict(k)
     base = {t: k[t] // 2 for t in TYPES}
     odd = [t for t in TYPES if k[t] % 2]
     extra = l["size2_per_list"] - sum(base.values())
@@ -46,6 +46,8 @@ def _occurrences(target_ids: List[str], n_slots: int, n_size2: int, rng: random.
     counts = {t: n_slots // p for t in target_ids}
     for t in rng.sample(target_ids, n_slots % p):
         counts[t] += 1
+    if n_size2 >= n_slots:  # binary-only design: every occurrence is a pair
+        return [(t, 2) for t in target_ids for _ in range(counts[t])]
     occ: List[Tuple[str, int]] = []
     s2_left = n_size2
     # Half of each target's occurrences at size 2; odd remainders assigned to hit the quota exactly.

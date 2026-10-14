@@ -2,11 +2,13 @@
 A6: build option sets per target.
 
 For each target: real turn + QC-surviving samples, normalised (A5) ->
-length caliper (fixed before generation) -> no near-duplicates within the
-set -> seeded draw of 3 main + 2 secondary samples. Targets with fewer than
-`min_accepted_samples` usable samples are dropped (logged). Decoys: a real
-turn of the same source type from a different story, similar position and
-length, paired with one of the target's secondary samples.
+length caliper (fixed before generation) -> one sample per generator slot,
+each from that slot's model (main, sec1, sec2; never the original author's
+model), none a near-duplicate of the real turn or of each other. A target
+missing a usable sample for any slot is dropped (logged).
+Main trial = real vs main sample (binary). Secondary trial = sec1 vs sec2,
+or in decoy blocks a real turn of the same source type from a different
+story (similar position and length) vs sec1.
 
 Stimulus ids are salted hashes, so nothing in the client reveals which
 option is real.
@@ -22,6 +24,9 @@ import numpy as np
 import pandas as pd
 
 from .normalize import normalize
+
+
+GEN_SLOTS = (("main", "gen_main"), ("sec1", "gen_sec1"), ("sec2", "gen_sec2"))
 
 
 def stim_id(salt: str, *parts: object) -> str:
@@ -66,7 +71,7 @@ def make_embedder(cfg: Dict, method: str = "auto") -> Tuple[Callable[[List[str]]
 # --------------------------------------------------------------------------
 
 def real_text(target: pd.Series) -> str:
-    """Human: spell-corrected; AI: raw text as stored (already echo-cleaned live)."""
+    """Human: grammar/spell-corrected display text; AI: raw text as stored (echo-cleaned live)."""
     return target.text_display if target.author_type == "human" else target.text_raw
 
 
@@ -74,7 +79,6 @@ def build_optionsets(targets: pd.DataFrame, samples: pd.DataFrame, turns: pd.Dat
                      cfg: Dict, salt: str, embed: Callable[[List[str]], np.ndarray]) -> Tuple[pd.DataFrame, pd.DataFrame, Dict]:
     ocfg, ncfg = cfg["optionsets"], cfg["normalize"]
     rng = random.Random(ocfg["seed"])
-    need = ocfg["n_main_samples"] + ocfg["n_secondary_samples"]
     stims: List[Dict] = []
     sets: List[Dict] = []
     log = {"dropped_targets": {}, "caliper_rejects": 0, "dup_rejects": 0, "qc_rejects": 0}
@@ -91,22 +95,34 @@ def build_optionsets(targets: pd.DataFrame, samples: pd.DataFrame, turns: pd.Dat
         log["caliper_rejects"] += int((~in_cal).sum())
         pool = pool[in_cal]
 
-        order = list(pool.index)
-        rng.shuffle(order)
-        accepted: List[int] = []
-        if order:
-            vecs = embed([rn["text_norm"]] + [pool.loc[i, "text_norm"] for i in order])
-            kept_vecs = [vecs[0]]
-            for j, i in enumerate(order, start=1):
-                if max(float(vecs[j] @ k) for k in kept_vecs) >= ocfg["max_pair_cosine"]:
+        # One sample per generator slot, each from that slot's model (never the
+        # original author's), none a near-duplicate of the real turn or of each other.
+        slot_models = [(slot, cfg["models"][str(tg[col])]["id"]) for slot, col in GEN_SLOTS]
+        chosen: List[Tuple[str, int]] = []
+        kept_vecs = None
+        for slot, model_id in slot_models:
+            sub = pool[pool.model_id == model_id]
+            order = list(sub.index)
+            rng.shuffle(order)
+            if not order:
+                break
+            vecs = embed([rn["text_norm"]] + [pool.loc[c, "text_norm"] for _, c in chosen] +
+                         [sub.loc[i, "text_norm"] for i in order])
+            base = vecs[: 1 + len(chosen)]
+            pick = None
+            for j, i in enumerate(order):
+                v = vecs[1 + len(chosen) + j]
+                if max(float(v @ k) for k in base) >= ocfg["max_pair_cosine"]:
                     log["dup_rejects"] += 1
                     continue
-                accepted.append(i)
-                kept_vecs.append(vecs[j])
-                if len(accepted) == need:
-                    break
-        if len(accepted) < ocfg["min_accepted_samples"] or len(accepted) < need:
-            log["dropped_targets"][tg.target_id] = f"{len(accepted)} usable samples"
+                pick = i
+                break
+            if pick is None:
+                break
+            chosen.append((slot, pick))
+        if len(chosen) < len(slot_models):
+            got = ", ".join(s for s, _ in chosen) or "none"
+            log["dropped_targets"][tg.target_id] = f"usable samples only for: {got}"
             continue
 
         real_id = stim_id(salt, tg.target_id, "real")
@@ -115,20 +131,19 @@ def build_optionsets(targets: pd.DataFrame, samples: pd.DataFrame, turns: pd.Dat
                           model_id=cfg["models"][tg.llm_type]["id"] if tg.author_type == "ai" else None,
                           story_id=tg.story_id, turn_index=int(tg.turn_index),
                           text_unnormalised=real_raw, text_norm=rn["text_norm"],
-                          ragged_word_dropped=rn["ragged_word_dropped"]))
-        sample_ids = []
-        for slot, i in enumerate(accepted):
-            s = pool.loc[i]
-            sid = stim_id(salt, tg.target_id, "sample", int(s.sample_idx))
-            sample_ids.append(sid)
+                          ragged_word_dropped=rn["ragged_word_dropped"], slot="real"))
+        ids = {}
+        for slot, i in chosen:
+            smp = pool.loc[i]
+            sid = stim_id(salt, tg.target_id, "sample", smp.model_id, int(smp.sample_idx))
+            ids[slot] = sid
             stims.append(dict(stim_id=sid, target_id=tg.target_id, kind="sample", is_real=False,
-                              sample_idx=int(s.sample_idx), source=tg.target_type, author_type="ai",
-                              model_id=s.model_id, story_id=tg.story_id, turn_index=int(tg.turn_index),
-                              text_unnormalised=s.text, text_norm=s.text_norm,
-                              ragged_word_dropped=s.ragged_word_dropped,
-                              slot="main" if slot < ocfg["n_main_samples"] else "secondary"))
-        main = sample_ids[: ocfg["n_main_samples"]]
-        secondary = sample_ids[ocfg["n_main_samples"]: need]
+                              sample_idx=int(smp.sample_idx), source=tg.target_type, author_type="ai",
+                              model_id=smp.model_id, story_id=tg.story_id, turn_index=int(tg.turn_index),
+                              text_unnormalised=smp.text, text_norm=smp.text_norm,
+                              ragged_word_dropped=smp.ragged_word_dropped, slot=slot))
+        main = [ids["main"]]
+        secondary = [ids["sec1"], ids["sec2"]]
         sets.append(dict(target_id=tg.target_id, target_type=tg.target_type, story_id=tg.story_id,
                          real_stim=real_id, main_samples=main, secondary_samples=secondary,
                          real_len=real_len))

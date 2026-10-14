@@ -56,4 +56,4 @@ def test_lists_balance_and_constraints():
     for t in ("A_HH", "A_HA", "B"):
         v = [views[i] for i in sets[sets.target_type == t].target_id]
         assert max(v) - min(v) <= 1                                          # equal coverage
-    assert rep["max_size_imbalance"] <= 1                                    # size 2 vs 4 per target
+    assert all(x["set_size"] == 2 for L in specs for x in L["blocks"])      # binary only

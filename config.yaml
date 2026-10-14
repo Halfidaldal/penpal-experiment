@@ -92,6 +92,18 @@ targets:
   type_a_models: ["1", "2", "3", "4"]
 
 # ---------------------------------------------------------------------------
+# Spelling/grammar correction of human turns (display text; script 02b)
+# ---------------------------------------------------------------------------
+grammar_fix:
+  model: gpt-4.1-2025-04-14
+  env_key: OPENAI_API_KEY
+  context_chars: 400        # preceding story shown to the model as context
+  # Reject anything that looks like a rewrite (fall back to the EMNLP
+  # spelling-only text and flag the turn for review).
+  min_similarity: 0.6       # word-level SequenceMatcher ratio
+  max_word_delta: 4
+
+# ---------------------------------------------------------------------------
 # A4: resampling
 # ---------------------------------------------------------------------------
 generation:
@@ -100,7 +112,11 @@ generation:
   # chars), so at 15 samples only ~half of Type A targets would keep >= 5
   # samples inside the fixed +/-15% caliper (estimate from real HA AI turn
   # lengths, 2026-10-03). Drawing more samples keeps the caliper unchanged.
-  n_samples_by_type: {A_HH: 30, A_HA: 30, B: 15}
+  # Per target and generator model (three models per target, never the
+  # original's). The caliper keeps ~35% of samples for human targets and ~66%
+  # for AI targets, so P(>= 1 usable per model) ~ 0.99 at these counts.
+  # Type A main-slot samples are reused from the first generation run.
+  n_samples_by_type: {A_HH: 10, A_HA: 10, B: 8}
   temperature: 1.0
   max_tokens: 35
   char_limit: 12000    # trimMessagesToCharLimit in server/utils/messages.ts
@@ -128,9 +144,10 @@ optionsets:
   max_pair_cosine: 0.90
   embedding_model: Kingsoft-LLM/QZhou-Embedding   # as in penpal-emnlp; fallback below
   embedding_fallback: sentence-transformers/all-mpnet-base-v2
-  n_main_samples: 3             # set size 4 = real + 3; set size 2 = real + the first
+  # One sample per generator slot: main (binary main trial), sec1 + sec2
+  # (secondary pair, two different models).
+  n_main_samples: 1
   n_secondary_samples: 2
-  min_accepted_samples: 5
   decoy_position_window: 2      # decoy turn index within +/- this of the target's
   decoy_length_caliper: 0.15
 
@@ -144,6 +161,6 @@ lists:
   type_a_hh_per_list: 3
   type_a_ha_per_list: 3
   type_b_per_list: 4
-  size2_per_list: 5
+  size2_per_list: 10            # binary only (Luce / set-size manipulation dropped)
   decoy_blocks_per_list: 2
   max_restarts: 500

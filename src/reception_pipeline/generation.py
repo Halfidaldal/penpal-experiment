@@ -50,6 +50,7 @@ class Request:
     user_input: str
     messages: Optional[List[Dict[str, str]]] = None  # for chat_compat: the full array sent
     notes: List[str] = field(default_factory=list)
+    slot: str = "main"                       # main | sec1 | sec2 (which option this model writes)
 
     def payload_hash(self) -> str:
         body = json.dumps([self.model_name, self.transport, self.system_prompt, self.history,
@@ -75,45 +76,59 @@ def _ha_history_before(turns: pd.DataFrame, story: pd.Series, interaction_count:
     return hist
 
 
-def build_requests(targets: pd.DataFrame, turns: pd.DataFrame, stories: pd.DataFrame, cfg: Dict) -> List[Request]:
+SLOTS = (("main", "gen_main"), ("sec1", "gen_sec1"), ("sec2", "gen_sec2"))
+
+
+def _request_for(tg: pd.Series, model_key: str, slot: str, turns: pd.DataFrame, story: pd.Series, cfg: Dict) -> Request:
+    """
+    One request: target `tg` continued by model `model_key`.
+
+    Type B (real AI turn, HA): the live HA call, reproduced exactly (prompt,
+    pacing, history as the client built it, duplicate user turn for chat
+    models), but with another model in the AI seat. Type A (real human turn):
+    the AA simulation protocol from the seat's point of view.
+    """
     gcfg = cfg["generation"]
+    mcfg = cfg["models"][str(model_key)]
+    notes: List[str] = [mcfg["live_differs"]] if mcfg.get("live_differs") else []
+    if tg.target_type == "B":
+        k = int(tg.interaction_count)
+        prior = _ha_history_before(turns, story, k)
+        user_input = tg.live_user
+        system = live.live_system_prompt(k - 1)  # client numberOfInteractions before this turn
+        if mcfg["transport"] == "chat_compat":
+            messages = live.live_compat_messages(prior, user_input, k - 1, gcfg["char_limit"],
+                                                 gcfg["replicate_duplicate_user_turn"])
+            return Request(tg.target_id, "B", str(model_key), mcfg["id"], mcfg["model_name"], "chat_compat",
+                           system, prior, user_input, messages, notes, slot)
+        notes.append("seeded from Firestore text; live thread held raw (pre-echo-removal) outputs")
+        return Request(tg.target_id, "B", str(model_key), mcfg["id"], mcfg["model_name"], "openai_conversation",
+                       system, prior, user_input, None, notes, slot)
+
+    st = turns[turns.story_id == tg.story_id].sort_values("turn_index")
+    seq = [{"author": r.seat, "text": r.text_raw} for _, r in st.iterrows()]
+    target_pos = int(st.index.get_loc(st[st.turn_index == tg.turn_index].index[0]))
+    history, user_input, own_n = live.aa_seat_history(seq, tg.seat, target_pos)
+    system = live.aa_system_prompt(own_n)
+    if mcfg["transport"] == "chat_compat":
+        messages = live.build_messages_for_compat(system, history, user_input, gcfg["char_limit"])
+        return Request(tg.target_id, tg.target_type, str(model_key), mcfg["id"], mcfg["model_name"], "chat_compat",
+                       system, history, user_input, messages, notes, slot)
+    return Request(tg.target_id, tg.target_type, str(model_key), mcfg["id"], mcfg["model_name"], "openai_conversation",
+                   system, history, user_input, None, notes, slot)
+
+
+def build_requests(targets: pd.DataFrame, turns: pd.DataFrame, stories: pd.DataFrame, cfg: Dict) -> List[Request]:
+    """Three requests per target, one per generator slot (never the original author's model)."""
     stories = stories.set_index("story_id", drop=False)
     reqs: List[Request] = []
     for _, tg in targets.iterrows():
-        mcfg = cfg["models"][str(tg.gen_llm_type)]
         story = stories.loc[tg.story_id]
-        notes: List[str] = []
-        if mcfg.get("live_differs"):
-            notes.append(mcfg["live_differs"])
-
-        if tg.target_type == "B":
-            k = int(tg.interaction_count)
-            prior = _ha_history_before(turns, story, k)
-            user_input = tg.live_user
-            n = k - 1  # client numberOfInteractions before this turn
-            system = live.live_system_prompt(n)
-            if mcfg["transport"] == "chat_compat":
-                messages = live.live_compat_messages(prior, user_input, n, gcfg["char_limit"],
-                                                     gcfg["replicate_duplicate_user_turn"])
-                reqs.append(Request(tg.target_id, "B", str(tg.gen_llm_type), mcfg["id"], mcfg["model_name"],
-                                    "chat_compat", system, prior, user_input, messages, notes))
-            else:
-                notes.append("seeded from Firestore text; live thread held raw (pre-echo-removal) outputs")
-                reqs.append(Request(tg.target_id, "B", str(tg.gen_llm_type), mcfg["id"], mcfg["model_name"],
-                                    "openai_conversation", system, prior, user_input, None, notes))
-        else:
-            st = turns[turns.story_id == tg.story_id].sort_values("turn_index")
-            seq = [{"author": r.seat, "text": r.text_raw} for _, r in st.iterrows()]
-            target_pos = int(st.index.get_loc(st[st.turn_index == tg.turn_index].index[0]))
-            history, user_input, own_n = live.aa_seat_history(seq, tg.seat, target_pos)
-            system = live.aa_system_prompt(own_n)
-            if mcfg["transport"] == "chat_compat":
-                messages = live.build_messages_for_compat(system, history, user_input, gcfg["char_limit"])
-                reqs.append(Request(tg.target_id, tg.target_type, str(tg.gen_llm_type), mcfg["id"], mcfg["model_name"],
-                                    "chat_compat", system, history, user_input, messages, notes))
-            else:
-                reqs.append(Request(tg.target_id, tg.target_type, str(tg.gen_llm_type), mcfg["id"], mcfg["model_name"],
-                                    "openai_conversation", system, history, user_input, None, notes))
+        for slot, col in SLOTS:
+            model_key = str(tg[col])
+            if tg.target_type == "B" and model_key == str(tg.llm_type):
+                raise ValueError(f"{tg.target_id}: slot {slot} uses the original model")
+            reqs.append(_request_for(tg, model_key, slot, turns, story, cfg))
     return reqs
 
 
@@ -212,7 +227,7 @@ def read_checkpoint(path: Path) -> Dict[str, object]:
             if rec.get("error"):
                 errors += 1
             else:
-                done.add((rec["target_id"], rec["sample_idx"]))
+                done.add((rec["target_id"], rec["model_id"], rec["sample_idx"]))
     return {"done": done, "errors": errors, "bad_lines": bad}
 
 
@@ -234,7 +249,7 @@ def status(requests: List[Request], cfg: Dict, out_path: Path) -> Dict[str, obje
     for r, i in plan:
         d = by_model.setdefault(r.model_id, [0, 0])
         d[1] += 1
-        d[0] += (r.target_id, i) in ck["done"]
+        d[0] += (r.target_id, r.model_id, i) in ck["done"]
     n_done = sum(v[0] for v in by_model.values())
     return {"done": n_done, "total": len(plan), "pct": round(100 * n_done / max(1, len(plan)), 1),
             "errors_logged": ck["errors"], "bad_lines": ck["bad_lines"],
@@ -259,7 +274,7 @@ def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = Fal
     todo = []
     stats = {"written": 0, "skipped_done": 0, "skipped_no_key": 0, "errors": 0}
     for req, i in planned(requests, cfg):
-        if (req.target_id, i) in have:
+        if (req.target_id, req.model_id, i) in have:
             stats["skipped_done"] += 1
         elif caller is not None and not caller.available(req.gen_llm_type):
             stats["skipped_no_key"] += 1
@@ -277,7 +292,7 @@ def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = Fal
         with open(out_path, "a") as f:
             for req, i in todo:
                 bar.set_postfix_str(f"{req.model_id} {req.target_id} errors={stats['errors']}", refresh=False)
-                rec = {"target_id": req.target_id, "sample_idx": i, "model_id": req.model_id,
+                rec = {"target_id": req.target_id, "sample_idx": i, "model_id": req.model_id, "slot": req.slot,
                        "transport": req.transport, "payload_hash": req.payload_hash(),
                        "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "mock": mock}
                 try:
@@ -304,3 +319,30 @@ def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = Fal
     finally:
         bar.close()
     return stats
+
+
+def import_reusable(old_path: Path, requests: List[Request], out_path: Path) -> int:
+    """
+    Copy earlier samples into the new checkpoint when the request is byte-for-byte
+    the same (same target, model and payload hash), so they need not be paid
+    for again. Used for Type A, whose v1 model is kept as the main slot.
+    """
+    if not old_path.exists():
+        return 0
+    want = {(r.target_id, r.model_id, r.payload_hash()): r.slot for r in requests}
+    have = done_keys(out_path)
+    n = 0
+    with open(out_path, "a") as f:
+        for line in open(old_path):
+            try:
+                rec = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            key = (rec["target_id"], rec["model_id"], rec.get("payload_hash"))
+            if rec.get("error") or key not in want or (rec["target_id"], rec["model_id"], rec["sample_idx"]) in have:
+                continue
+            rec["slot"] = want[key]
+            rec["reused_from"] = old_path.name
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            n += 1
+    return n
