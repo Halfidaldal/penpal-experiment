@@ -1,0 +1,220 @@
+<!-- PenPal reception study: promo block for the last page of another survey.
+     Self-contained, no JavaScript. Edit STUDY_URL in the link below. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+
+<style>
+  #pp-promo {
+    --bg: #0d0d0d;
+    --ink: #f3f1ec;
+    --muted: #9a978f;
+    --rule: #2c2b29;
+    --accent: #ff4a1c;
+    --card: #161615;
+
+    box-sizing: border-box;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    padding: 56px 16px 64px;
+    -webkit-font-smoothing: antialiased;
+  }
+  #pp-promo *, #pp-promo *::before, #pp-promo *::after { box-sizing: inherit; }
+  #pp-promo .pp-wrap { max-width: 760px; margin: 0 auto; }
+  #pp-promo p { margin: 0; }
+
+  /* Reveal: each element fades and rises in turn */
+  #pp-promo .pp-in {
+    opacity: 0;
+    transform: translateY(18px);
+    animation: pp-rise .9s cubic-bezier(.2, .7, .1, 1) forwards;
+    animation-delay: calc(var(--i, 0) * 170ms + 250ms);
+  }
+  @keyframes pp-rise { to { opacity: 1; transform: none; } }
+  @keyframes pp-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+  /* Attention line */
+  #pp-promo .pp-kicker {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  #pp-promo .pp-kicker::before {
+    content: "";
+    width: 36px;
+    height: 3px;
+    background: var(--accent);
+    transform-origin: left;
+    animation: pp-grow .8s cubic-bezier(.2, .7, .1, 1) .35s both;
+  }
+
+  #pp-promo h2 {
+    margin: 28px 0 0;
+    font-size: clamp(44px, 10vw, 92px);
+    font-weight: 800;
+    line-height: .95;
+    letter-spacing: -.035em;
+  }
+  #pp-promo .pp-lede {
+    margin-top: 28px;
+    max-width: 34em;
+    font-size: clamp(18px, 2.4vw, 21px);
+    color: var(--ink);
+  }
+  #pp-promo .pp-lede span { color: var(--muted); }
+
+  /* Example passage */
+  #pp-promo .pp-rule {
+    height: 1px;
+    margin: 48px 0 20px;
+    background: var(--rule);
+    transform-origin: left;
+  }
+  #pp-promo .pp-label {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  #pp-promo .pp-passage {
+    margin-top: 16px;
+    font-family: "Newsreader", Georgia, serif;
+    font-style: italic;
+    font-size: clamp(20px, 2.8vw, 24px);
+    line-height: 1.45;
+  }
+  #pp-promo .pp-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 24px;
+  }
+  #pp-promo .pp-opt {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    gap: 12px;
+    padding: 16px 18px;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    font-size: 16px;
+    transition: border-color .3s, background .3s;
+  }
+  #pp-promo .pp-opt:hover { border-color: var(--accent); }
+  #pp-promo .pp-opt b { font-weight: 700; color: var(--accent); }
+  #pp-promo .pp-q {
+    margin-top: 14px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  /* Facts */
+  #pp-promo .pp-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 48px;
+    border-top: 1px solid var(--rule);
+  }
+  #pp-promo .pp-fact { padding: 20px 16px 0 0; }
+  #pp-promo .pp-fact + .pp-fact { padding-left: 16px; border-left: 1px solid var(--rule); }
+  #pp-promo .pp-num {
+    display: block;
+    font-size: clamp(40px, 7vw, 64px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -.04em;
+  }
+  #pp-promo .pp-fact p { margin-top: 8px; font-size: 15px; color: var(--muted); }
+
+  /* Call to action */
+  #pp-promo .pp-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px 28px;
+    margin-top: 56px;
+  }
+  #pp-promo .pp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 28px;
+    background: var(--accent);
+    color: #0d0d0d;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .25s, color .25s;
+  }
+  #pp-promo .pp-btn span { transition: transform .25s; }
+  #pp-promo .pp-btn:hover,
+  #pp-promo .pp-btn:focus-visible { background: var(--ink); color: #0d0d0d; }
+  #pp-promo .pp-btn:hover span { transform: translateX(5px); }
+  #pp-promo .pp-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  #pp-promo .pp-note { max-width: 22em; font-size: 14px; color: var(--muted); }
+
+  @media (max-width: 560px) {
+    #pp-promo { padding-top: 40px; }
+    #pp-promo .pp-facts { grid-template-columns: 1fr; }
+    #pp-promo .pp-fact,
+    #pp-promo .pp-fact + .pp-fact {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      align-items: baseline;
+      padding: 16px 0;
+      border-left: 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    #pp-promo .pp-fact p { margin-top: 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #pp-promo .pp-in, #pp-promo .pp-kicker::before { animation: none; opacity: 1; transform: none; }
+  }
+</style>
+
+<section id="pp-promo" aria-labelledby="pp-title">
+  <div class="pp-wrap">
+    <p class="pp-kicker pp-in" style="--i:0">One last thing before you leave</p>
+
+    <h2 id="pp-title" class="pp-in" style="--i:1">Which line<br>comes next?</h2>
+
+    <p class="pp-lede pp-in" style="--i:2">
+      We are running a short follow-up study. You read openings of stories that people
+      wrote together, with another person or with an AI, and pick the line that fits best.
+      <span>No right or wrong answers; we want your judgement.</span>
+    </p>
+
+    <div class="pp-rule pp-in" style="--i:3"></div>
+    <p class="pp-label pp-in" style="--i:3">What it looks like</p>
+    <p class="pp-passage pp-in" style="--i:4">
+      The ferry was late again, so Nora sat on her suitcase at the edge of the pier and
+      watched the gulls fight over a paper bag. When the horn finally sounded across the bay,
+      she stood up, brushed the salt off her coat and …
+    </p>
+    <div class="pp-options">
+      <div class="pp-opt pp-in" style="--i:5"><b>A</b><span>dragged the suitcase toward the gangway, already rehearsing what she would say to her brother …</span></div>
+      <div class="pp-opt pp-in" style="--i:6"><b>B</b><span>the quarterly figures showed a modest rise in exports, mostly driven by machinery …</span></div>
+    </div>
+    <p class="pp-q pp-in" style="--i:7">That one is easy. The real ones are closer.</p>
+
+    <div class="pp-facts">
+      <div class="pp-fact pp-in" style="--i:8"><span class="pp-num">10</span><p>short story passages</p></div>
+      <div class="pp-fact pp-in" style="--i:9"><span class="pp-num">2</span><p>lines to choose from each time</p></div>
+      <div class="pp-fact pp-in" style="--i:10"><span class="pp-num">~10</span><p>minutes in total</p></div>
+    </div>
+
+    <div class="pp-cta pp-in" style="--i:11">
+      <a class="pp-btn" href="STUDY_URL" target="_blank" rel="noopener">Take part <span aria-hidden="true">→</span></a>
+      <p class="pp-note">Opens in a new tab. Taking part is optional and separate from this survey.</p>
+    </div>
+  </div>
+</section>
