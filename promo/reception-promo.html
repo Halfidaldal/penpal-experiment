@@ -72,6 +72,13 @@
   }
   @keyframes pp-blink { 50% { opacity: 0; } }
 
+  #pp-promo .pp-lede {
+    margin-top: 20px;
+    max-width: 30em;
+    font-size: clamp(17px, 2.2vw, 20px);
+    color: var(--muted);
+  }
+
   /* Two redacted lines that take turns being picked */
   #pp-promo .pp-lines { display: grid; gap: 12px; margin-top: 36px; max-width: 560px; }
   #pp-promo .pp-line {
@@ -92,8 +99,8 @@
   #pp-promo .pp-line:nth-child(2) .pp-bar { width: 78%; }
   @keyframes pp-shimmer { from { background-position: 100% 0; } to { background-position: -150% 0; } }
 
-  #pp-promo .pp-line.pp-a { animation: pp-rise 1s cubic-bezier(.2, .7, .1, 1) 2.1s forwards, pp-pick 5s ease-in-out 3.2s infinite; }
-  #pp-promo .pp-line.pp-b { animation: pp-rise 1s cubic-bezier(.2, .7, .1, 1) 2.3s forwards, pp-pick 5s ease-in-out 5.7s infinite; }
+  #pp-promo .pp-line.pp-a { animation: pp-rise 1s cubic-bezier(.2, .7, .1, 1) 2.3s forwards, pp-pick 5s ease-in-out 3.4s infinite; }
+  #pp-promo .pp-line.pp-b { animation: pp-rise 1s cubic-bezier(.2, .7, .1, 1) 2.5s forwards, pp-pick 5s ease-in-out 5.9s infinite; }
   @keyframes pp-pick {
     0%, 45%, 100% { border-color: var(--rule); }
     10%, 35% { border-color: var(--accent); }
@@ -143,15 +150,16 @@
     <div class="pp-rule"></div>
 
     <p class="pp-sub pp-in" style="--d:1.6s">Which line comes next?<span class="pp-cursor" aria-hidden="true"></span></p>
+    <p class="pp-lede pp-in" style="--d:1.9s">We are running a short study on how people read stories, and we would love your help.</p>
 
     <div class="pp-lines" aria-hidden="true">
       <div class="pp-line pp-in pp-a"><b>A</b><span class="pp-bar"></span></div>
       <div class="pp-line pp-in pp-b"><b>B</b><span class="pp-bar"></span></div>
     </div>
 
-    <div class="pp-cta pp-in" style="--d:2.8s">
+    <div class="pp-cta pp-in" style="--d:3s">
       <a class="pp-btn" href="STUDY_URL" target="_blank" rel="noopener">Find out <span aria-hidden="true">→</span></a>
-      <p class="pp-note">A short story study · about 10 minutes</p>
+      <p class="pp-note">About 10 minutes · opens in a new tab</p>
     </div>
   </div>
 </section>
