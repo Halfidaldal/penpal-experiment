@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 84,
+ "repeat_block_ids": [
+  "sccde0946745",
+  "sf6a3257a384"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sccde0946745",
+   "repeat": true,
+   "window": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "preceding": "",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "trials": [
+    {
+     "trial_id": "sccde0946745-m",
+     "role": "main",
+     "target_id": "sccde0946745",
+     "options": [
+      {
+       "stim_id": "sc1286a48ac1",
+       "text": "having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was …"
+      },
+      {
+       "stim_id": "s8abfab14443",
+       "text": "a little blue door at the edge of a quiet pond, with a window that caught the first light of morning and a bed of dry reeds soft enough to sink into. In the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb91c71d56ba",
+   "repeat": false,
+   "window": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "preceding": "",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "trials": [
+    {
+     "trial_id": "sb91c71d56ba-m",
+     "role": "main",
+     "target_id": "sb91c71d56ba",
+     "options": [
+      {
+       "stim_id": "s85e6847bc78",
+       "text": "but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it …"
+      },
+      {
+       "stim_id": "sec2ddfd035b",
+       "text": "the star-spangled pavement. One cat, a sleek black fellow with a crooked white patch on his chest like a badly tied bow tie …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s852f6503540",
+   "repeat": false,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "trials": [
+    {
+     "trial_id": "s852f6503540-m",
+     "role": "main",
+     "target_id": "s852f6503540",
+     "options": [
+      {
+       "stim_id": "se4241e85497",
+       "text": "one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …"
+      },
+      {
+       "stim_id": "sd5068de5d95",
+       "text": "one, but the thought of making conversation before sunrise made her pull her dressing gown tighter around herself and stare accusingly at the cat. Winston, a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s19c2a7eaf0b",
+   "repeat": false,
+   "window": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" …",
+   "preceding": "",
+   "full": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" …",
+   "trials": [
+    {
+     "trial_id": "s19c2a7eaf0b-m",
+     "role": "main",
+     "target_id": "s19c2a7eaf0b",
+     "options": [
+      {
+       "stim_id": "sda6a8e5f68b",
+       "text": "Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him …"
+      },
+      {
+       "stim_id": "s5144f28fb1a",
+       "text": "Ian yelped, more from surprise than pain, and held his beer bottle high in the air as if it were a trophy he had …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf6a3257a384",
+   "repeat": true,
+   "window": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "preceding": "",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "trials": [
+    {
+     "trial_id": "sf6a3257a384-m",
+     "role": "main",
+     "target_id": "sf6a3257a384",
+     "options": [
+      {
+       "stim_id": "s9373315ae0d",
+       "text": "in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I …"
+      },
+      {
+       "stim_id": "s5f58cefccf8",
+       "text": "rainy Tuesday afternoon, while Josh was restocking the adventure shelf and I was dusting the oldest section near …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74dcbee0b4d",
+   "repeat": false,
+   "window": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha …",
+   "preceding": "",
+   "full": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha …",
+   "trials": [
+    {
+     "trial_id": "s74dcbee0b4d-m",
+     "role": "main",
+     "target_id": "s74dcbee0b4d",
+     "options": [
+      {
+       "stim_id": "sfd747d3e9ab",
+       "text": "d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had …"
+      },
+      {
+       "stim_id": "s7c659191662",
+       "text": "d spent countless nights sleeping under the stars, listening to the distant roar of the big top and the murmur of her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac9a0010f8e",
+   "repeat": false,
+   "window": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "preceding": "",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "trials": [
+    {
+     "trial_id": "sac9a0010f8e-m",
+     "role": "main",
+     "target_id": "sac9a0010f8e",
+     "options": [
+      {
+       "stim_id": "s6c96c9e3357",
+       "text": "hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi …"
+      },
+      {
+       "stim_id": "sefd740aa327",
+       "text": "transgression, and that its presence was a harbinger of misfortune. The townsfolk had grown accustomed to the corgi's …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d0f779fe85",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "trials": [
+    {
+     "trial_id": "s4d0f779fe85-m",
+     "role": "main",
+     "target_id": "s4d0f779fe85",
+     "options": [
+      {
+       "stim_id": "sec5800f90fc",
+       "text": "unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area …"
+      },
+      {
+       "stim_id": "s5d6942620aa",
+       "text": "natural phenomena that occurred there. Despite the warnings, Sophia's curiosity only grew stronger with each tale she heard. One crisp autumn morning …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfb82b8e55fb",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …",
+   "trials": [
+    {
+     "trial_id": "sfb82b8e55fb-m",
+     "role": "main",
+     "target_id": "sfb82b8e55fb",
+     "options": [
+      {
+       "stim_id": "sd50fcd69d0d",
+       "text": "disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie …"
+      },
+      {
+       "stim_id": "s9b6e5165b9c",
+       "text": "had vanished into those same hills three winters ago, the house had grown quiet, and her mother's eyes had learned to look past her, as though Emily were another …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cdd37e465a",
+   "repeat": false,
+   "window": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "preceding": "",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "trials": [
+    {
+     "trial_id": "s6cdd37e465a-m",
+     "role": "main",
+     "target_id": "s6cdd37e465a",
+     "options": [
+      {
+       "stim_id": "sb51d38371d7",
+       "text": "sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l …"
+      },
+      {
+       "stim_id": "s5e5b3cc6958",
+       "text": "sadness as he looked around his cluttered workshop, the memories of their time together flooding his mind. His apprentice, Grimgold, was …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

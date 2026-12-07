@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 149,
+ "repeat_block_ids": [
+  "se90c797e6b6",
+  "se13f2d5fa16"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s17791f37bc5",
+   "repeat": false,
+   "window": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her …",
+   "preceding": "",
+   "full": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her …",
+   "trials": [
+    {
+     "trial_id": "s17791f37bc5-m",
+     "role": "main",
+     "target_id": "s17791f37bc5",
+     "options": [
+      {
+       "stim_id": "s81becf819ed",
+       "text": "favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …"
+      },
+      {
+       "stim_id": "se060fd3f0c1",
+       "text": "heart out every Thursday regardless. The regulars notice it, too. When she steps up to the little stage in her red dress, the clinking glasses go quiet, and even Marl …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8c71dd49df3",
+   "repeat": false,
+   "window": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax …",
+   "preceding": "",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax …",
+   "trials": [
+    {
+     "trial_id": "s8c71dd49df3-m",
+     "role": "main",
+     "target_id": "s8c71dd49df3",
+     "options": [
+      {
+       "stim_id": "sc5d0b9fb144",
+       "text": "fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …"
+      },
+      {
+       "stim_id": "s57d70604b18",
+       "text": "evasion becomes an existential act. To think is to be, and to be is to owe — unless you refuse the premise entirely …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se90c797e6b6",
+   "repeat": true,
+   "window": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, …",
+   "preceding": "",
+   "full": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, …",
+   "trials": [
+    {
+     "trial_id": "se90c797e6b6-m",
+     "role": "main",
+     "target_id": "se90c797e6b6",
+     "options": [
+      {
+       "stim_id": "s2db29b18b85",
+       "text": "the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday …"
+      },
+      {
+       "stim_id": "s7534f66b1ea",
+       "text": "the moon seemed to grow farther away with every spin, and the ground below him, the same cracked parking lot where he practiced each night, held him back with a stubborn …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0eb713147f3",
+   "repeat": false,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end …",
+   "trials": [
+    {
+     "trial_id": "s0eb713147f3-m",
+     "role": "main",
+     "target_id": "s0eb713147f3",
+     "options": [
+      {
+       "stim_id": "sba25d9c6e4c",
+       "text": "of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …"
+      },
+      {
+       "stim_id": "sbebdab2a327",
+       "text": "of the island's shoreline, he stood at the water's edge, gazing out at the vast expanse of sea stretching before him. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s090a7ff0584",
+   "repeat": false,
+   "window": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "preceding": "",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "trials": [
+    {
+     "trial_id": "s090a7ff0584-m",
+     "role": "main",
+     "target_id": "s090a7ff0584",
+     "options": [
+      {
+       "stim_id": "s28e4dffc472",
+       "text": "a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began …"
+      },
+      {
+       "stim_id": "sdd041ce06b3",
+       "text": "chbacked old man, bleeding from a gash on his temple, crouched behind an overturned crate. Three figures in patched leather blocked the alley …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6be2068b890",
+   "repeat": false,
+   "window": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "preceding": "",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "trials": [
+    {
+     "trial_id": "s6be2068b890-m",
+     "role": "main",
+     "target_id": "s6be2068b890",
+     "options": [
+      {
+       "stim_id": "s630677e0773",
+       "text": "d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on …"
+      },
+      {
+       "stim_id": "s1ad312807ea",
+       "text": "dled into a shimmering veil that hovered, then swooped, as if drawn by some unseen force. The air was crisp with the scent of damp earth and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se13f2d5fa16",
+   "repeat": true,
+   "window": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "preceding": "",
+   "full": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "trials": [
+    {
+     "trial_id": "se13f2d5fa16-m",
+     "role": "main",
+     "target_id": "se13f2d5fa16",
+     "options": [
+      {
+       "stim_id": "s8ad5c0be4c1",
+       "text": "biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about …"
+      },
+      {
+       "stim_id": "s06ea92508c8",
+       "text": "nature. As Elara wandered through the forest with Zephyr by her side, the llama's advanced sensors picked up a faint signal emanating …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74dcbee0b4d",
+   "repeat": false,
+   "window": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha …",
+   "preceding": "",
+   "full": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha …",
+   "trials": [
+    {
+     "trial_id": "s74dcbee0b4d-m",
+     "role": "main",
+     "target_id": "s74dcbee0b4d",
+     "options": [
+      {
+       "stim_id": "sfd747d3e9ab",
+       "text": "d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had …"
+      },
+      {
+       "stim_id": "sb6055377630",
+       "text": "d grown up listening to her parents' stories of the old days, when they were part of a traveling circus that would …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96de83d454c",
+   "repeat": false,
+   "window": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential …",
+   "preceding": "",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential …",
+   "trials": [
+    {
+     "trial_id": "s96de83d454c-m",
+     "role": "main",
+     "target_id": "s96de83d454c",
+     "options": [
+      {
+       "stim_id": "s4d46897902a",
+       "text": "yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea …"
+      },
+      {
+       "stim_id": "sef1f7bff07e",
+       "text": "yacht, as the club members jokingly called the battered old rowing boat that Magnus had bought with the club's membership fees two summers earlier. It …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc02cabd480c",
+   "repeat": false,
+   "window": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly …",
+   "preceding": "",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly …",
+   "trials": [
+    {
+     "trial_id": "sc02cabd480c-m",
+     "role": "main",
+     "target_id": "sc02cabd480c",
+     "options": [
+      {
+       "stim_id": "s57a97921b03",
+       "text": "bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …"
+      },
+      {
+       "stim_id": "s609accda117",
+       "text": "bump his leafy green top against the low-hanging branches of the old apple tree, sending a shower of startled ladybugs tumbling to the ground. His siblings thought it was …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 66,
+ "repeat_block_ids": [
+  "s4bb2fe6cf41",
+  "s5edfed3473b"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s4bb2fe6cf41",
+   "repeat": true,
+   "window": "However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "preceding": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to.",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "trials": [
+    {
+     "trial_id": "s4bb2fe6cf41-m",
+     "role": "main",
+     "target_id": "s4bb2fe6cf41",
+     "options": [
+      {
+       "stim_id": "sd8136369768",
+       "text": "go straight back home, but realized that he didn't know what way to go. He tried to use his nose, but the many smells of the city …"
+      },
+      {
+       "stim_id": "sead9412d527",
+       "text": "hide but remembered his original adventure was to explore, not to find trouble. As he darted through the garden fences, he noticed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9812a4738a4",
+   "repeat": false,
+   "window": "He even offered his peers teaching classes to help, but it didn't matter. He was just on another level. For step two, Carl practiced new knitting techniques involving impossible hand-eye coordination analysis. He read numerous research papers on how the mind works with muscles. This elevated his technique by magnitudes greater than any non-übermensch could understand. However, for the third and final step, Carl realized he had to take it to an even higher level. …",
+   "preceding": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive preparations. He researched every little detail of the process to optimize his knitting speed. His peers looked at his dedication and thought \"there's no way I'm gonna I'm gonna train my fingers and hands for hours every single day! Carl was humble and obviously dedicated.",
+   "full": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive preparations. He researched every little detail of the process to optimize his knitting speed. His peers looked at his dedication and thought \"there's no way I'm gonna I'm gonna train my fingers and hands for hours every single day! Carl was humble and obviously dedicated. He even offered his peers teaching classes to help, but it didn't matter. He was just on another level. For step two, Carl practiced new knitting techniques involving impossible hand-eye coordination analysis. He read numerous research papers on how the mind works with muscles. This elevated his technique by magnitudes greater than any non-übermensch could understand. However, for the third and final step, Carl realized he had to take it to an even higher level. …",
+   "trials": [
+    {
+     "trial_id": "s9812a4738a4-m",
+     "role": "main",
+     "target_id": "s9812a4738a4",
+     "options": [
+      {
+       "stim_id": "s65b56f18c4f",
+       "text": "All throughout his learning he experimented in different environments. And in nature. He didn't only knit with yarn but began knitting with various things such as …"
+      },
+      {
+       "stim_id": "s50f72522eca",
+       "text": "He began to experiment with innovative yarns, some of which were infused with micro-circuits and conductive fibers, allowing him to knit complex electronic textiles …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s88aad43eec3",
+   "repeat": false,
+   "window": "And \"planes can't fly that high,\" a clever man once said. But she didn't believe it. If a dog could be sent to the moon and survive on the way back and she could survive all the rollercoasters in six different continents all over the globe, she could damn well survive a trip to outer space. After all, she wasn't just any old lady. She was a grandma who survived raising 10 grandchildren and dealt with multiple ex-lovers, who weren't as spicy in bed …",
+   "preceding": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those melons to fake her pets' smashed heads to get the insurance money that was set to make her a billionaire. She always dreamed of getting on a big private jet and flying to outer space with all her friends: she had none.",
+   "full": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those melons to fake her pets' smashed heads to get the insurance money that was set to make her a billionaire. She always dreamed of getting on a big private jet and flying to outer space with all her friends: she had none. And \"planes can't fly that high,\" a clever man once said. But she didn't believe it. If a dog could be sent to the moon and survive on the way back and she could survive all the rollercoasters in six different continents all over the globe, she could damn well survive a trip to outer space. After all, she wasn't just any old lady. She was a grandma who survived raising 10 grandchildren and dealt with multiple ex-lovers, who weren't as spicy in bed …",
+   "trials": [
+    {
+     "trial_id": "s88aad43eec3-m",
+     "role": "main",
+     "target_id": "s88aad43eec3",
+     "options": [
+      {
+       "stim_id": "s69f18f3591a",
+       "text": "as Mike Tyson on cocaine. \"Mike Tyson on cocaine is the best sexual partner a woman can experience,\" her niece had always said to …"
+      },
+      {
+       "stim_id": "se8623e53d8a",
+       "text": "as she'd hoped. Gertrud had lived through wars, heartbreaks, and disco, which made her tougher than titanium wrapped in leather …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f50e058b2c",
+   "repeat": false,
+   "window": "Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "preceding": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening.",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "trials": [
+    {
+     "trial_id": "s3f50e058b2c-m",
+     "role": "main",
+     "target_id": "s3f50e058b2c",
+     "options": [
+      {
+       "stim_id": "s5bfb7db982a",
+       "text": "map thus became the starting point of their next adventure. Only now they needed to decide how they were going …"
+      },
+      {
+       "stim_id": "sdd83fdee930",
+       "text": "island was marked with a large, ominous-looking X, and a notation in the margin that read \"Erebus Isle\" in a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0405b0c8e61",
+   "repeat": false,
+   "window": "The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "preceding": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck.",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck. The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "trials": [
+    {
+     "trial_id": "s0405b0c8e61-m",
+     "role": "main",
+     "target_id": "s0405b0c8e61",
+     "options": [
+      {
+       "stim_id": "s9fb405484b7",
+       "text": "her father's old bracelet hanging on the wall. The light moved, as if it had come to life. Emily was stunned by …"
+      },
+      {
+       "stim_id": "s0ecc46e3bf6",
+       "text": "the symbols seemed to glow with a pulsing light, almost as if they were breathing. She reached out a trembling …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s72c7bc637e8",
+   "repeat": false,
+   "window": "She felt a pang of sorrow mixed with a longing for those simple, joyful moments. Determined to honor her grandmother's memory, Lila decided to recreate her lavender cookies using only butter. She had lost everything else, since she lost her grandmother. She couldn't get up in the morning and she had lost her job. The pain was too intense, and the world seemed colorless without her grandmother's warmth. But as she mixed the butter, flour, and carefully chosen lavender, she found solace in the familiar …",
+   "preceding": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time, she spent with her grandmother in the countryside. Her grandmother used to bake lavender cookies; their scent filled the air, mingling with the blossoms in the garden. Lila decided to go home. She missed her grandmother, and she just got reminded about how the grandfather took both of their lives a year ago.",
+   "full": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time, she spent with her grandmother in the countryside. Her grandmother used to bake lavender cookies; their scent filled the air, mingling with the blossoms in the garden. Lila decided to go home. She missed her grandmother, and she just got reminded about how the grandfather took both of their lives a year ago. She felt a pang of sorrow mixed with a longing for those simple, joyful moments. Determined to honor her grandmother's memory, Lila decided to recreate her lavender cookies using only butter. She had lost everything else, since she lost her grandmother. She couldn't get up in the morning and she had lost her job. The pain was too intense, and the world seemed colorless without her grandmother's warmth. But as she mixed the butter, flour, and carefully chosen lavender, she found solace in the familiar …",
+   "trials": [
+    {
+     "trial_id": "s72c7bc637e8-m",
+     "role": "main",
+     "target_id": "s72c7bc637e8",
+     "options": [
+      {
+       "stim_id": "sae73f52463d",
+       "text": "smell of butter. God damn, she loved butter. She once just ate a whole stick of butter because she had nothing left …"
+      },
+      {
+       "stim_id": "sd34dc9d60cf",
+       "text": "scent. Each stir of the spoon brought back sweet memories, and the kitchen slowly filled with the comforting aroma …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa00a9ed26c0",
+   "repeat": false,
+   "window": "His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "preceding": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter.",
+   "full": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter. His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "trials": [
+    {
+     "trial_id": "sa00a9ed26c0-m",
+     "role": "main",
+     "target_id": "sa00a9ed26c0",
+     "options": [
+      {
+       "stim_id": "s7df6381aa39",
+       "text": "vessel, marveling at the intricate carvings and ancient design. Inside, he finds remnants of long-forgotten artifacts, covered in a thin layer of frost. The …"
+      },
+      {
+       "stim_id": "s290d483df04",
+       "text": "vessel, grateful for the unexpected shelter. Inside, the air is colder but still a reprieve from the fury of the storm outside. The walls are lined with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": false,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "s5b9ec71b217",
+       "text": "disappeared, leaving Mia bewildered and questioning her senses. She quickly scribbled a note in her journal about the encounter, her heart pounding. Determined to uncover the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": true,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "s7df07c61f2c",
+       "text": "Determined, Isabelle pushed aside the memories of her brother's skepticism and focused on the task ahead. She approached the dilapidated library, a place that had been abandoned …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se77dd4bbbdb",
+   "repeat": false,
+   "window": "One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "trials": [
+    {
+     "trial_id": "se77dd4bbbdb-m",
+     "role": "main",
+     "target_id": "se77dd4bbbdb",
+     "options": [
+      {
+       "stim_id": "s2b61dbbf381",
+       "text": "local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus …"
+      },
+      {
+       "stim_id": "s16d8a54c7af",
+       "text": "local elections, running as an independent candidate with a charismatic campaign that resonated deeply with the people of Aarhus. His message of change and reform struck a chord, and soon …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

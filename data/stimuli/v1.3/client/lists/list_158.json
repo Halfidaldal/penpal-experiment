@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 158,
+ "repeat_block_ids": [
+  "sbd9f0bafb53",
+  "s226b9ac475f"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfc097760551",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s73b1f8e0dfe",
+       "text": "and she felt an inexplicable sense of calm, as if she had known him before. Magnus smiled again, and this time, his eyes crinkled at the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74adaf91828",
+   "repeat": false,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "trials": [
+    {
+     "trial_id": "s74adaf91828-m",
+     "role": "main",
+     "target_id": "s74adaf91828",
+     "options": [
+      {
+       "stim_id": "s0925b4cfa46",
+       "text": "pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms …"
+      },
+      {
+       "stim_id": "s39ca24e0e1e",
+       "text": "pass, little frog, not until you answer my riddle.\" The great toad's voice rolled between the trunks like thunder, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4dac71eb299",
+   "repeat": false,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "s4dac71eb299-m",
+     "role": "main",
+     "target_id": "s4dac71eb299",
+     "options": [
+      {
+       "stim_id": "s1a5c5f7c78a",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "sce60ddadc28",
+       "text": "fox caught in a ring of silver thorns. It did not whimper when she approached, but watched her with eyes bright …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbd9f0bafb53",
+   "repeat": true,
+   "window": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "preceding": "",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "trials": [
+    {
+     "trial_id": "sbd9f0bafb53-m",
+     "role": "main",
+     "target_id": "sbd9f0bafb53",
+     "options": [
+      {
+       "stim_id": "se9e148a1de6",
+       "text": "loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared …"
+      },
+      {
+       "stim_id": "s7f62cc278d7",
+       "text": "crossed his path, he stumbled upon a small, mysterious shop with a sign that read \"Curios and Antiques.\" The shop's window display caught his eye, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se416700f1aa",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "trials": [
+    {
+     "trial_id": "se416700f1aa-m",
+     "role": "main",
+     "target_id": "se416700f1aa",
+     "options": [
+      {
+       "stim_id": "s40c05b6b174",
+       "text": "slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …"
+      },
+      {
+       "stim_id": "s8cc6584ff62",
+       "text": "first noticed it, a subtle change in the rhythm of the waves, a slight disturbance that seemed to coincide with every …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb31fc713ff1",
+   "repeat": false,
+   "window": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …",
+   "preceding": "",
+   "full": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …",
+   "trials": [
+    {
+     "trial_id": "sb31fc713ff1-m",
+     "role": "main",
+     "target_id": "sb31fc713ff1",
+     "options": [
+      {
+       "stim_id": "sac696e7a288",
+       "text": "he had not given up on his dream of creating something for himself. \"I was wondering which, um, type of, um..\" She …"
+      },
+      {
+       "stim_id": "seb26ad6df43",
+       "text": "something about the way Lila stood there, twisting a paint-stained cuff between her fingers, made him set his pen …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s226b9ac475f",
+   "repeat": true,
+   "window": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s226b9ac475f-m",
+     "role": "main",
+     "target_id": "s226b9ac475f",
+     "options": [
+      {
+       "stim_id": "s890bb145e2b",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "s68cecda856e",
+       "text": "seemed to have come from a dozen different lands. There were glass lanterns that glowed without flames, a brass compass whose needle spun lazily …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8593ee336f7",
+   "repeat": false,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "trials": [
+    {
+     "trial_id": "s8593ee336f7-m",
+     "role": "main",
+     "target_id": "s8593ee336f7",
+     "options": [
+      {
+       "stim_id": "s157c75eabc7",
+       "text": "a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …"
+      },
+      {
+       "stim_id": "sc9ead2f08be",
+       "text": "a long and secret quest, though no one in the village could say what he was searching for. Every autumn, when the fog crept down from the hills, the old woman would …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se6e16c3c4de",
+   "repeat": false,
+   "window": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "preceding": "",
+   "full": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "trials": [
+    {
+     "trial_id": "se6e16c3c4de-m",
+     "role": "main",
+     "target_id": "se6e16c3c4de",
+     "options": [
+      {
+       "stim_id": "se58299f60d0",
+       "text": "reach, and they never seem to stop multiplying. But Clara, my sister, has this way of making even the most skeptical of us believe in something magical. One day …"
+      },
+      {
+       "stim_id": "sa1daa1bc8b3",
+       "text": "reach, nibbling the lettuce I planted in the spring, staring at me with those flat, unbothered black eyes as if I were the intruder in my own backyard. There's …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c1a71988bc",
+   "repeat": false,
+   "window": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "preceding": "",
+   "full": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "trials": [
+    {
+     "trial_id": "s4c1a71988bc-m",
+     "role": "main",
+     "target_id": "s4c1a71988bc",
+     "options": [
+      {
+       "stim_id": "s9cc75fb1dd7",
+       "text": "narrow, winding streets of Ravenswood, where the smell of salt and fish filled the air, and the sound of gulls crying overhead was a constant reminder of the sea …"
+      },
+      {
+       "stim_id": "sf7a7f6dd911",
+       "text": "safe paths above the beach, and her father would go quiet whenever the subject arose, as if the caves had taken something from him long before Ava was born …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 161,
+ "repeat_block_ids": [
+  "sfc1197bb7dc",
+  "s8593ee336f7"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sba972185eca",
+   "repeat": false,
+   "window": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "preceding": "",
+   "full": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "trials": [
+    {
+     "trial_id": "sba972185eca-m",
+     "role": "main",
+     "target_id": "sba972185eca",
+     "options": [
+      {
+       "stim_id": "s178a2e8d41a",
+       "text": "clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those …"
+      },
+      {
+       "stim_id": "sa45d3514b01",
+       "text": "feed them anymore, though the thought lingered uncomfortably in her chest like a swallowed stone. The neighbors gathered around …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s02058a9e46f",
+   "repeat": false,
+   "window": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much …",
+   "preceding": "",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much …",
+   "trials": [
+    {
+     "trial_id": "s02058a9e46f-m",
+     "role": "main",
+     "target_id": "s02058a9e46f",
+     "options": [
+      {
+       "stim_id": "saf0d9b4e832",
+       "text": "of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …"
+      },
+      {
+       "stim_id": "sa70fe426827",
+       "text": "of a nature person — her calendar was a wall of glass towers and quarterly projections, and she had learned to read a room faster than she could read weather. But the hills …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8c71dd49df3",
+   "repeat": false,
+   "window": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax …",
+   "preceding": "",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax …",
+   "trials": [
+    {
+     "trial_id": "s8c71dd49df3-m",
+     "role": "main",
+     "target_id": "s8c71dd49df3",
+     "options": [
+      {
+       "stim_id": "sc5d0b9fb144",
+       "text": "fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …"
+      },
+      {
+       "stim_id": "sb54e263255f",
+       "text": "evasion becomes not just a financial decision, but an existential crisis. The weight of secrecy and the thrill of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc1197bb7dc",
+   "repeat": true,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "trials": [
+    {
+     "trial_id": "sfc1197bb7dc-m",
+     "role": "main",
+     "target_id": "sfc1197bb7dc",
+     "options": [
+      {
+       "stim_id": "sd09ed072a63",
+       "text": "how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he …"
+      },
+      {
+       "stim_id": "s1f2eec3a71a",
+       "text": "whether to trust his eyes or the rope in his hands. He trusted the rope. He knelt at the edge where the grass of his island gave way to something that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5cd0cb1bddf",
+   "repeat": false,
+   "window": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: …",
+   "preceding": "",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: …",
+   "trials": [
+    {
+     "trial_id": "s5cd0cb1bddf-m",
+     "role": "main",
+     "target_id": "s5cd0cb1bddf",
+     "options": [
+      {
+       "stim_id": "sdce03d50079",
+       "text": "From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find …"
+      },
+      {
+       "stim_id": "sd5ef6f22f45",
+       "text": "the collapsed overpass that made a bridge over the sulfur flats, the stairwell in the old bank building where you could still find …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb4eb7d6749",
+   "repeat": false,
+   "window": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "preceding": "",
+   "full": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "trials": [
+    {
+     "trial_id": "scb4eb7d6749-m",
+     "role": "main",
+     "target_id": "scb4eb7d6749",
+     "options": [
+      {
+       "stim_id": "s96ae4b9e230",
+       "text": "on the dark floor. Everyone looked at Mother and spilled drink on the floor, before her insistent eyes finally led the rest of the group to …"
+      },
+      {
+       "stim_id": "sbcdacb56ee7",
+       "text": "across the room, and for a moment, the only sound was the tinkling of the shards and the soft hiss of the melting ice, until her mother's …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6fee72f51cc",
+   "repeat": false,
+   "window": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "preceding": "",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "trials": [
+    {
+     "trial_id": "s6fee72f51cc-m",
+     "role": "main",
+     "target_id": "s6fee72f51cc",
+     "options": [
+      {
+       "stim_id": "sca3839237d1",
+       "text": "she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the …"
+      },
+      {
+       "stim_id": "saeab6a849fc",
+       "text": "the sun sank low and painted the waves in copper and rose, Eliana would climb the weathered rocks at the edge of the shore …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8593ee336f7",
+   "repeat": true,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "trials": [
+    {
+     "trial_id": "s8593ee336f7-m",
+     "role": "main",
+     "target_id": "s8593ee336f7",
+     "options": [
+      {
+       "stim_id": "s157c75eabc7",
+       "text": "a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …"
+      },
+      {
+       "stim_id": "s076f1c3126c",
+       "text": "ce cursed by an evil sorcerer who had been jealous of his popularity. The curse had turned the prince into a beast, and only true love's kiss could break it …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se7019f136ff",
+   "repeat": false,
+   "window": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "preceding": "",
+   "full": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "trials": [
+    {
+     "trial_id": "se7019f136ff-m",
+     "role": "main",
+     "target_id": "se7019f136ff",
+     "options": [
+      {
+       "stim_id": "s89965e4f9a4",
+       "text": "the village, whispers often labeling her as such. But Elara's heart was resilient, her spirit unbroken. With each fall, she learned to adapt, finding other ways …"
+      },
+      {
+       "stim_id": "s38fcabacb96",
+       "text": "the village, in the cruel words of the other children, who chanted it whenever she passed the well or the bakery or the old stone bridge. Elara never answered …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s09da7c6bb8c",
+   "repeat": false,
+   "window": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a …",
+   "preceding": "",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a …",
+   "trials": [
+    {
+     "trial_id": "s09da7c6bb8c-m",
+     "role": "main",
+     "target_id": "s09da7c6bb8c",
+     "options": [
+      {
+       "stim_id": "s2cfd152f8b3",
+       "text": "steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …"
+      },
+      {
+       "stim_id": "s44bddef1ff1",
+       "text": "little faster with every step, because Elara had learned to count the way the dunkle people moved — not like shadows thrown by lamplight, but like something that remembered …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

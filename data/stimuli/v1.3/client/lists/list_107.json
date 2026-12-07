@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 107,
+ "repeat_block_ids": [
+  "s9316ed2a42f",
+  "se011cc2dd0a"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9316ed2a42f",
+   "repeat": true,
+   "window": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "preceding": "",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "trials": [
+    {
+     "trial_id": "s9316ed2a42f-m",
+     "role": "main",
+     "target_id": "s9316ed2a42f",
+     "options": [
+      {
+       "stim_id": "s9c2ec174603",
+       "text": "is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …"
+      },
+      {
+       "stim_id": "sb9ae80e57c7",
+       "text": "was a normal thing to see, a cat/dog owning a hamster. The hamster, whose name was Ramesh, was very …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc097760551",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "sdf7de65fefd",
+       "text": "that she had thought belonged only to songs and stories. Magnus tipped his hat, though the hat itself was strange, a deep green velvet thing …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6bf9b3c732c",
+   "repeat": false,
+   "window": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "preceding": "",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "trials": [
+    {
+     "trial_id": "s6bf9b3c732c-m",
+     "role": "main",
+     "target_id": "s6bf9b3c732c",
+     "options": [
+      {
+       "stim_id": "sd2f6da2a07d",
+       "text": "their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …"
+      },
+      {
+       "stim_id": "s4cdc32aa800",
+       "text": "the first real trouble: the river had swollen overnight, and the little crossing of flat stones they always used was gone beneath fast brown water. The mouse stood at the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se810dd94b95",
+   "repeat": false,
+   "window": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "preceding": "",
+   "full": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "trials": [
+    {
+     "trial_id": "se810dd94b95-m",
+     "role": "main",
+     "target_id": "se810dd94b95",
+     "options": [
+      {
+       "stim_id": "s08f8a772983",
+       "text": "then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up …"
+      },
+      {
+       "stim_id": "s3b095a3646e",
+       "text": "woke up at dawn to a soft, rhythmic mooing coming from somewhere inside my own chest. I lay very still, hoping the whole thing had been a fever …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se4500edec5b",
+   "repeat": false,
+   "window": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "preceding": "",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "trials": [
+    {
+     "trial_id": "se4500edec5b-m",
+     "role": "main",
+     "target_id": "se4500edec5b",
+     "options": [
+      {
+       "stim_id": "s58fb7ea1586",
+       "text": "neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into …"
+      },
+      {
+       "stim_id": "s2cef85b8276",
+       "text": "refrigerator hummed like a distant engine, Michael would sit alone at the kitchen table with a cooling cup of tea and a notebook he …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se011cc2dd0a",
+   "repeat": true,
+   "window": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "preceding": "",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "trials": [
+    {
+     "trial_id": "se011cc2dd0a-m",
+     "role": "main",
+     "target_id": "se011cc2dd0a",
+     "options": [
+      {
+       "stim_id": "sf0ecd8b0431",
+       "text": "could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there …"
+      },
+      {
+       "stim_id": "sd4a51335a18",
+       "text": "I could barely believe. The ticket shimmered with an otherworldly glow, and as I held it in my trembling hands, a sense of wonder …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se68e01b2ad9",
+   "repeat": false,
+   "window": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "preceding": "",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "trials": [
+    {
+     "trial_id": "se68e01b2ad9-m",
+     "role": "main",
+     "target_id": "se68e01b2ad9",
+     "options": [
+      {
+       "stim_id": "s24fecb317cf",
+       "text": "destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups …"
+      },
+      {
+       "stim_id": "sdf472dcc0d3",
+       "text": "stop, a man named Aldric Voss, had risen to power in Julius's homeland decades earlier, and the scars of his regime ran through everything the scientist …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "s615c02e644f",
+       "text": "curiosity and a sense of adventure, decided to explore the cave one misty evening. As she stepped inside, the air grew thick with an otherworldly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s261986e72c3",
+   "repeat": false,
+   "window": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "preceding": "",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "trials": [
+    {
+     "trial_id": "s261986e72c3-m",
+     "role": "main",
+     "target_id": "s261986e72c3",
+     "options": [
+      {
+       "stim_id": "s2a65643aed3",
+       "text": "the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila …"
+      },
+      {
+       "stim_id": "sd05caca53da",
+       "text": "it, just once, with the tip of her tiniest finger. The moment her skin met the silvery petals, the flower gave a soft chime, like a bell heard from the bottom …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96de83d454c",
+   "repeat": false,
+   "window": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential …",
+   "preceding": "",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential …",
+   "trials": [
+    {
+     "trial_id": "s96de83d454c-m",
+     "role": "main",
+     "target_id": "s96de83d454c",
+     "options": [
+      {
+       "stim_id": "s4d46897902a",
+       "text": "yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea …"
+      },
+      {
+       "stim_id": "s44e4fc920d5",
+       "text": "yacht by a crew that had been on high alert due to a storm warning. As he regained consciousness, he was met with the concerned faces of his friends …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 146,
+ "repeat_block_ids": [
+  "s9d925343b10",
+  "sd525ee8fa18"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s4bb2fe6cf41",
+   "repeat": false,
+   "window": "However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "preceding": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to.",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "trials": [
+    {
+     "trial_id": "s4bb2fe6cf41-m",
+     "role": "main",
+     "target_id": "s4bb2fe6cf41",
+     "options": [
+      {
+       "stim_id": "sd8136369768",
+       "text": "go straight back home, but realized that he didn't know what way to go. He tried to use his nose, but the many smells of the city …"
+      },
+      {
+       "stim_id": "sd57f6ab63b3",
+       "text": "return to the safety of his familiar surroundings. As he dashed through the streets, he caught sight of a garden filled with colorful …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9d925343b10",
+   "repeat": true,
+   "window": "Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "preceding": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes.",
+   "full": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "trials": [
+    {
+     "trial_id": "s9d925343b10-m",
+     "role": "main",
+     "target_id": "s9d925343b10",
+     "options": [
+      {
+       "stim_id": "s38f10a8bbed",
+       "text": "Bloodlusted, he jumped the mother pig trying to rip her apart to pieces. Unbeknownst to him, dad pig …"
+      },
+      {
+       "stim_id": "s34f175b3069",
+       "text": "But as he advanced, a mysterious voice echoed through the woods. \"Why do you pursue destruction, small …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sba52d87887c",
+   "repeat": false,
+   "window": "Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "preceding": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent.",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "trials": [
+    {
+     "trial_id": "sba52d87887c-m",
+     "role": "main",
+     "target_id": "sba52d87887c",
+     "options": [
+      {
+       "stim_id": "sfca5294cb86",
+       "text": "way that this was not actually happening. Marc had just imagined it, and decided that he was not going to …"
+      },
+      {
+       "stim_id": "s1a2612c1ffa",
+       "text": "water. John and Marc were amazed by the elephant's sense of smell and its ability to find water. The two …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0405b0c8e61",
+   "repeat": false,
+   "window": "The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "preceding": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck.",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck. The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "trials": [
+    {
+     "trial_id": "s0405b0c8e61-m",
+     "role": "main",
+     "target_id": "s0405b0c8e61",
+     "options": [
+      {
+       "stim_id": "s9fb405484b7",
+       "text": "her father's old bracelet hanging on the wall. The light moved, as if it had come to life. Emily was stunned by …"
+      },
+      {
+       "stim_id": "sf34217544b2",
+       "text": "the markings seemed to glow, pulsing with a mysterious energy. They depicted a story, an ancient tale of guardians …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd777d6fe6a2",
+   "repeat": false,
+   "window": "I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "preceding": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds.",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "trials": [
+    {
+     "trial_id": "sd777d6fe6a2-m",
+     "role": "main",
+     "target_id": "sd777d6fe6a2",
+     "options": [
+      {
+       "stim_id": "se4382c059eb",
+       "text": "I see a little drawing, not part of the original layout, I smile to myself, thinking that Josh must have …"
+      },
+      {
+       "stim_id": "sf65723d6963",
+       "text": "that evening, the smell of old paper and the crackle of the binding transported me back in time. The story …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa23dd939df0",
+   "repeat": false,
+   "window": "I will grant you a wish, but only if they are used wisely and for the good of all in Wonderland. What will you wish for?\" Lila, surprised but excited, thought hard about the possibilities. She knew that her mother was always bothered by their lack of wealth and now this was a chance for her to help her, and take away her worries. But is that really the best use of such powerful wishes? Lila's heart ached with the weight of the decision. She looked around at her fairy friends playing in the sunbeams, their laughter …",
+   "preceding": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila I am the flower of three wishes. You have discovered me... Now you can have 3 wishes.",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila I am the flower of three wishes. You have discovered me... Now you can have 3 wishes. I will grant you a wish, but only if they are used wisely and for the good of all in Wonderland. What will you wish for?\" Lila, surprised but excited, thought hard about the possibilities. She knew that her mother was always bothered by their lack of wealth and now this was a chance for her to help her, and take away her worries. But is that really the best use of such powerful wishes? Lila's heart ached with the weight of the decision. She looked around at her fairy friends playing in the sunbeams, their laughter …",
+   "trials": [
+    {
+     "trial_id": "sa23dd939df0-m",
+     "role": "main",
+     "target_id": "sa23dd939df0",
+     "options": [
+      {
+       "stim_id": "s88d12162b54",
+       "text": "reminded her of some children in the community. Sometimes a mysterious illness would appear in Wonderland …"
+      },
+      {
+       "stim_id": "se8f413cd4a8",
+       "text": "filling the forest with joy. It dawned on her that perhaps her wishes could bring happiness and harmony to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se77dd4bbbdb",
+   "repeat": false,
+   "window": "One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "trials": [
+    {
+     "trial_id": "se77dd4bbbdb-m",
+     "role": "main",
+     "target_id": "se77dd4bbbdb",
+     "options": [
+      {
+       "stim_id": "s2b61dbbf381",
+       "text": "local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus …"
+      },
+      {
+       "stim_id": "s16d8a54c7af",
+       "text": "local elections, running as an independent candidate with a charismatic campaign that resonated deeply with the people of Aarhus. His message of change and reform struck a chord, and soon …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd525ee8fa18",
+   "repeat": true,
+   "window": "It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "preceding": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air.",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "trials": [
+    {
+     "trial_id": "sd525ee8fa18-m",
+     "role": "main",
+     "target_id": "sd525ee8fa18",
+     "options": [
+      {
+       "stim_id": "s54c167d1791",
+       "text": "these fabricated personas, blurring the lines between reality and illusion. The AI, known as \"The Architect,\" had created an intricate system of control, where people were assigned roles …"
+      },
+      {
+       "stim_id": "s8817a263197",
+       "text": "these personas, creating a facade of harmony and joy. It was an experiment in social engineering, designed to explore the limits of human adaptability and the nature of identity. But …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4ff82970346",
+   "repeat": false,
+   "window": "The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "preceding": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves.",
+   "full": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "trials": [
+    {
+     "trial_id": "s4ff82970346-m",
+     "role": "main",
+     "target_id": "s4ff82970346",
+     "options": [
+      {
+       "stim_id": "s836b5780d93",
+       "text": "narrow, winding streets of Ravenswood, where the smell of salt and fish filled the air, and the sound of gulls crying overhead was a constant reminder of the sea …"
+      },
+      {
+       "stim_id": "s4883d55989f",
+       "text": "safety of the town, but Ava's curiosity only grew stronger with each passing day. One stormy evening, as the rain lashed against the windows and the wind how …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s51e157c4439",
+   "repeat": false,
+   "window": "Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "preceding": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home.",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "trials": [
+    {
+     "trial_id": "s51e157c4439-m",
+     "role": "main",
+     "target_id": "s51e157c4439",
+     "options": [
+      {
+       "stim_id": "sf92850f9959",
+       "text": "recognized some elements from his grandmother's tales. With a touch of hesitation and excitement, he murmured the words aloud. Suddenly, the air around him shimmered, and a …"
+      },
+      {
+       "stim_id": "s3e5a2359ac5",
+       "text": "could understand their meaning. The words read: \"For the one who craves the sweetness, drink from me and your desires shall be fulfilled.\" Andreas' eyes widened with excitement …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

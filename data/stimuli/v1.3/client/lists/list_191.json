@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 191,
+ "repeat_block_ids": [
+  "s0eb713147f3",
+  "s190ff323b95"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s4971a10032c",
+       "text": "on the grayest mornings. After Mary passed away, the retirement home felt too quiet for Pluto. Her chair by the window sat empty, with her knitting …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0eb713147f3",
+   "repeat": true,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end …",
+   "trials": [
+    {
+     "trial_id": "s0eb713147f3-m",
+     "role": "main",
+     "target_id": "s0eb713147f3",
+     "options": [
+      {
+       "stim_id": "sba25d9c6e4c",
+       "text": "of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …"
+      },
+      {
+       "stim_id": "s4adc6302d01",
+       "text": "of the rope, he began again with a new one, and then another, until the whole island had been wrapped and unwrapped in his …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s167af1a5ec0",
+   "repeat": false,
+   "window": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, …",
+   "preceding": "",
+   "full": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, …",
+   "trials": [
+    {
+     "trial_id": "s167af1a5ec0-m",
+     "role": "main",
+     "target_id": "s167af1a5ec0",
+     "options": [
+      {
+       "stim_id": "s432ed06083c",
+       "text": "the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from …"
+      },
+      {
+       "stim_id": "s0392b91a724",
+       "text": "they did not necessarily know it well enough to pronounce each symbol while their arms trembled beneath them. The first volunteer, a linguistics major named Mara, took …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "sb0987c45ed1",
+       "text": "them from upstream — a small wooden box, no bigger than a loaf of bread, bobbing along the current with deliberate slowness, as …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se68e01b2ad9",
+   "repeat": false,
+   "window": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "preceding": "",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "trials": [
+    {
+     "trial_id": "se68e01b2ad9-m",
+     "role": "main",
+     "target_id": "se68e01b2ad9",
+     "options": [
+      {
+       "stim_id": "s24fecb317cf",
+       "text": "destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups …"
+      },
+      {
+       "stim_id": "sf3ee22b2722",
+       "text": "erase from history, a man named Viktor Kessler, had risen to power in the country of Julius's youth and left it in ruins. Julius remembered the sirens …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6be2068b890",
+   "repeat": false,
+   "window": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "preceding": "",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "trials": [
+    {
+     "trial_id": "s6be2068b890-m",
+     "role": "main",
+     "target_id": "s6be2068b890",
+     "options": [
+      {
+       "stim_id": "s630677e0773",
+       "text": "d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on …"
+      },
+      {
+       "stim_id": "s4e08f264385",
+       "text": "d, folding and unfolding against the bruised evening sky. He had come to the field every day since the accident, leaning on his cane at the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s190ff323b95",
+   "repeat": true,
+   "window": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "preceding": "",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "trials": [
+    {
+     "trial_id": "s190ff323b95-m",
+     "role": "main",
+     "target_id": "s190ff323b95",
+     "options": [
+      {
+       "stim_id": "s09d2f4da360",
+       "text": "and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me …"
+      },
+      {
+       "stim_id": "s4e490545289",
+       "text": "transporting me to far-off lands and fantastical worlds, where brave knights battled fierce dragons and magic was woven into everyday life. As I grew older …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf6a3257a384",
+   "repeat": false,
+   "window": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "preceding": "",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "trials": [
+    {
+     "trial_id": "sf6a3257a384-m",
+     "role": "main",
+     "target_id": "sf6a3257a384",
+     "options": [
+      {
+       "stim_id": "s9373315ae0d",
+       "text": "in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I …"
+      },
+      {
+       "stim_id": "s5f58cefccf8",
+       "text": "rainy Tuesday afternoon, while Josh was restocking the adventure shelf and I was dusting the oldest section near …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6c7a6de5d29",
+   "repeat": false,
+   "window": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in …",
+   "preceding": "",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in …",
+   "trials": [
+    {
+     "trial_id": "s6c7a6de5d29-m",
+     "role": "main",
+     "target_id": "s6c7a6de5d29",
+     "options": [
+      {
+       "stim_id": "s3df0471082e",
+       "text": "the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning …"
+      },
+      {
+       "stim_id": "saf495c9ab28",
+       "text": "the world, living as he did, far from the hustle and bustle of village life. He was content with his simple existence, spending his days hunting, foraging …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sead1f5dfc2d",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "sead1f5dfc2d-m",
+     "role": "main",
+     "target_id": "sead1f5dfc2d",
+     "options": [
+      {
+       "stim_id": "s446833d7c3c",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "s127e8d5b3b0",
+       "text": "follow her quietly, climbing from leaf to leaf along the underbrush so as not to be noticed. The witch muttered to herself as she walked, polishing …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

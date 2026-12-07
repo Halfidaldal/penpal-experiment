@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 170,
+ "repeat_block_ids": [
+  "sc64d1059496",
+  "scb4eb7d6749"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sde8fee4f176",
+   "repeat": false,
+   "window": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …",
+   "preceding": "",
+   "full": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …",
+   "trials": [
+    {
+     "trial_id": "sde8fee4f176-m",
+     "role": "main",
+     "target_id": "sde8fee4f176",
+     "options": [
+      {
+       "stim_id": "sfbd3fb5fafa",
+       "text": "audition for X-factor! This is how she will finally become a household pop-jazz icon! She runs to the stationary computer in their office and with shaking hands she …"
+      },
+      {
+       "stim_id": "s4d4b6c7beab",
+       "text": "get out of this small town and into the city, where she can be heard by more people, and maybe even get discovered by a talent scout. The thought excites her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc1197bb7dc",
+   "repeat": false,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "trials": [
+    {
+     "trial_id": "sfc1197bb7dc-m",
+     "role": "main",
+     "target_id": "sfc1197bb7dc",
+     "options": [
+      {
+       "stim_id": "sd09ed072a63",
+       "text": "how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he …"
+      },
+      {
+       "stim_id": "s47429f8bf60",
+       "text": "whether to laugh or cry. The rope had run out at the edge of the old stone jetty, right where the tide pulled hardest, and beyond it the sea no longer …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc64d1059496",
+   "repeat": true,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "trials": [
+    {
+     "trial_id": "sc64d1059496-m",
+     "role": "main",
+     "target_id": "sc64d1059496",
+     "options": [
+      {
+       "stim_id": "s76d4ee17101",
+       "text": "could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …"
+      },
+      {
+       "stim_id": "s0036c641687",
+       "text": "could get, wagging his tail whenever she smiled and resting quietly by her chair whenever she needed space. Now, at the retirement home …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0a0d21aeb88",
+   "repeat": false,
+   "window": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "preceding": "",
+   "full": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "trials": [
+    {
+     "trial_id": "s0a0d21aeb88-m",
+     "role": "main",
+     "target_id": "s0a0d21aeb88",
+     "options": [
+      {
+       "stim_id": "s0b8191558c3",
+       "text": "find an actual human here to talk instead of the wild animals.\" With a lot of wounds on her body, she slowly moved towards …"
+      },
+      {
+       "stim_id": "s33783dd2927",
+       "text": "finally get an answer to the feeling that had been pressing behind my eyes since morning.\" The girl stopped at the edge of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb4eb7d6749",
+   "repeat": true,
+   "window": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "preceding": "",
+   "full": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "trials": [
+    {
+     "trial_id": "scb4eb7d6749-m",
+     "role": "main",
+     "target_id": "scb4eb7d6749",
+     "options": [
+      {
+       "stim_id": "s96ae4b9e230",
+       "text": "on the dark floor. Everyone looked at Mother and spilled drink on the floor, before her insistent eyes finally led the rest of the group to …"
+      },
+      {
+       "stim_id": "s7f10cf7217f",
+       "text": "across the boards, and nobody moved to clean it up. That was the thing she would carry for thirty years—not the smell, not the singed fringe …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13cd202b519",
+   "repeat": false,
+   "window": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "preceding": "",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "trials": [
+    {
+     "trial_id": "s13cd202b519-m",
+     "role": "main",
+     "target_id": "s13cd202b519",
+     "options": [
+      {
+       "stim_id": "s304121bb44a",
+       "text": "majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …"
+      },
+      {
+       "stim_id": "sbf5c6b2a927",
+       "text": "secrets were kept by the lighthouse keeper, a quiet woman named Marit, who had tended the lamp for thirty years and never once been seen to leave the island path …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sec3180300e7",
+   "repeat": false,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "trials": [
+    {
+     "trial_id": "sec3180300e7-m",
+     "role": "main",
+     "target_id": "sec3180300e7",
+     "options": [
+      {
+       "stim_id": "sad56e85fc49",
+       "text": "the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time …"
+      },
+      {
+       "stim_id": "s34d798f2f8e",
+       "text": "the dark like thin yellow blades. They told themselves the whispers were only wind, the lake breathing through hidden cracks in the stone. But on the last Saturday …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "s6bded1f84c3",
+       "text": "curiosity and a stubborn streak she had inherited from her grandmother, decided that whispers were no substitute for answers. She waited until …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa500d84b1c2",
+   "repeat": false,
+   "window": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting …",
+   "preceding": "",
+   "full": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting …",
+   "trials": [
+    {
+     "trial_id": "sa500d84b1c2-m",
+     "role": "main",
+     "target_id": "sa500d84b1c2",
+     "options": [
+      {
+       "stim_id": "s5d94977b84a",
+       "text": "people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered …"
+      },
+      {
+       "stim_id": "sdea83dfb946",
+       "text": "people along the way that her phone was always bright with messages from different time zones. There was Elias from Lisbon, who sent her photographs of tiled rooftops at …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s416349e5e76",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s416349e5e76-m",
+     "role": "main",
+     "target_id": "s416349e5e76",
+     "options": [
+      {
+       "stim_id": "se2d7d289fee",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "s0fba44aeea5",
+       "text": "that tumbled in wild curls down her back, and eyes not blue but a deep, warm brown, like the earth after rain. Where Sophia moved with careful grace …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

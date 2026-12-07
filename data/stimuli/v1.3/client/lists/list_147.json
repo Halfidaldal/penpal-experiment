@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 147,
+ "repeat_block_ids": [
+  "sbc24c965d9a",
+  "s13cd202b519"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sda513b1200e",
+   "repeat": false,
+   "window": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "preceding": "",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "trials": [
+    {
+     "trial_id": "sda513b1200e-m",
+     "role": "main",
+     "target_id": "sda513b1200e",
+     "options": [
+      {
+       "stim_id": "s89f163e2324",
+       "text": "which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be …"
+      },
+      {
+       "stim_id": "s3ad4e552175",
+       "text": "the soft, forgiving warmth of the reef, where nothing ever changes and nothing is ever asked of you. Eddie was that kind of fish. He drifted …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6d4a1746262",
+   "repeat": false,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "trials": [
+    {
+     "trial_id": "s6d4a1746262-m",
+     "role": "main",
+     "target_id": "s6d4a1746262",
+     "options": [
+      {
+       "stim_id": "s416278b6991",
+       "text": "everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock …"
+      },
+      {
+       "stim_id": "s1041ce694e8",
+       "text": "anyone who tried to say hello. The truth was a little sadder than the gossip. Maggie hadn't always been this way. Three winters ago she …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbc24c965d9a",
+   "repeat": true,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "trials": [
+    {
+     "trial_id": "sbc24c965d9a-m",
+     "role": "main",
+     "target_id": "sbc24c965d9a",
+     "options": [
+      {
+       "stim_id": "s8aa1ac28a91",
+       "text": "he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …"
+      },
+      {
+       "stim_id": "s065103d32ff",
+       "text": "he saw a snail the size of a horse, its shell spiraling up into colors that weren't supposed to exist …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sccde0946745",
+   "repeat": false,
+   "window": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "preceding": "",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "trials": [
+    {
+     "trial_id": "sccde0946745-m",
+     "role": "main",
+     "target_id": "sccde0946745",
+     "options": [
+      {
+       "stim_id": "sc1286a48ac1",
+       "text": "having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was …"
+      },
+      {
+       "stim_id": "s3890f2ecc74",
+       "text": "a beautiful pond surrounded by tall trees, where he could swim freely and build a cozy nest, and as he wandered through the countryside, he caught glimpses …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13cd202b519",
+   "repeat": true,
+   "window": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "preceding": "",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "trials": [
+    {
+     "trial_id": "s13cd202b519-m",
+     "role": "main",
+     "target_id": "s13cd202b519",
+     "options": [
+      {
+       "stim_id": "s304121bb44a",
+       "text": "majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …"
+      },
+      {
+       "stim_id": "se855aa8ab5f",
+       "text": "town's mayor, a man named Thomas Blackwood, was at the center of this web. He was a charismatic figure, beloved by the townsfolk for his efforts in preserving …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d0f779fe85",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "trials": [
+    {
+     "trial_id": "s4d0f779fe85-m",
+     "role": "main",
+     "target_id": "s4d0f779fe85",
+     "options": [
+      {
+       "stim_id": "sec5800f90fc",
+       "text": "unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area …"
+      },
+      {
+       "stim_id": "s4dfb0a12878",
+       "text": "natural phenomena. However, Sophia's curiosity overpowered her fear. She had heard tales of a hidden cave within the mountain that contained ancient …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s4f5872c4061",
+       "text": "forgotten forum thread, buried deep beneath years of unrelated posts. A retired nurse had written about an old herbal tonic …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf87c1bc35ce",
+   "repeat": false,
+   "window": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "preceding": "",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "trials": [
+    {
+     "trial_id": "sf87c1bc35ce-m",
+     "role": "main",
+     "target_id": "sf87c1bc35ce",
+     "options": [
+      {
+       "stim_id": "s7063463ba1b",
+       "text": "Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …"
+      },
+      {
+       "stim_id": "s0903e5e6bb1",
+       "text": "but the soldiers in my uniform,\" he bellowed, his voice echoing off the stone buildings. The people below him murmured, some in agreement, others in fear …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfb82b8e55fb",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …",
+   "trials": [
+    {
+     "trial_id": "sfb82b8e55fb-m",
+     "role": "main",
+     "target_id": "sfb82b8e55fb",
+     "options": [
+      {
+       "stim_id": "sd50fcd69d0d",
+       "text": "disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie …"
+      },
+      {
+       "stim_id": "s3c84587a97c",
+       "text": "had vanished on a foggy autumn night three years before, the house had felt hollow, and her mother's silences had grown longer with each passing season. The townsfolk …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7ede4063c94",
+   "repeat": false,
+   "window": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, …",
+   "preceding": "",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, …",
+   "trials": [
+    {
+     "trial_id": "s7ede4063c94-m",
+     "role": "main",
+     "target_id": "s7ede4063c94",
+     "options": [
+      {
+       "stim_id": "s8e3be9bc58d",
+       "text": "but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …"
+      },
+      {
+       "stim_id": "s59918b9c622",
+       "text": "but Durgenhal didn't mind. He had scavenged what he could from the wreckage of a research station that had washed up on the east shore: a cracked ski goggle, two l …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

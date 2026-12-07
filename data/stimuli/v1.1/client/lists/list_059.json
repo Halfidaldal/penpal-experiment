@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 59,
+ "repeat_block_ids": [
+  "s0e429609a16",
+  "se1a332b3eb5"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2ac1cb14fe5",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "trials": [
+    {
+     "trial_id": "s2ac1cb14fe5-m",
+     "role": "main",
+     "target_id": "s2ac1cb14fe5",
+     "options": [
+      {
+       "stim_id": "sccebf22bb76",
+       "text": "love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …"
+      },
+      {
+       "stim_id": "s075e7ec47ef",
+       "text": "the way he smiled at her, his eyes crinkling at the corners as he tipped his head slightly to one side, and she felt a shiver run down her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2e4c089a600",
+   "repeat": false,
+   "window": "Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "preceding": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities.",
+   "full": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities. Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "trials": [
+    {
+     "trial_id": "s2e4c089a600-m",
+     "role": "main",
+     "target_id": "s2e4c089a600",
+     "options": [
+      {
+       "stim_id": "se6678a4fbbd",
+       "text": "his life.\" They were actually all almost at the end of their studies and started planning trips according to his travel route …"
+      },
+      {
+       "stim_id": "scc6e6e1ed52",
+       "text": "his life\", as he was going to be traveling with his new girlfriend, Emma, who was a free-spirited photographer, and she had …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s197444868b0",
+   "repeat": false,
+   "window": "The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "preceding": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food.",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "trials": [
+    {
+     "trial_id": "s197444868b0-m",
+     "role": "main",
+     "target_id": "s197444868b0",
+     "options": [
+      {
+       "stim_id": "s56d8813cae9",
+       "text": "dinner together, and one day they met Julia Roberts. She was filming Eat Pray Love. She got inspired by the beautiful friendship of the hamster and dog/cat, and …"
+      },
+      {
+       "stim_id": "s4b3092dabc5",
+       "text": "long conversations about the meaning of life and the best way to get treats from the neighbors. The hamster, whose name was Mr. Whiskers, was particularly fond …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "s819a5901078",
+       "text": "a swift spell, illuminating the alleyway and casting an eerie glow over the scene. The warriors stood firm, their swords still at the ready …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0e429609a16",
+   "repeat": true,
+   "window": "She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "preceding": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters.",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "trials": [
+    {
+     "trial_id": "s0e429609a16-m",
+     "role": "main",
+     "target_id": "s0e429609a16",
+     "options": [
+      {
+       "stim_id": "s1daa369f070",
+       "text": "and kept moving closer and closer. It was not until the ominous giant suddenly stopped. Something was wrong and she …"
+      },
+      {
+       "stim_id": "s88300d73c0f",
+       "text": "without a sound or ripple disturbing the water. From that night on, sleep eluded her. Every time she closed her eyes …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s083d5101767",
+   "repeat": false,
+   "window": "Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find supplies the ground crews cannot reach—medical kits sealed in pharmacies thirty floors up, solar batteries from rooftop installations, sometimes even books from the upper floors of collapsed …",
+   "preceding": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department.",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find supplies the ground crews cannot reach—medical kits sealed in pharmacies thirty floors up, solar batteries from rooftop installations, sometimes even books from the upper floors of collapsed …",
+   "trials": [
+    {
+     "trial_id": "s083d5101767-m",
+     "role": "main",
+     "target_id": "s083d5101767",
+     "options": [
+      {
+       "stim_id": "s66f5a4de1b0",
+       "text": "libraries. They use the books and supplies to create magic spells for restoring the world after it was broken by humans. Luckily, they …"
+      },
+      {
+       "stim_id": "sa1ed0f26c3c",
+       "text": "libraries. Each retrieval held its own dangers—unstable structures, lurking creatures mutated by the Wastes, and the unpredictable weather …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cb9b20e87c",
+   "repeat": false,
+   "window": "Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "preceding": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong.",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong. Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "trials": [
+    {
+     "trial_id": "s6cb9b20e87c-m",
+     "role": "main",
+     "target_id": "s6cb9b20e87c",
+     "options": [
+      {
+       "stim_id": "sc7d3caa194f",
+       "text": "was the delusional one. He descended the spiral stairs slowly, gripping the iron rail, questioning everything. Had there ever been a sea? His logbooks said yes …"
+      },
+      {
+       "stim_id": "saaa2bb33d27",
+       "text": "was losing his mind, the isolation of the lighthouse finally getting to him. He had always loved the solitude, the feeling of being a sentinel over the sea, but …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1c7025bf2d9",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "s1c7025bf2d9-m",
+     "role": "main",
+     "target_id": "s1c7025bf2d9",
+     "options": [
+      {
+       "stim_id": "s39106d97932",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "s271c1b2213e",
+       "text": "follow the witch discreetly, curious about her intentions. As the witch moved through the underbrush, muttering to herself, Annie clung to a blade …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a332b3eb5",
+   "repeat": true,
+   "window": "Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "preceding": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny.",
+   "full": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny. Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "trials": [
+    {
+     "trial_id": "se1a332b3eb5-m",
+     "role": "main",
+     "target_id": "se1a332b3eb5",
+     "options": [
+      {
+       "stim_id": "sa221aab9298",
+       "text": "and decided to join forces with Silly Billy, using her quick wit and his carefree nature to devise a plan to outsmart Gohda and bring prosperity back to the …"
+      },
+      {
+       "stim_id": "sa2c94bbf6c1",
+       "text": "to him mainly because she had a peculiar habit of wearing mismatched socks, which Billy found endlessly amusing. So, while chaos unfolded in Philly, Billy …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb872e1bbbe",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "trials": [
+    {
+     "trial_id": "scb872e1bbbe-m",
+     "role": "main",
+     "target_id": "scb872e1bbbe",
+     "options": [
+      {
+       "stim_id": "s6c114606e16",
+       "text": "led to a complex dance of pedestrians, each trying to navigate the bridges while respecting the ancient tradition, and it was not uncommon to see a group of people awkwardly waiting at …"
+      },
+      {
+       "stim_id": "saec663c13fb",
+       "text": "created a complex dance of timing and coordination. The villagers grew skilled at this unique form of movement, their steps precise and synchronized, as they navigated the web of wooden …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

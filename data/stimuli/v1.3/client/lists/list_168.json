@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 168,
+ "repeat_block_ids": [
+  "s6d4a1746262",
+  "sec3180300e7"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfc097760551",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s913c742078f",
+       "text": "that she had not even realized had grown dim. Magnus removed his hat with an old-fashioned little bow, the sort of gesture that belonged …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s715cbc98506",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "s715cbc98506-m",
+     "role": "main",
+     "target_id": "s715cbc98506",
+     "options": [
+      {
+       "stim_id": "sa1ec27fa2f3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "s4a68389e502",
+       "text": "that leaned over the tracks like they were whispering secrets. Cat shook dust from his tiger-striped fur and flicked one ear …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc64d1059496",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "trials": [
+    {
+     "trial_id": "sc64d1059496-m",
+     "role": "main",
+     "target_id": "sc64d1059496",
+     "options": [
+      {
+       "stim_id": "s76d4ee17101",
+       "text": "could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …"
+      },
+      {
+       "stim_id": "s9cb53d3c3de",
+       "text": "could get from her, and he loved her back with every wag of his tail. Now, sitting in the quiet hallway of the retirement home where …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6d4a1746262",
+   "repeat": true,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "trials": [
+    {
+     "trial_id": "s6d4a1746262-m",
+     "role": "main",
+     "target_id": "s6d4a1746262",
+     "options": [
+      {
+       "stim_id": "s416278b6991",
+       "text": "everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock …"
+      },
+      {
+       "stim_id": "se8386463510",
+       "text": "anyone who so much as knocked on her door. Maggie stood in the kitchen, holding the cereal box in one hand and the milk carton in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s190ff323b95",
+   "repeat": false,
+   "window": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "preceding": "",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "trials": [
+    {
+     "trial_id": "s190ff323b95-m",
+     "role": "main",
+     "target_id": "s190ff323b95",
+     "options": [
+      {
+       "stim_id": "s09d2f4da360",
+       "text": "and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me …"
+      },
+      {
+       "stim_id": "s50d393c58b5",
+       "text": "transporting me to far-off lands and igniting a fire within me that couldn't be tamed. As I grew older, the longing to experience the world beyond our …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sec3180300e7",
+   "repeat": true,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "trials": [
+    {
+     "trial_id": "sec3180300e7-m",
+     "role": "main",
+     "target_id": "sec3180300e7",
+     "options": [
+      {
+       "stim_id": "sad56e85fc49",
+       "text": "the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time …"
+      },
+      {
+       "stim_id": "s56d7f5a831a",
+       "text": "the darkness like fragile lifelines, until they reached the hidden chamber deep within the earth, where a single shaft of light from above illuminated a glittering …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65846ad0369",
+   "repeat": false,
+   "window": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "preceding": "",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "trials": [
+    {
+     "trial_id": "s65846ad0369-m",
+     "role": "main",
+     "target_id": "s65846ad0369",
+     "options": [
+      {
+       "stim_id": "s2522258aef4",
+       "text": "but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp …"
+      },
+      {
+       "stim_id": "s5997d3f6538",
+       "text": "she had found over the years. One golden autumn afternoon, while Laura and Emily were busy building a lean-to out of fallen branches, Mia wandered …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s914c8f54db1",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "trials": [
+    {
+     "trial_id": "s914c8f54db1-m",
+     "role": "main",
+     "target_id": "s914c8f54db1",
+     "options": [
+      {
+       "stim_id": "s369a0faa150",
+       "text": "looking at the door. But as I stand in the busy street, I realize that it may not be their relationship which is tense, but my …"
+      },
+      {
+       "stim_id": "s1925d0b1fe7",
+       "text": "sliding toward the closed bedroom door as if it were a weather report he could not change. He poured tea he did not drink. He …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s041bb6440c9",
+   "repeat": false,
+   "window": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes …",
+   "preceding": "",
+   "full": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes …",
+   "trials": [
+    {
+     "trial_id": "s041bb6440c9-m",
+     "role": "main",
+     "target_id": "s041bb6440c9",
+     "options": [
+      {
+       "stim_id": "s14682e721f2",
+       "text": "whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest. As …"
+      },
+      {
+       "stim_id": "s45bb5201a3b",
+       "text": "unease among the villagers, who recall the stories of the sorcerer's unbridled power and the devastating consequences of his failed experiment. The boy, named …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s53dee5e1330",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …",
+   "trials": [
+    {
+     "trial_id": "s53dee5e1330-m",
+     "role": "main",
+     "target_id": "s53dee5e1330",
+     "options": [
+      {
+       "stim_id": "s6c8fe29b743",
+       "text": "glass was old, fogged at the edges, and tonight it seemed to catch the fading light strangely—holding it a moment too long, as if reluctant …"
+      },
+      {
+       "stim_id": "s7e1fb4a61ec",
+       "text": "flickering light of the lantern cast eerie shadows on the walls as he worked, and he felt a shiver run down his spine as he caught a glimpse …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

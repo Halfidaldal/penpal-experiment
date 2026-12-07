@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 158,
+ "repeat_block_ids": [
+  "s10155603e35",
+  "s1c7025bf2d9"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s197444868b0",
+   "repeat": false,
+   "window": "The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "preceding": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food.",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "trials": [
+    {
+     "trial_id": "s197444868b0-m",
+     "role": "main",
+     "target_id": "s197444868b0",
+     "options": [
+      {
+       "stim_id": "s56d8813cae9",
+       "text": "dinner together, and one day they met Julia Roberts. She was filming Eat Pray Love. She got inspired by the beautiful friendship of the hamster and dog/cat, and …"
+      },
+      {
+       "stim_id": "sfe96bf5d1c9",
+       "text": "arguments about whether curry should have raisins in it. The hamster insisted yes, the dog said absolutely not. They would debate this for hours while sitting on …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s25a0221cb05",
+   "repeat": false,
+   "window": "Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "trials": [
+    {
+     "trial_id": "s25a0221cb05-m",
+     "role": "main",
+     "target_id": "s25a0221cb05",
+     "options": [
+      {
+       "stim_id": "s254238a839e",
+       "text": "tV of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen …"
+      },
+      {
+       "stim_id": "s4f17c0556fb",
+       "text": "cloud, and from there, to the minds of all those she loved, a direct neural upload of this serene and intimate moment. The thought sent …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s10155603e35",
+   "repeat": true,
+   "window": "He made a stand in the middle of the town square and just started selling potatoes. In the corner of his eye he noticed a shady figure wandering the market stalls with dubious intent. The shady figure got closer and closer and the farmer now saw a big tall man with a long jacket and black boots. The figure was closing in towards Bobby. Alarmed, he grabbed all of his potatoes and started to eat …",
+   "preceding": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with poison. He figured out that he could use this kind of poison for other purposes. For good and for bad. He chose bad. He went then to breed one million billion poison potatoes and loaded them all in his truck. He drove it into town to sell all the potatoes he had.",
+   "full": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with poison. He figured out that he could use this kind of poison for other purposes. For good and for bad. He chose bad. He went then to breed one million billion poison potatoes and loaded them all in his truck. He drove it into town to sell all the potatoes he had. He made a stand in the middle of the town square and just started selling potatoes. In the corner of his eye he noticed a shady figure wandering the market stalls with dubious intent. The shady figure got closer and closer and the farmer now saw a big tall man with a long jacket and black boots. The figure was closing in towards Bobby. Alarmed, he grabbed all of his potatoes and started to eat …",
+   "trials": [
+    {
+     "trial_id": "s10155603e35-m",
+     "role": "main",
+     "target_id": "s10155603e35",
+     "options": [
+      {
+       "stim_id": "s2e602ce4e3c",
+       "text": "all the potatoes. He just kept on eating and eating and eating until he fell to the floor. He then woke up later …"
+      },
+      {
+       "stim_id": "sbc180cad0df",
+       "text": "them rapidly, one by one, as if trying to consume all the evidence, but the poison from the potatoes started to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s083d5101767",
+   "repeat": false,
+   "window": "Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find supplies the ground crews cannot reach—medical kits sealed in pharmacies thirty floors up, solar batteries from rooftop installations, sometimes even books from the upper floors of collapsed …",
+   "preceding": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department.",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find supplies the ground crews cannot reach—medical kits sealed in pharmacies thirty floors up, solar batteries from rooftop installations, sometimes even books from the upper floors of collapsed …",
+   "trials": [
+    {
+     "trial_id": "s083d5101767-m",
+     "role": "main",
+     "target_id": "s083d5101767",
+     "options": [
+      {
+       "stim_id": "s66f5a4de1b0",
+       "text": "libraries. They use the books and supplies to create magic spells for restoring the world after it was broken by humans. Luckily, they …"
+      },
+      {
+       "stim_id": "s7bb40c90de9",
+       "text": "libraries. Each item is crucial, a lifeline for those in the base. One bitter winter, while the skies were a muted gray and the air …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc149409d585",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "trials": [
+    {
+     "trial_id": "sc149409d585-m",
+     "role": "main",
+     "target_id": "sc149409d585",
+     "options": [
+      {
+       "stim_id": "s61711e09fda",
+       "text": "required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …"
+      },
+      {
+       "stim_id": "s3daf95f6f38",
+       "text": "had been passed down through generations in a leather-bound book kept in the highest cathedral. The pattern wasn't merely about …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s161c5f98d77",
+   "repeat": false,
+   "window": "The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within …",
+   "trials": [
+    {
+     "trial_id": "s161c5f98d77-m",
+     "role": "main",
+     "target_id": "s161c5f98d77",
+     "options": [
+      {
+       "stim_id": "s1ff0d0694a0",
+       "text": "she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …"
+      },
+      {
+       "stim_id": "sc095c943fc2",
+       "text": "its heavy folds, Magdalena thought she heard a sound—a distant melody carried by the wind. It was haunting and familiar, reminding …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8bfb4c2b9be",
+   "repeat": false,
+   "window": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "preceding": "",
+   "full": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "trials": [
+    {
+     "trial_id": "s8bfb4c2b9be-m",
+     "role": "main",
+     "target_id": "s8bfb4c2b9be",
+     "options": [
+      {
+       "stim_id": "sc6252414191",
+       "text": "them to create dishes that are not only delicious but also nourishing. People from nearby villages often come to her small cottage, seeking her culinary wisdom and the healing properties of her …"
+      },
+      {
+       "stim_id": "sb16004c27da",
+       "text": "them to create dishes that are not only delicious, but also visually stunning. The villagers would often gather at her small cottage, mesmerized by the way she could transform a simple …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1c7025bf2d9",
+   "repeat": true,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "s1c7025bf2d9-m",
+     "role": "main",
+     "target_id": "s1c7025bf2d9",
+     "options": [
+      {
+       "stim_id": "s39106d97932",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "se1707599346",
+       "text": "take matters into her own tiny hands. She followed the witch discreetly, determined to find a way to stop her from causing harm. As the witch …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": false,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "sf1ead97f78c",
+       "text": "She pressed forward, the lantern casting long shadows against crumbling brick walls. The seventh accident had happened just hours ago—another building collapsed, another family …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4667ca93794",
+   "repeat": false,
+   "window": "But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "preceding": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages.",
+   "full": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "trials": [
+    {
+     "trial_id": "s4667ca93794-m",
+     "role": "main",
+     "target_id": "s4667ca93794",
+     "options": [
+      {
+       "stim_id": "s4ebd0fb6b5d",
+       "text": "regret his decision for a moment. The city's vibrant atmosphere and the warmth of its people quickly made him feel at home. Every day, he would visit cafes, parks …"
+      },
+      {
+       "stim_id": "sd0365db31f6",
+       "text": "regret his choice. The city was a vibrant tapestry of languages, with people speaking Dutch, English, and a myriad of other tongues. Gustav's long neck allowed him …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

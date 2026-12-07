@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 69,
+ "repeat_block_ids": [
+  "s28556dde0ac",
+  "sec3180300e7"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": true,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s74cf77b36da",
+       "text": "them, carried by the gentle current. As it drew closer, they saw it was a small, intricately carved wooden box, partially submerged …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6d4a1746262",
+   "repeat": false,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "trials": [
+    {
+     "trial_id": "s6d4a1746262-m",
+     "role": "main",
+     "target_id": "s6d4a1746262",
+     "options": [
+      {
+       "stim_id": "s416278b6991",
+       "text": "everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock …"
+      },
+      {
+       "stim_id": "s16393ad3f81",
+       "text": "anyone who dared knock on her door to ask whether she was all right. They meant well, most of them — Mrs. Petrie from number twelve with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbc24c965d9a",
+   "repeat": false,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "trials": [
+    {
+     "trial_id": "sbc24c965d9a-m",
+     "role": "main",
+     "target_id": "sbc24c965d9a",
+     "options": [
+      {
+       "stim_id": "s8aa1ac28a91",
+       "text": "he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …"
+      },
+      {
+       "stim_id": "sd4a7c5b107c",
+       "text": "he saw the tallest snail he had ever seen, its shell painted with swirling colors that seemed to shift …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4dac71eb299",
+   "repeat": false,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "s4dac71eb299-m",
+     "role": "main",
+     "target_id": "s4dac71eb299",
+     "options": [
+      {
+       "stim_id": "s1a5c5f7c78a",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "s4f6c25070b3",
+       "text": "fox caught in a tangle of silver thorns. It did not cry out when she approached, but watched her with eyes like …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5bd970256a5",
+   "repeat": false,
+   "window": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne …",
+   "preceding": "",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne …",
+   "trials": [
+    {
+     "trial_id": "s5bd970256a5-m",
+     "role": "main",
+     "target_id": "s5bd970256a5",
+     "options": [
+      {
+       "stim_id": "s55fd5967dc6",
+       "text": "said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …"
+      },
+      {
+       "stim_id": "sc5e3e4c6f7f",
+       "text": "wisdom, set down the half-built gadget she had been tinkering with and looked up into his sprawling branches. \"Show me,\" she challenged …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac9a0010f8e",
+   "repeat": false,
+   "window": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "preceding": "",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "trials": [
+    {
+     "trial_id": "sac9a0010f8e-m",
+     "role": "main",
+     "target_id": "sac9a0010f8e",
+     "options": [
+      {
+       "stim_id": "s6c96c9e3357",
+       "text": "hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi …"
+      },
+      {
+       "stim_id": "s37413648968",
+       "text": "crime against the forest itself. The townsfolk left saucers of milk on their doorsteps each evening—not out of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d0f779fe85",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "trials": [
+    {
+     "trial_id": "s4d0f779fe85-m",
+     "role": "main",
+     "target_id": "s4d0f779fe85",
+     "options": [
+      {
+       "stim_id": "sec5800f90fc",
+       "text": "unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area …"
+      },
+      {
+       "stim_id": "sd22dbc3dc1d",
+       "text": "seen creatures that roamed its slopes after dusk. Sophia had heard every warning a hundred times—from the baker with flour on his sleeves, from the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sec3180300e7",
+   "repeat": true,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "trials": [
+    {
+     "trial_id": "sec3180300e7-m",
+     "role": "main",
+     "target_id": "sec3180300e7",
+     "options": [
+      {
+       "stim_id": "sad56e85fc49",
+       "text": "the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time …"
+      },
+      {
+       "stim_id": "seeb0e8d36a4",
+       "text": "the gloom like thin silver blades. On the last day of that summer, when they were both twelve, Max's beam caught something neither of them had seen before: a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd31c998d95f",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …",
+   "trials": [
+    {
+     "trial_id": "sd31c998d95f-m",
+     "role": "main",
+     "target_id": "sd31c998d95f",
+     "options": [
+      {
+       "stim_id": "sd1b5386b1a2",
+       "text": "not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes …"
+      },
+      {
+       "stim_id": "sa67f6a41e44",
+       "text": "not hit the rocks below. Instead, she felt cold water close around her—not the violent churn of the surf she knew, but something still and vast, like sinking …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s66e13eaf984",
+   "repeat": false,
+   "window": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life …",
+   "preceding": "",
+   "full": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life …",
+   "trials": [
+    {
+     "trial_id": "s66e13eaf984-m",
+     "role": "main",
+     "target_id": "s66e13eaf984",
+     "options": [
+      {
+       "stim_id": "s7c325984bbd",
+       "text": "had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …"
+      },
+      {
+       "stim_id": "s055527bf150",
+       "text": "had a way of pressing his dreams into the small corners of his day. His name was Daniel, and the little repair shop he ran on Alder Street kept him busy from sunrise until …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 107,
+ "repeat_block_ids": [
+  "s97a19633022",
+  "s4e8bc28148e"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s25a0221cb05",
+   "repeat": false,
+   "window": "Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "trials": [
+    {
+     "trial_id": "s25a0221cb05-m",
+     "role": "main",
+     "target_id": "s25a0221cb05",
+     "options": [
+      {
+       "stim_id": "s254238a839e",
+       "text": "tV of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen …"
+      },
+      {
+       "stim_id": "s3e07e602785",
+       "text": "cloud, and then to the minds of all those she cared about, allowing them to experience this serenity alongside her. The idea seemed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2ac1cb14fe5",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "trials": [
+    {
+     "trial_id": "s2ac1cb14fe5-m",
+     "role": "main",
+     "target_id": "s2ac1cb14fe5",
+     "options": [
+      {
+       "stim_id": "sccebf22bb76",
+       "text": "love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …"
+      },
+      {
+       "stim_id": "sbe3f41b164c",
+       "text": "his gentle smile, the way it crinkled the corners of his eyes. \"I'm sorry,\" Magnus said, his voice warm like honey, \"I didn't mean …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbcab7d15de5",
+   "repeat": false,
+   "window": "Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms and the master toad told Bob to fuck off. So, fuck off, Bob did. Again walking through the endless forest, in deep and …",
+   "preceding": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something.",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms and the master toad told Bob to fuck off. So, fuck off, Bob did. Again walking through the endless forest, in deep and …",
+   "trials": [
+    {
+     "trial_id": "sbcab7d15de5-m",
+     "role": "main",
+     "target_id": "sbcab7d15de5",
+     "options": [
+      {
+       "stim_id": "s989cf0bb34c",
+       "text": "mossy darkness. While walking he heard the sound of running water and all of a sudden he was looking at a massive waterfall. After eating all the shrooms and …"
+      },
+      {
+       "stim_id": "s534f0433260",
+       "text": "contemplative silence, Bob wondered why the master toad had been so hostile. The shrooms were still making everything shimmer and sway around him. Through the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8249ccf511d",
+   "repeat": false,
+   "window": "She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "preceding": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine.",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine. She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "trials": [
+    {
+     "trial_id": "s8249ccf511d-m",
+     "role": "main",
+     "target_id": "s8249ccf511d",
+     "options": [
+      {
+       "stim_id": "saf9add62917",
+       "text": "am fine, but thanks.\" The man looked amused at Mara, and then went inside again. Mara was relieved. But moments after he …"
+      },
+      {
+       "stim_id": "sd6588e75c9f",
+       "text": "guess I could use a hand,\" she replied, a bit embarrassed. As the young man approached, the lighthouse beam swept over …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s97a19633022",
+   "repeat": true,
+   "window": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "preceding": "",
+   "full": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "trials": [
+    {
+     "trial_id": "s97a19633022-m",
+     "role": "main",
+     "target_id": "s97a19633022",
+     "options": [
+      {
+       "stim_id": "s1e9cc0ba879",
+       "text": "valgkort laid out on the table. Sooooo many options. What would his mother say? Argh, it is of no use. The dilemma was even still thundering in his …"
+      },
+      {
+       "stim_id": "s07439e5c20d",
+       "text": "eyes wandered to the old wooden clock on the wall, its gentle ticking a soothing sound that seemed to echo the quiet rhythm of his own heartbeat. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb0ceb46fa4d",
+   "repeat": false,
+   "window": "As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "preceding": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder.",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "trials": [
+    {
+     "trial_id": "sb0ceb46fa4d-m",
+     "role": "main",
+     "target_id": "sb0ceb46fa4d",
+     "options": [
+      {
+       "stim_id": "sead830f4498",
+       "text": "at the end of the brush, being lathered against the walls. His secret. His secret only. But problems arose the first day …"
+      },
+      {
+       "stim_id": "s3bc4bb33007",
+       "text": "on his fingers, the sound of the typewriter keys - these were the sensory triggers that transported him back to those early …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96cc60a937d",
+   "repeat": false,
+   "window": "From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "preceding": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests.",
+   "full": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "trials": [
+    {
+     "trial_id": "s96cc60a937d-m",
+     "role": "main",
+     "target_id": "s96cc60a937d",
+     "options": [
+      {
+       "stim_id": "s7dd8e7c5125",
+       "text": "the village, whispers often labeling her as such. But Elara's heart was resilient, her spirit unbroken. With each fall, she learned to adapt, finding other ways …"
+      },
+      {
+       "stim_id": "sbd812b845d6",
+       "text": "the village. The other children would whisper and point, and even some adults shook their heads in disappointment. But Elara's grandmother, a wise woman with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": false,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "s02886b3159e",
+       "text": "snow would fall. That evening, Frida placed the skis carefully in their gear shed, running her fingers along the smooth surface one more time. The pink and black …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4e8bc28148e",
+   "repeat": true,
+   "window": "The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "preceding": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill.",
+   "full": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "trials": [
+    {
+     "trial_id": "s4e8bc28148e-m",
+     "role": "main",
+     "target_id": "s4e8bc28148e",
+     "options": [
+      {
+       "stim_id": "s30ad90edca1",
+       "text": "collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …"
+      },
+      {
+       "stim_id": "se5d0a04e4fc",
+       "text": "current stash was dwindling, and the familiar stories were beginning to feel like worn paths in her mind, comforting but unchallenging. She longed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13e13b2ede9",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s13e13b2ede9-m",
+     "role": "main",
+     "target_id": "s13e13b2ede9",
+     "options": [
+      {
+       "stim_id": "sb8075ab1d94",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "s07950fff75f",
+       "text": "and eyes like polished onyx, sharp and full of mischief. Despite their differences, they were the best of friends, sharing every adventure and dream …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

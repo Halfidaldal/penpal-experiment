@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 110,
+ "repeat_block_ids": [
+  "s9d5050516cc",
+  "s226b9ac475f"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sde8fee4f176",
+   "repeat": false,
+   "window": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …",
+   "preceding": "",
+   "full": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …",
+   "trials": [
+    {
+     "trial_id": "sde8fee4f176-m",
+     "role": "main",
+     "target_id": "sde8fee4f176",
+     "options": [
+      {
+       "stim_id": "sfbd3fb5fafa",
+       "text": "audition for X-factor! This is how she will finally become a household pop-jazz icon! She runs to the stationary computer in their office and with shaking hands she …"
+      },
+      {
+       "stim_id": "s38732b34873",
+       "text": "record a demo and send it to the local radio station, maybe they'll play it and she'll get discovered. The thought sends a thrill through her, and she finishes her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9d5050516cc",
+   "repeat": true,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "trials": [
+    {
+     "trial_id": "s9d5050516cc-m",
+     "role": "main",
+     "target_id": "s9d5050516cc",
+     "options": [
+      {
+       "stim_id": "sa477b92000f",
+       "text": "sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …"
+      },
+      {
+       "stim_id": "s9aa033c1933",
+       "text": "blush of the horizon, and for a moment she forgot her loneliness. She knelt among the petals and whispered her secret dream …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7d8db838772",
+   "repeat": false,
+   "window": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "preceding": "",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "trials": [
+    {
+     "trial_id": "s7d8db838772-m",
+     "role": "main",
+     "target_id": "s7d8db838772",
+     "options": [
+      {
+       "stim_id": "seb1ed4e3746",
+       "text": "to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that …"
+      },
+      {
+       "stim_id": "s287ecb4c718",
+       "text": "to see the colorful array of cat treats and maybe even get a sneak peek at the mysterious cans and packets that his human always …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a8eb579bc8",
+   "repeat": false,
+   "window": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "s8a8eb579bc8-m",
+     "role": "main",
+     "target_id": "s8a8eb579bc8",
+     "options": [
+      {
+       "stim_id": "sffea279b345",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s066a2bafd60",
+       "text": "up her partying lifestyle, so the king and queen called upon the wisest men in the land to come up with a solution to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8b31080e209",
+   "repeat": false,
+   "window": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s8b31080e209-m",
+     "role": "main",
+     "target_id": "s8b31080e209",
+     "options": [
+      {
+       "stim_id": "sf6bb7d69dec",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "sc2d686b9902",
+       "text": "that a Norwegian research station had lost in a storm two winters back. He named it the Umbrellacycle, which Halfdan said sounded like a disease you caught …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8593ee336f7",
+   "repeat": false,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "trials": [
+    {
+     "trial_id": "s8593ee336f7-m",
+     "role": "main",
+     "target_id": "s8593ee336f7",
+     "options": [
+      {
+       "stim_id": "s157c75eabc7",
+       "text": "a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …"
+      },
+      {
+       "stim_id": "s160e8669ca8",
+       "text": "a quest to break an old curse that had settled over the castle long ago, a curse that kept the great gates sealed to outsiders and left the towers wrapped in a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13cd202b519",
+   "repeat": false,
+   "window": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "preceding": "",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "trials": [
+    {
+     "trial_id": "s13cd202b519-m",
+     "role": "main",
+     "target_id": "s13cd202b519",
+     "options": [
+      {
+       "stim_id": "s304121bb44a",
+       "text": "majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …"
+      },
+      {
+       "stim_id": "sbf5c6b2a927",
+       "text": "secrets were kept by the lighthouse keeper, a quiet woman named Marit, who had tended the lamp for thirty years and never once been seen to leave the island path …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s226b9ac475f",
+   "repeat": true,
+   "window": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s226b9ac475f-m",
+     "role": "main",
+     "target_id": "s226b9ac475f",
+     "options": [
+      {
+       "stim_id": "s890bb145e2b",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "see76ed5765a",
+       "text": "swung and rattled in the wind: brass spyglasses with green lenses, jars of glittering sand, scarves that seemed to change color when they flutter …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2390b10f814",
+   "repeat": false,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time. …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time. …",
+   "trials": [
+    {
+     "trial_id": "s2390b10f814-m",
+     "role": "main",
+     "target_id": "s2390b10f814",
+     "options": [
+      {
+       "stim_id": "scbef4e35dab",
+       "text": "The air was warmer and carried a sweet, floral scent. The cave walls glowed with a soft, bioluminescent light, casting everything in a surreal, azure hue …"
+      },
+      {
+       "stim_id": "sd9b8c97106b",
+       "text": "The mud had given way to smooth stone, worn into shallow dips by countless footsteps, and the cave's ceiling had vanished into a sky streaked with violet …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c1a71988bc",
+   "repeat": false,
+   "window": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "preceding": "",
+   "full": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "trials": [
+    {
+     "trial_id": "s4c1a71988bc-m",
+     "role": "main",
+     "target_id": "s4c1a71988bc",
+     "options": [
+      {
+       "stim_id": "s9cc75fb1dd7",
+       "text": "narrow, winding streets of Ravenswood, where the smell of salt and fish filled the air, and the sound of gulls crying overhead was a constant reminder of the sea …"
+      },
+      {
+       "stim_id": "s008acfec44f",
+       "text": "path that wound along the clifftops, but warnings only seemed to feed the pull. One gray morning, with the tide far out and the gulls strangely silent, Ava noticed …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

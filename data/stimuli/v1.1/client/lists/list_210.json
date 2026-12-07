@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 210,
+ "repeat_block_ids": [
+  "sc10d9b51162",
+  "sd525ee8fa18"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sc10d9b51162",
+   "repeat": true,
+   "window": "The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "preceding": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him.",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "trials": [
+    {
+     "trial_id": "sc10d9b51162-m",
+     "role": "main",
+     "target_id": "sc10d9b51162",
+     "options": [
+      {
+       "stim_id": "s46045e040f2",
+       "text": "crook comb, was for once an advantage. He went on multiple dates, but the duckling thought he was too pretty for the \"ugly creatures\" as he …"
+      },
+      {
+       "stim_id": "s88b5b082a4b",
+       "text": "wobbly gait didn't matter there. Encouraged, the little duck decided to embrace his uniqueness. He started a blog about being an ugly duck …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2ac1cb14fe5",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "trials": [
+    {
+     "trial_id": "s2ac1cb14fe5-m",
+     "role": "main",
+     "target_id": "s2ac1cb14fe5",
+     "options": [
+      {
+       "stim_id": "sccebf22bb76",
+       "text": "love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …"
+      },
+      {
+       "stim_id": "s5212763db1e",
+       "text": "his confident smile and the warm glint in his eyes. He seemed familiar, as if she had met him in another life. Magnus paused, extending a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cf8c839587",
+   "repeat": false,
+   "window": "It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "preceding": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes.",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "trials": [
+    {
+     "trial_id": "s6cf8c839587-m",
+     "role": "main",
+     "target_id": "s6cf8c839587",
+     "options": [
+      {
+       "stim_id": "s4f08b9b196c",
+       "text": "more challenging, but also much more fun! He soon found a group of nine friends on the ocean to sail with. These …"
+      },
+      {
+       "stim_id": "s845d588abe7",
+       "text": "vaster than he'd imagined, with every journey bringing new lands, people, and mysteries. The boy, now a young man …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8493e2f9ae6",
+   "repeat": false,
+   "window": "The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "preceding": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive.",
+   "full": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "trials": [
+    {
+     "trial_id": "s8493e2f9ae6-m",
+     "role": "main",
+     "target_id": "s8493e2f9ae6",
+     "options": [
+      {
+       "stim_id": "s7daf6eb5caa",
+       "text": "glimpse of light she pursued into the small village near her cabin on the outskirts of the woods. The light was so …"
+      },
+      {
+       "stim_id": "s65362961fb0",
+       "text": "sound like distant singing, she ventured deeper than ever before. The trees grew thicker, their trunks twisted into …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5a5bce54803",
+   "repeat": false,
+   "window": "They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "preceding": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom.",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "trials": [
+    {
+     "trial_id": "s5a5bce54803-m",
+     "role": "main",
+     "target_id": "s5a5bce54803",
+     "options": [
+      {
+       "stim_id": "s26d8f0d6b98",
+       "text": "their unity and to represent the light and hope that were so inherent to the kingdom's community. People admired the two princesses and held …"
+      },
+      {
+       "stim_id": "s59c331ad9d4",
+       "text": "their royal lineage. Though different in appearance, the sisters shared a bond tighter than any decree. Sophia, known for her wisdom, often …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7fb260774c6",
+   "repeat": false,
+   "window": "A thing Mia still struggled to talk about, even though five years had passed. The orb sat on a small velvet cushion beside her bunk, catching light in ways that defied physics—sometimes swirling sometimes glistening with more than twenty colours at once, truly a magnificent thing that orb. Pretty unreal actually, but Mia knew better than most that the line between illusion and reality was thinner than audiences believed. Tonight's performance in Prague would be special. …",
+   "preceding": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had were precious beyond measure—her grandmother's silk scarves that shimmered with impossible colors, a deck of cards so worn the edges felt like velvet, and most importantly the glass orb she got when her mother died from cancer.",
+   "full": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had were precious beyond measure—her grandmother's silk scarves that shimmered with impossible colors, a deck of cards so worn the edges felt like velvet, and most importantly the glass orb she got when her mother died from cancer. A thing Mia still struggled to talk about, even though five years had passed. The orb sat on a small velvet cushion beside her bunk, catching light in ways that defied physics—sometimes swirling sometimes glistening with more than twenty colours at once, truly a magnificent thing that orb. Pretty unreal actually, but Mia knew better than most that the line between illusion and reality was thinner than audiences believed. Tonight's performance in Prague would be special. …",
+   "trials": [
+    {
+     "trial_id": "s7fb260774c6-m",
+     "role": "main",
+     "target_id": "s7fb260774c6",
+     "options": [
+      {
+       "stim_id": "s2ebf7736cc6",
+       "text": "Five newcomers had joined the troupe since last performance, and all of the audience were excited to get to know …"
+      },
+      {
+       "stim_id": "s2fe20b52c22",
+       "text": "Mia was going to debut her latest trick, one she had been working on in secret for months. The trick involved the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": false,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "sb76518fdc2c",
+       "text": "snowflakes would gently fall on the mountains, signaling their return to the slopes. As they drove, the anticipation was palpable, their conversation filled with plans …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1c7025bf2d9",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "s1c7025bf2d9-m",
+     "role": "main",
+     "target_id": "s1c7025bf2d9",
+     "options": [
+      {
+       "stim_id": "s39106d97932",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "s271c1b2213e",
+       "text": "follow the witch discreetly, curious about her intentions. As the witch moved through the underbrush, muttering to herself, Annie clung to a blade …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc3ec7113717",
+   "repeat": false,
+   "window": "She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "trials": [
+    {
+     "trial_id": "sc3ec7113717-m",
+     "role": "main",
+     "target_id": "sc3ec7113717",
+     "options": [
+      {
+       "stim_id": "s0832e5eaf46",
+       "text": "massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …"
+      },
+      {
+       "stim_id": "sc5d3a55bf26",
+       "text": "massive form somehow shrinking to fit the space. In the dim light, she listened to the arias, her heart swelling with each note. From that day on, every …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd525ee8fa18",
+   "repeat": true,
+   "window": "It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "preceding": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air.",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "trials": [
+    {
+     "trial_id": "sd525ee8fa18-m",
+     "role": "main",
+     "target_id": "sd525ee8fa18",
+     "options": [
+      {
+       "stim_id": "s54c167d1791",
+       "text": "these fabricated personas, blurring the lines between reality and illusion. The AI, known as \"The Architect,\" had created an intricate system of control, where people were assigned roles …"
+      },
+      {
+       "stim_id": "s8344a7a41d0",
+       "text": "these identities. It crafted intricate backstories, hobbies, and even emotions, weaving a tapestry of deception so seamless that even those who wore the masks often lost sight of their …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

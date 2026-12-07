@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 101,
+ "repeat_block_ids": [
+  "sce7d20244ec",
+  "se77dd4bbbdb"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sd7ed567fdbb",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "sd7ed567fdbb-m",
+     "role": "main",
+     "target_id": "sd7ed567fdbb",
+     "options": [
+      {
+       "stim_id": "s872949c6de3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "sc77e2bf3cb9",
+       "text": "swaying in shadows that seemed to whisper secrets. Cat's whiskers twitched nervously as unfamiliar scents filled the air—moss …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2965a87fa88",
+   "repeat": false,
+   "window": "This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "preceding": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him.",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "trials": [
+    {
+     "trial_id": "s2965a87fa88-m",
+     "role": "main",
+     "target_id": "s2965a87fa88",
+     "options": [
+      {
+       "stim_id": "sae05a682140",
+       "text": "circus master would finally let him juggle his collection of hairless mice the way he had always hoped he would. He couldn't wait to see the crowd's faces …"
+      },
+      {
+       "stim_id": "sd5a554ac24e",
+       "text": "circus had come to Maiopy. As he reached the square, he saw a grand tent with colorful stripes and vibrant flags fluttering in the breeze. A sense of wonder …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "see5541a4b3c",
+   "repeat": false,
+   "window": "Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "A girl with a dream, many moons ago, a young maiden lived in a tower.",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "see5541a4b3c-m",
+     "role": "main",
+     "target_id": "see5541a4b3c",
+     "options": [
+      {
+       "stim_id": "sb46cd8c594d",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "sece8dd3ee53",
+       "text": "cottage tucked between ancient oaks. Smoke curled from its chimney, and warm light glowed from within. The maiden …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s72c7bc637e8",
+   "repeat": false,
+   "window": "She felt a pang of sorrow mixed with a longing for those simple, joyful moments. Determined to honor her grandmother's memory, Lila decided to recreate her lavender cookies using only butter. She had lost everything else, since she lost her grandmother. She couldn't get up in the morning and she had lost her job. The pain was too intense, and the world seemed colorless without her grandmother's warmth. But as she mixed the butter, flour, and carefully chosen lavender, she found solace in the familiar …",
+   "preceding": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time, she spent with her grandmother in the countryside. Her grandmother used to bake lavender cookies; their scent filled the air, mingling with the blossoms in the garden. Lila decided to go home. She missed her grandmother, and she just got reminded about how the grandfather took both of their lives a year ago.",
+   "full": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time, she spent with her grandmother in the countryside. Her grandmother used to bake lavender cookies; their scent filled the air, mingling with the blossoms in the garden. Lila decided to go home. She missed her grandmother, and she just got reminded about how the grandfather took both of their lives a year ago. She felt a pang of sorrow mixed with a longing for those simple, joyful moments. Determined to honor her grandmother's memory, Lila decided to recreate her lavender cookies using only butter. She had lost everything else, since she lost her grandmother. She couldn't get up in the morning and she had lost her job. The pain was too intense, and the world seemed colorless without her grandmother's warmth. But as she mixed the butter, flour, and carefully chosen lavender, she found solace in the familiar …",
+   "trials": [
+    {
+     "trial_id": "s72c7bc637e8-m",
+     "role": "main",
+     "target_id": "s72c7bc637e8",
+     "options": [
+      {
+       "stim_id": "sae73f52463d",
+       "text": "smell of butter. God damn, she loved butter. She once just ate a whole stick of butter because she had nothing left …"
+      },
+      {
+       "stim_id": "s4be78c81cad",
+       "text": "rituals of baking, the gentle stirring and measuring that seemed to calm her racing thoughts. The aroma of lavender …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sce7d20244ec",
+   "repeat": true,
+   "window": "People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi had a peculiar habit of showing up at key moments in people's lives, as if guiding or warning them. Many townsfolk believed its presence was a sign that something significant was about …",
+   "preceding": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi.",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi had a peculiar habit of showing up at key moments in people's lives, as if guiding or warning them. Many townsfolk believed its presence was a sign that something significant was about …",
+   "trials": [
+    {
+     "trial_id": "sce7d20244ec-m",
+     "role": "main",
+     "target_id": "sce7d20244ec",
+     "options": [
+      {
+       "stim_id": "sbfc24728da2",
+       "text": "to occur, the corgi purge. An event where all black and white corgis disappear. Nobody knows how or what the …"
+      },
+      {
+       "stim_id": "sf1b88113398",
+       "text": "to unfold, and they would often pause, watching the corgi's slow and deliberate movements, as if searching for …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s79352b7d900",
+   "repeat": false,
+   "window": "No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\".",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\". No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "trials": [
+    {
+     "trial_id": "s79352b7d900-m",
+     "role": "main",
+     "target_id": "s79352b7d900",
+     "options": [
+      {
+       "stim_id": "sd250ed3c680",
+       "text": "and moved through the dark parts of the village. She was not to be seen, as this in fact was …"
+      },
+      {
+       "stim_id": "sa247acbaf1a",
+       "text": "of the village and made her way toward the prairie. The night air was cool and thick with the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se77dd4bbbdb",
+   "repeat": true,
+   "window": "One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "trials": [
+    {
+     "trial_id": "se77dd4bbbdb-m",
+     "role": "main",
+     "target_id": "se77dd4bbbdb",
+     "options": [
+      {
+       "stim_id": "s2b61dbbf381",
+       "text": "local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus …"
+      },
+      {
+       "stim_id": "se1cb1b9728b",
+       "text": "race for a local council position, driven by a desire to make meaningful changes in his community. His platform focused on environmental reforms, inspired by his harrowing encounter with the sea …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saba49c6d13b",
+   "repeat": false,
+   "window": "Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark.",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "trials": [
+    {
+     "trial_id": "saba49c6d13b-m",
+     "role": "main",
+     "target_id": "saba49c6d13b",
+     "options": [
+      {
+       "stim_id": "s1ba7d8ad0a5",
+       "text": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship …"
+      },
+      {
+       "stim_id": "s1152edce7e9",
+       "text": "She rubbed her eyes, but the figure remained, unmistakable and troubling. It was too large and unnaturally still for a fishing boat. A sense …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s36318a5f8e4",
+   "repeat": false,
+   "window": "As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "preceding": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest.",
+   "full": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest. As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "trials": [
+    {
+     "trial_id": "s36318a5f8e4-m",
+     "role": "main",
+     "target_id": "s36318a5f8e4",
+     "options": [
+      {
+       "stim_id": "s65a350d85b0",
+       "text": "ancestor's mistakes or forging a new path. Torn by this revelation, Rowan must decide whether to embrace the magic within or find a separate way to protect Eldergrove from looming …"
+      },
+      {
+       "stim_id": "sabec4bda786",
+       "text": "ancestral mistakes or forging a new path. The weight of this realization presses heavily on him, but it also sparks a resolve. Rowan decides to uncover the truth behind the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9286329bb6c",
+   "repeat": false,
+   "window": "One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "preceding": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it.",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "trials": [
+    {
+     "trial_id": "s9286329bb6c-m",
+     "role": "main",
+     "target_id": "s9286329bb6c",
+     "options": [
+      {
+       "stim_id": "sbba92115ef6",
+       "text": "and felt a warmth in her chest she hadn't expected. \"Well, you certainly know how to brighten a day,\" she replied, her eyes twinkling. \"What …"
+      },
+      {
+       "stim_id": "s8738ab55122",
+       "text": "'s words, feeling a warmth in her heart that she hadn't experienced before. She looked away, trying to compose herself, and said, \"I suppose …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

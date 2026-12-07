@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 12,
+ "repeat_block_ids": [
+  "s296d2688eeb",
+  "se68e01b2ad9"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": true,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s45a3a5895ba",
+       "text": "on days when her bones ached and the rain tapped lonely fingers against the windows. After Mary passed, Pluto waited by the foot of her empty bed for …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbc24c965d9a",
+   "repeat": false,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "trials": [
+    {
+     "trial_id": "sbc24c965d9a-m",
+     "role": "main",
+     "target_id": "sbc24c965d9a",
+     "options": [
+      {
+       "stim_id": "s8aa1ac28a91",
+       "text": "he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …"
+      },
+      {
+       "stim_id": "sf8a1c94db60",
+       "text": "he saw a massive, ancient-looking door hidden behind a thick veil of foliage, partially buried in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda513b1200e",
+   "repeat": false,
+   "window": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "preceding": "",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "trials": [
+    {
+     "trial_id": "sda513b1200e-m",
+     "role": "main",
+     "target_id": "sda513b1200e",
+     "options": [
+      {
+       "stim_id": "s89f163e2324",
+       "text": "which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be …"
+      },
+      {
+       "stim_id": "sa0f78db17bd",
+       "text": "stead just vibing in your little anemone, thinking the orange stripes make you invisible. But if your name starts with something sensible …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9d5050516cc",
+   "repeat": false,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "trials": [
+    {
+     "trial_id": "s9d5050516cc-m",
+     "role": "main",
+     "target_id": "s9d5050516cc",
+     "options": [
+      {
+       "stim_id": "sa477b92000f",
+       "text": "sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …"
+      },
+      {
+       "stim_id": "sd43e26a3422",
+       "text": "dawn with petals soft as whispers, and the maiden stood among them as if she had wandered into a dream painted by gentle …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se416700f1aa",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "trials": [
+    {
+     "trial_id": "se416700f1aa-m",
+     "role": "main",
+     "target_id": "se416700f1aa",
+     "options": [
+      {
+       "stim_id": "s40c05b6b174",
+       "text": "slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …"
+      },
+      {
+       "stim_id": "s77b9f6d97e7",
+       "text": "heard the first voice. It came folded inside a wave, the way a letter comes folded inside an envelope, and it broke …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s3748fa0d579",
+       "text": "forum post buried deep in an obscure medical archive. The thread was years old, most links dead, but one reply stood out …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0abc606550b",
+   "repeat": false,
+   "window": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "preceding": "",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "trials": [
+    {
+     "trial_id": "s0abc606550b-m",
+     "role": "main",
+     "target_id": "s0abc606550b",
+     "options": [
+      {
+       "stim_id": "sced6da8492f",
+       "text": "how its broken beams of light shattered the water into millions of pieces and the comforting silence …"
+      },
+      {
+       "stim_id": "s92bcde9bd71",
+       "text": "every groan of the iron steps, every mood of the wind as it worried the gallery rail. She could tell …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se68e01b2ad9",
+   "repeat": true,
+   "window": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "preceding": "",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "trials": [
+    {
+     "trial_id": "se68e01b2ad9-m",
+     "role": "main",
+     "target_id": "se68e01b2ad9",
+     "options": [
+      {
+       "stim_id": "s24fecb317cf",
+       "text": "destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups …"
+      },
+      {
+       "stim_id": "s623f03abd6a",
+       "text": "erase from history, a man named Viktor Draal, had risen to power decades earlier and left a trail of burned villages, silenced newspapers, and empty …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s562a8766946",
+   "repeat": false,
+   "window": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen …",
+   "preceding": "",
+   "full": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen …",
+   "trials": [
+    {
+     "trial_id": "s562a8766946-m",
+     "role": "main",
+     "target_id": "s562a8766946",
+     "options": [
+      {
+       "stim_id": "s013ad188085",
+       "text": "from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae …"
+      },
+      {
+       "stim_id": "s78fd3887dfc",
+       "text": "from the trees, her feet barely making a sound as she navigated the forest floor with a grace that belied her rugged appearance. It was as if she had …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s261986e72c3",
+   "repeat": false,
+   "window": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "preceding": "",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "trials": [
+    {
+     "trial_id": "s261986e72c3-m",
+     "role": "main",
+     "target_id": "s261986e72c3",
+     "options": [
+      {
+       "stim_id": "s2a65643aed3",
+       "text": "the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila …"
+      },
+      {
+       "stim_id": "s9ee41cabfc4",
+       "text": "it, just once, with the tip of her smallest finger. The moment her skin met the silver petals, the whole flower chimed like a tiny bell, and a ripple of cool …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

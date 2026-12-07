@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 22,
+ "repeat_block_ids": [
+  "s88aad43eec3",
+  "s4d89c6647bf"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9786607f78e",
+   "repeat": false,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "s2902e052b8d",
+       "text": "a new owner, someone who would play with him every day, take him on long walks, and shower him with endless affection …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s88aad43eec3",
+   "repeat": true,
+   "window": "And \"planes can't fly that high,\" a clever man once said. But she didn't believe it. If a dog could be sent to the moon and survive on the way back and she could survive all the rollercoasters in six different continents all over the globe, she could damn well survive a trip to outer space. After all, she wasn't just any old lady. She was a grandma who survived raising 10 grandchildren and dealt with multiple ex-lovers, who weren't as spicy in bed …",
+   "preceding": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those melons to fake her pets' smashed heads to get the insurance money that was set to make her a billionaire. She always dreamed of getting on a big private jet and flying to outer space with all her friends: she had none.",
+   "full": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those melons to fake her pets' smashed heads to get the insurance money that was set to make her a billionaire. She always dreamed of getting on a big private jet and flying to outer space with all her friends: she had none. And \"planes can't fly that high,\" a clever man once said. But she didn't believe it. If a dog could be sent to the moon and survive on the way back and she could survive all the rollercoasters in six different continents all over the globe, she could damn well survive a trip to outer space. After all, she wasn't just any old lady. She was a grandma who survived raising 10 grandchildren and dealt with multiple ex-lovers, who weren't as spicy in bed …",
+   "trials": [
+    {
+     "trial_id": "s88aad43eec3-m",
+     "role": "main",
+     "target_id": "s88aad43eec3",
+     "options": [
+      {
+       "stim_id": "s69f18f3591a",
+       "text": "as Mike Tyson on cocaine. \"Mike Tyson on cocaine is the best sexual partner a woman can experience,\" her niece had always said to …"
+      },
+      {
+       "stim_id": "se510700a0b5",
+       "text": "as she preferred. Gertrud remembered those wild days fondly as she stuffed the fake melon heads into her insurance claim package …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f69a40c463",
+   "repeat": false,
+   "window": "She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock at someone's door and start a random interaction like this? She was scared of seeming weird or that he knew what people said about …",
+   "preceding": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house.",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock at someone's door and start a random interaction like this? She was scared of seeming weird or that he knew what people said about …",
+   "trials": [
+    {
+     "trial_id": "s3f69a40c463-m",
+     "role": "main",
+     "target_id": "s3f69a40c463",
+     "options": [
+      {
+       "stim_id": "sd6a1acd5c8c",
+       "text": "her or her past. But this might be her only chance of having a real conversation in such a long time, or to see another human being out …"
+      },
+      {
+       "stim_id": "s99d190d7b94",
+       "text": "her. She hesitated, pacing her tiny living room, overthinking every possible scenario. Finally, she took a deep breath, grabbed her coat …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb0ceb46fa4d",
+   "repeat": false,
+   "window": "As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "preceding": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder.",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "trials": [
+    {
+     "trial_id": "sb0ceb46fa4d-m",
+     "role": "main",
+     "target_id": "sb0ceb46fa4d",
+     "options": [
+      {
+       "stim_id": "sead830f4498",
+       "text": "at the end of the brush, being lathered against the walls. His secret. His secret only. But problems arose the first day …"
+      },
+      {
+       "stim_id": "s7dee8ba2254",
+       "text": "on his fingertips, the way charcoal smudged across paper—these sensations returned to him in waves. Michael had once dreamed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c916991f2c",
+   "repeat": false,
+   "window": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "preceding": "",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "trials": [
+    {
+     "trial_id": "s4c916991f2c-m",
+     "role": "main",
+     "target_id": "s4c916991f2c",
+     "options": [
+      {
+       "stim_id": "sdd7f371937a",
+       "text": "she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the …"
+      },
+      {
+       "stim_id": "sccb9a88a9c0",
+       "text": "the sun dipped into the horizon, casting a warm orange glow over the village, Eliana would sit on the beach, watching the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc94f75bba88",
+   "repeat": false,
+   "window": "Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …",
+   "preceding": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters.",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …",
+   "trials": [
+    {
+     "trial_id": "sc94f75bba88-m",
+     "role": "main",
+     "target_id": "sc94f75bba88",
+     "options": [
+      {
+       "stim_id": "s979062621cd",
+       "text": "the fireplace. When Mira asked why, she would say it was to save wood for the winter. Mira watched the fire and dreamed of burning as brightly as …"
+      },
+      {
+       "stim_id": "se73b6116f9d",
+       "text": "the dead of night, the flames consuming the words that might have been used against her. She would stand by the window, her face illuminated only …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": false,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "sabc0170b87a",
+       "text": "Determined, she pushed aside her fears and continued her search. The old part of town was a labyrinth of forgotten buildings and overgrown pathways, each step revealing more …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d89c6647bf",
+   "repeat": true,
+   "window": "The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "preceding": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened.",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "trials": [
+    {
+     "trial_id": "s4d89c6647bf-m",
+     "role": "main",
+     "target_id": "s4d89c6647bf",
+     "options": [
+      {
+       "stim_id": "s0fa3bb52c70",
+       "text": "chains of grief that had bound him since his apprentice's departure. This was no ordinary anger—this was the ancient fury of the mountain folk, the kind that forge …"
+      },
+      {
+       "stim_id": "s95b8224b0c9",
+       "text": "chains of betrayal. His fingers traced the engravings on a small, hidden chest beneath the rubble of his desk—the last gift from his apprentice. Inside, he found …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc3ec7113717",
+   "repeat": false,
+   "window": "She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "trials": [
+    {
+     "trial_id": "sc3ec7113717-m",
+     "role": "main",
+     "target_id": "sc3ec7113717",
+     "options": [
+      {
+       "stim_id": "s0832e5eaf46",
+       "text": "massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …"
+      },
+      {
+       "stim_id": "s43ec9d4704d",
+       "text": "enormous body transforming into something more akin to a mermaid. Her tail became a pair of legs, and her skin, though still pale and slick, felt almost human …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s27a15491e30",
+   "repeat": false,
+   "window": "She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests.",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests. She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "trials": [
+    {
+     "trial_id": "s27a15491e30-m",
+     "role": "main",
+     "target_id": "s27a15491e30",
+     "options": [
+      {
+       "stim_id": "s77fe46a8c4b",
+       "text": "all her allowance and even some of her earnings from helping her mother with the family bakery, just to get her hands on a cup of the vibrant green drink from the traveling merchant …"
+      },
+      {
+       "stim_id": "s3e78d46d1c0",
+       "text": "hours experimenting in her kitchen, trying to perfect the recipe. On this particular evening, she realized she was out of her special ingredient—wild honey from the forest, known for …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 200,
+ "repeat_block_ids": [
+  "sea169534556",
+  "sb95498d7cc3"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s197444868b0",
+   "repeat": false,
+   "window": "The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "preceding": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food.",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "trials": [
+    {
+     "trial_id": "s197444868b0-m",
+     "role": "main",
+     "target_id": "s197444868b0",
+     "options": [
+      {
+       "stim_id": "s56d8813cae9",
+       "text": "dinner together, and one day they met Julia Roberts. She was filming Eat Pray Love. She got inspired by the beautiful friendship of the hamster and dog/cat, and …"
+      },
+      {
+       "stim_id": "s4b3092dabc5",
+       "text": "long conversations about the meaning of life and the best way to get treats from the neighbors. The hamster, whose name was Mr. Whiskers, was particularly fond …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saa6fe4aa67f",
+   "repeat": false,
+   "window": "The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "Once upon a time, a princess lived in a small town in a far away land.",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "saa6fe4aa67f-m",
+     "role": "main",
+     "target_id": "saa6fe4aa67f",
+     "options": [
+      {
+       "stim_id": "sd9756278393",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s141cf966f80",
+       "text": "up her carefree nights, insisting that she was more than just a vessel for the royal lineage. In secret, she often …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sea169534556",
+   "repeat": true,
+   "window": "For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "preceding": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are.",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "trials": [
+    {
+     "trial_id": "sea169534556-m",
+     "role": "main",
+     "target_id": "sea169534556",
+     "options": [
+      {
+       "stim_id": "sf964fe91a4c",
+       "text": "it was born as a big sexy shark. The king of the ocean, getting any female shark he could dream of. On average he'd have like 6-7 of …"
+      },
+      {
+       "stim_id": "sb7f046bca36",
+       "text": "felt a sense of curiosity unlike any other. One day, caught in a swift current, it found itself swept away from familiar waters and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s98ea5532bfe",
+   "repeat": false,
+   "window": "Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "preceding": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice.",
+   "full": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice. Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "trials": [
+    {
+     "trial_id": "s98ea5532bfe-m",
+     "role": "main",
+     "target_id": "s98ea5532bfe",
+     "options": [
+      {
+       "stim_id": "s0f55d188061",
+       "text": "Disappointed but not discouraged, she climbed further up, and saw two tiny tits tattling on about some forest gossip. She asked, \"Pretty birds, will you be my …"
+      },
+      {
+       "stim_id": "s49291fd420a",
+       "text": "To her surprise, she heard a rustling from the branches above, and a soft voice replied, \"Friendship takes patience.\" Lila realized it was Finn, the wise …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0e429609a16",
+   "repeat": false,
+   "window": "She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "preceding": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters.",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "trials": [
+    {
+     "trial_id": "s0e429609a16-m",
+     "role": "main",
+     "target_id": "s0e429609a16",
+     "options": [
+      {
+       "stim_id": "s1daa369f070",
+       "text": "and kept moving closer and closer. It was not until the ominous giant suddenly stopped. Something was wrong and she …"
+      },
+      {
+       "stim_id": "s88300d73c0f",
+       "text": "without a sound or ripple disturbing the water. From that night on, sleep eluded her. Every time she closed her eyes …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf15f5585134",
+   "repeat": false,
+   "window": "She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "preceding": "There once was a young woman who had trust issues.",
+   "full": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "trials": [
+    {
+     "trial_id": "sf15f5585134-m",
+     "role": "main",
+     "target_id": "sf15f5585134",
+     "options": [
+      {
+       "stim_id": "sc0f3134c336",
+       "text": "that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close …"
+      },
+      {
+       "stim_id": "s79abbff40cb",
+       "text": "a cozy little book club meeting in a local café, that she encountered Alex. He was charming but unassuming, with a gentle smile that put her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a571296aa",
+   "repeat": false,
+   "window": "Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "preceding": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him.",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him. Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "trials": [
+    {
+     "trial_id": "se1a571296aa-m",
+     "role": "main",
+     "target_id": "se1a571296aa",
+     "options": [
+      {
+       "stim_id": "sbd3e33ecc06",
+       "text": "must find a way to reach Giant Town. He spoke to his trusted friend, Benny the Beet, who was known for his witty ideas and adventurous spirit. Clarence asked …"
+      },
+      {
+       "stim_id": "s492a12b3633",
+       "text": "had to see this festival for himself, to experience a place where his height was not a hindrance but a benefit. With newfound determination, Clarence approached …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc3ec7113717",
+   "repeat": false,
+   "window": "She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "trials": [
+    {
+     "trial_id": "sc3ec7113717-m",
+     "role": "main",
+     "target_id": "sc3ec7113717",
+     "options": [
+      {
+       "stim_id": "s0832e5eaf46",
+       "text": "massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …"
+      },
+      {
+       "stim_id": "s70af96c7990",
+       "text": "massive body somehow compacting, her fins transforming into limbs, and her blowhole into a pair of lungs that burned with the first gasps of air. She stood …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cb9b20e87c",
+   "repeat": false,
+   "window": "Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "preceding": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong.",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong. Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "trials": [
+    {
+     "trial_id": "s6cb9b20e87c-m",
+     "role": "main",
+     "target_id": "s6cb9b20e87c",
+     "options": [
+      {
+       "stim_id": "sc7d3caa194f",
+       "text": "was the delusional one. He descended the spiral stairs slowly, gripping the iron rail, questioning everything. Had there ever been a sea? His logbooks said yes …"
+      },
+      {
+       "stim_id": "s4395288cbe2",
+       "text": "was the one who had gone mad. He descended the lighthouse steps, each one echoing with the weight of his confusion and disbelief. The chickens clucked indifferently …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb95498d7cc3",
+   "repeat": true,
+   "window": "In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne.",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sb95498d7cc3-m",
+     "role": "main",
+     "target_id": "sb95498d7cc3",
+     "options": [
+      {
+       "stim_id": "sab899551989",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "s39eb7812ff0",
+       "text": "we've achieved!\" She gestured towards her latest invention, a device that could control weather patterns. Thorne chuckled softly, his branches rustling like …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

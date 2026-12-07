@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 36,
+ "repeat_block_ids": [
+  "s2ac1cb14fe5",
+  "s9286329bb6c"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s561a932eb36",
+   "repeat": false,
+   "window": "Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "trials": [
+    {
+     "trial_id": "s561a932eb36-m",
+     "role": "main",
+     "target_id": "s561a932eb36",
+     "options": [
+      {
+       "stim_id": "se42e428d11e",
+       "text": "herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making …"
+      },
+      {
+       "stim_id": "sd774922e34b",
+       "text": "herself, reaching instinctively for her phone before remembering she'd left it on her desk. That's when the memory …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2ac1cb14fe5",
+   "repeat": true,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "trials": [
+    {
+     "trial_id": "s2ac1cb14fe5-m",
+     "role": "main",
+     "target_id": "s2ac1cb14fe5",
+     "options": [
+      {
+       "stim_id": "sccebf22bb76",
+       "text": "love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …"
+      },
+      {
+       "stim_id": "s174f8265501",
+       "text": "his gentle smile and the lilting accent that seemed to dance around his words. He gestured towards the park, suggesting they take a walk …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd7ed567fdbb",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "sd7ed567fdbb-m",
+     "role": "main",
+     "target_id": "sd7ed567fdbb",
+     "options": [
+      {
+       "stim_id": "s872949c6de3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "sfbb46343a06",
+       "text": "that whispered secrets to one another. The sun was setting, casting long shadows that danced with the breeze. Cat, feeling …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0405b0c8e61",
+   "repeat": false,
+   "window": "The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "preceding": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck.",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck. The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "trials": [
+    {
+     "trial_id": "s0405b0c8e61-m",
+     "role": "main",
+     "target_id": "s0405b0c8e61",
+     "options": [
+      {
+       "stim_id": "s9fb405484b7",
+       "text": "her father's old bracelet hanging on the wall. The light moved, as if it had come to life. Emily was stunned by …"
+      },
+      {
+       "stim_id": "sd1e0096b0ba",
+       "text": "a familiar pattern—the same symbol her father had sketched obsessively in his journal before he vanished. Her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd777d6fe6a2",
+   "repeat": false,
+   "window": "I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "preceding": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds.",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "trials": [
+    {
+     "trial_id": "sd777d6fe6a2-m",
+     "role": "main",
+     "target_id": "sd777d6fe6a2",
+     "options": [
+      {
+       "stim_id": "se4382c059eb",
+       "text": "I see a little drawing, not part of the original layout, I smile to myself, thinking that Josh must have …"
+      },
+      {
+       "stim_id": "s6fcb74c246b",
+       "text": "the worn leather cover creaked, releasing a whisper of aged paper and forgotten memories. The words on the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f50e058b2c",
+   "repeat": false,
+   "window": "Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "preceding": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening.",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "trials": [
+    {
+     "trial_id": "s3f50e058b2c-m",
+     "role": "main",
+     "target_id": "s3f50e058b2c",
+     "options": [
+      {
+       "stim_id": "s5bfb7db982a",
+       "text": "map thus became the starting point of their next adventure. Only now they needed to decide how they were going …"
+      },
+      {
+       "stim_id": "s19416e4a372",
+       "text": "island was surrounded by strange symbols and cryptic notations, as if it held secrets long forgotten. Mia, her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa00a9ed26c0",
+   "repeat": false,
+   "window": "His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "preceding": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter.",
+   "full": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter. His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "trials": [
+    {
+     "trial_id": "sa00a9ed26c0-m",
+     "role": "main",
+     "target_id": "sa00a9ed26c0",
+     "options": [
+      {
+       "stim_id": "s7df6381aa39",
+       "text": "vessel, marveling at the intricate carvings and ancient design. Inside, he finds remnants of long-forgotten artifacts, covered in a thin layer of frost. The …"
+      },
+      {
+       "stim_id": "s3d318b415fc",
+       "text": "dark interior, immediately grateful for the break from the biting wind. His eyes adjust slowly to the dimness, and he notices strange carvings along the wooden …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": false,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "sa9aa3db6a57",
+       "text": "snow would call, and the mountains would beckon them to return to their happy place. As they drove, the scenery outside transformed into a winter wonderland, with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9286329bb6c",
+   "repeat": true,
+   "window": "One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "preceding": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it.",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "trials": [
+    {
+     "trial_id": "s9286329bb6c-m",
+     "role": "main",
+     "target_id": "s9286329bb6c",
+     "options": [
+      {
+       "stim_id": "sbba92115ef6",
+       "text": "and felt a warmth in her chest she hadn't expected. \"Well, you certainly know how to brighten a day,\" she replied, her eyes twinkling. \"What …"
+      },
+      {
+       "stim_id": "s1a31cccce07",
+       "text": "'s kind words, feeling a warmth spread through her chest. She had never really thought about the misty mornings as an opportunity to find joy …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6a73992f970",
+   "repeat": false,
+   "window": "The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "preceding": "A young girl named Sophia, who lived in a small village nestled between two great mountains.",
+   "full": "A young girl named Sophia, who lived in a small village nestled between two great mountains. The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "trials": [
+    {
+     "trial_id": "s6a73992f970-m",
+     "role": "main",
+     "target_id": "s6a73992f970",
+     "options": [
+      {
+       "stim_id": "s62aeb13a792",
+       "text": "with a strange, far-off look in their eyes, as if they had seen something that no human was meant to see. They would speak in hushed tones of the wonders …"
+      },
+      {
+       "stim_id": "scc756673531",
+       "text": "changed, bearing invaluable knowledge or mystical gifts. Despite the warnings from her parents and the village elders, Sophia's curiosity about the Keeper …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 189,
+ "repeat_block_ids": [
+  "s74adaf91828",
+  "s74112eab795"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9316ed2a42f",
+   "repeat": false,
+   "window": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "preceding": "",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "trials": [
+    {
+     "trial_id": "s9316ed2a42f-m",
+     "role": "main",
+     "target_id": "s9316ed2a42f",
+     "options": [
+      {
+       "stim_id": "s9c2ec174603",
+       "text": "is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …"
+      },
+      {
+       "stim_id": "sf364cc67e3f",
+       "text": "was the first rule of the neighborhood, and the creature, who had decided to go by the name Biscuit …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc097760551",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s43d9a35e98a",
+       "text": "and she felt an unexplainable connection to him. As they started talking, Sofie discovered that Magnus was a musician, and his voice was …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc1197bb7dc",
+   "repeat": false,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "trials": [
+    {
+     "trial_id": "sfc1197bb7dc-m",
+     "role": "main",
+     "target_id": "sfc1197bb7dc",
+     "options": [
+      {
+       "stim_id": "sd09ed072a63",
+       "text": "how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he …"
+      },
+      {
+       "stim_id": "sb8fb154aca4",
+       "text": "whether to be thrilled or terrified. The air was thick with an otherworldly mist, and creatures he had never seen before roamed freely, their eyes fixed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74adaf91828",
+   "repeat": true,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "trials": [
+    {
+     "trial_id": "s74adaf91828-m",
+     "role": "main",
+     "target_id": "s74adaf91828",
+     "options": [
+      {
+       "stim_id": "s0925b4cfa46",
+       "text": "pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms …"
+      },
+      {
+       "stim_id": "s81bee91bae9",
+       "text": "pass without answering my riddle!\" The master toad's voice rolled through the trees like thunder, shaking dewdrops from …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s49980e290cb",
+   "repeat": false,
+   "window": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "preceding": "",
+   "full": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "trials": [
+    {
+     "trial_id": "s49980e290cb-m",
+     "role": "main",
+     "target_id": "s49980e290cb",
+     "options": [
+      {
+       "stim_id": "s4a92e51e7af",
+       "text": "the measures to improve his life, and the lives of those around him. After years of seeking, eventually Thaddeus found the secret to greatness …"
+      },
+      {
+       "stim_id": "s1715ca41532",
+       "text": "the edges of every map he was handed and then step beyond them. As a boy, he climbed the rusted water tower behind his school not because anyone …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac9a0010f8e",
+   "repeat": false,
+   "window": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "preceding": "",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "trials": [
+    {
+     "trial_id": "sac9a0010f8e-m",
+     "role": "main",
+     "target_id": "sac9a0010f8e",
+     "options": [
+      {
+       "stim_id": "s6c96c9e3357",
+       "text": "hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi …"
+      },
+      {
+       "stim_id": "s37413648968",
+       "text": "crime against the forest itself. The townsfolk left saucers of milk on their doorsteps each evening—not out of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74112eab795",
+   "repeat": true,
+   "window": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for …",
+   "preceding": "",
+   "full": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for …",
+   "trials": [
+    {
+     "trial_id": "s74112eab795-m",
+     "role": "main",
+     "target_id": "s74112eab795",
+     "options": [
+      {
+       "stim_id": "s8d957051e9f",
+       "text": "something. Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was …"
+      },
+      {
+       "stim_id": "s79783548a8e",
+       "text": "something to happen. Maren sat up in bed, the sheets bunched in her fists, and pressed her ear against the wall she shared with the neighbors. The whispering was clear …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s090a7ff0584",
+   "repeat": false,
+   "window": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "preceding": "",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "trials": [
+    {
+     "trial_id": "s090a7ff0584-m",
+     "role": "main",
+     "target_id": "s090a7ff0584",
+     "options": [
+      {
+       "stim_id": "s28e4dffc472",
+       "text": "a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began …"
+      },
+      {
+       "stim_id": "s4fa0cbe91d0",
+       "text": "ched figure in a torn merchant's cloak, clutching a leather satchel to his chest while three hooded thugs closed in around him. \"Please,\" the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd6acacf4066",
+   "repeat": false,
+   "window": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she …",
+   "preceding": "",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she …",
+   "trials": [
+    {
+     "trial_id": "sd6acacf4066-m",
+     "role": "main",
+     "target_id": "sd6acacf4066",
+     "options": [
+      {
+       "stim_id": "s28b32f386dc",
+       "text": "approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on …"
+      },
+      {
+       "stim_id": "s12f3528fb7f",
+       "text": "approached him, intrigued by his serene demeanor, and Theo, sensing her presence, turned towards her, his eyes shining with a warm, gentle …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa4ef6739e1b",
+   "repeat": false,
+   "window": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sa4ef6739e1b-m",
+     "role": "main",
+     "target_id": "sa4ef6739e1b",
+     "options": [
+      {
+       "stim_id": "s4d2cc38c454",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "s05ca0650305",
+       "text": "\"has come from our workshops. We built engines that outrun the wind, lamps that never need oil, and bridges that span rivers no root could ever cross.\" Thorne's …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

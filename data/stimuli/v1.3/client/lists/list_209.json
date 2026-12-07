@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 209,
+ "repeat_block_ids": [
+  "s28556dde0ac",
+  "s1a03294532e"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s02058a9e46f",
+   "repeat": false,
+   "window": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much …",
+   "preceding": "",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much …",
+   "trials": [
+    {
+     "trial_id": "s02058a9e46f-m",
+     "role": "main",
+     "target_id": "s02058a9e46f",
+     "options": [
+      {
+       "stim_id": "saf0d9b4e832",
+       "text": "of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …"
+      },
+      {
+       "stim_id": "s431958c11a8",
+       "text": "of an outdoorsy person, having spent most of her life in the corporate world, but there was something about this place that felt calming, almost nostalgic. As she walked …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": true,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s6f75e391635",
+       "text": "them from upstream. At first it looked like a bundle of leaves caught in the current, turning slowly beneath the glitter of the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1074496c6bd",
+   "repeat": false,
+   "window": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was …",
+   "preceding": "",
+   "full": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was …",
+   "trials": [
+    {
+     "trial_id": "s1074496c6bd-m",
+     "role": "main",
+     "target_id": "s1074496c6bd",
+     "options": [
+      {
+       "stim_id": "scf54086d118",
+       "text": "used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected …"
+      },
+      {
+       "stim_id": "sfe019d2812e",
+       "text": "determined not to let her stench ruin another perfectly good introduction. Every time she saw a bird gag on a branch or a rabbit faint dramatically into a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc7190233f4",
+   "repeat": false,
+   "window": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "preceding": "",
+   "full": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "trials": [
+    {
+     "trial_id": "sfc7190233f4-m",
+     "role": "main",
+     "target_id": "sfc7190233f4",
+     "options": [
+      {
+       "stim_id": "s612a4ed3854",
+       "text": "poison. He figured out that he could use this kind of poison for other purposes. For good and for bad …"
+      },
+      {
+       "stim_id": "s2945ec1ddeb",
+       "text": "a strange luminous fungus that nobody in the village had ever seen before. Under the microscope it …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s0eb3962ef6c",
+       "text": "forgotten forum thread, buried deep beneath years of newer posts. A retired nurse had written about a rare mountain herb …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se416700f1aa",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "trials": [
+    {
+     "trial_id": "se416700f1aa-m",
+     "role": "main",
+     "target_id": "se416700f1aa",
+     "options": [
+      {
+       "stim_id": "s40c05b6b174",
+       "text": "slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …"
+      },
+      {
+       "stim_id": "s79dcb7a1caa",
+       "text": "heard her name breathed through the glass. Mara froze with one hand on the brass railing. The lantern room smelled of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65846ad0369",
+   "repeat": false,
+   "window": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "preceding": "",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "trials": [
+    {
+     "trial_id": "s65846ad0369-m",
+     "role": "main",
+     "target_id": "s65846ad0369",
+     "options": [
+      {
+       "stim_id": "s2522258aef4",
+       "text": "but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp …"
+      },
+      {
+       "stim_id": "s21f1a19c179",
+       "text": "she discovered. But one autumn afternoon, while Mia, Laura, and Emily followed a trail of silver-blue feathers deeper than they had ever gone before …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1a03294532e",
+   "repeat": true,
+   "window": "Elena, a young woman who lived in a small village nestled at the foot of the vast, misty mountains. Elena was known for her curiosity and her deep love for humans. One day an unknown man came to the village. Elena's mom told her that she was not allowed to neither speak nor go near him, warning that strangers often brought trouble. Despite her curiosity, Elena heeded her mother's advice, but the man's presence lingered in her thoughts. …",
+   "preceding": "",
+   "full": "Elena, a young woman who lived in a small village nestled at the foot of the vast, misty mountains. Elena was known for her curiosity and her deep love for humans. One day an unknown man came to the village. Elena's mom told her that she was not allowed to neither speak nor go near him, warning that strangers often brought trouble. Despite her curiosity, Elena heeded her mother's advice, but the man's presence lingered in her thoughts. …",
+   "trials": [
+    {
+     "trial_id": "s1a03294532e-m",
+     "role": "main",
+     "target_id": "s1a03294532e",
+     "options": [
+      {
+       "stim_id": "sfe09b8467ef",
+       "text": "She couldn't keep her distance. An afternoon when her mother was taking a nap, Elena looked out the window. To her surprise the man was standing right …"
+      },
+      {
+       "stim_id": "s43c8a13328a",
+       "text": "He stayed at the old millhouse beyond the creek, where the wheel had not turned in years and ivy stitched the stones together. No one knew his name …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa497ee3e064",
+   "repeat": false,
+   "window": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "trials": [
+    {
+     "trial_id": "sa497ee3e064-m",
+     "role": "main",
+     "target_id": "sa497ee3e064",
+     "options": [
+      {
+       "stim_id": "s4ad8a882204",
+       "text": "shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …"
+      },
+      {
+       "stim_id": "s421e271e045",
+       "text": "masts that seemed to be twisted like dark, gnarled fingers reaching towards the moon. Maris felt an inexplicable chill as the ship sailed silently past the island …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd6acacf4066",
+   "repeat": false,
+   "window": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she …",
+   "preceding": "",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she …",
+   "trials": [
+    {
+     "trial_id": "sd6acacf4066-m",
+     "role": "main",
+     "target_id": "sd6acacf4066",
+     "options": [
+      {
+       "stim_id": "s28b32f386dc",
+       "text": "approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on …"
+      },
+      {
+       "stim_id": "s1f4f0f8f228",
+       "text": "watched him inch along a mossy log, humming a tune that seemed to chase the chill away. \"You look awfully happy for someone out in this fog\" …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

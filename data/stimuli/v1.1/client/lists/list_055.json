@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 55,
+ "repeat_block_ids": [
+  "s58098a52ee6",
+  "sa00a9ed26c0"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s1838f80f379",
+   "repeat": false,
+   "window": "The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air.",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "s1838f80f379-m",
+     "role": "main",
+     "target_id": "s1838f80f379",
+     "options": [
+      {
+       "stim_id": "sb0462ee4b08",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s0b90f11b681",
+       "text": "that she hadn't felt in years. There was a warmth spreading through her chest, a flutter of possibility. Magnus smiled wider, as if he could …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0f85c9924ed",
+   "repeat": false,
+   "window": "Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty\". Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "preceding": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\"",
+   "full": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty\". Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "trials": [
+    {
+     "trial_id": "s0f85c9924ed-m",
+     "role": "main",
+     "target_id": "s0f85c9924ed",
+     "options": [
+      {
+       "stim_id": "sf6ef3b87bbb",
+       "text": "out whether Ian had meant her or her friend Brian. Hopefully time would tell, after all the year had just …"
+      },
+      {
+       "stim_id": "sf93341201f8",
+       "text": "out what it was. The encounter lingered in her mind for the rest of the day, replaying itself during her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s04a4cb42a2b",
+   "repeat": false,
+   "window": "One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "preceding": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life.",
+   "full": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life. One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "trials": [
+    {
+     "trial_id": "s04a4cb42a2b-m",
+     "role": "main",
+     "target_id": "s04a4cb42a2b",
+     "options": [
+      {
+       "stim_id": "s79b2b80251a",
+       "text": "his \"support\" all the time. Their relationship had been toxic in many ways, and he would always make her feel like she really needed him – which she didn't. But he manipulated her …"
+      },
+      {
+       "stim_id": "s38f33ef0282",
+       "text": "him in her life anymore. She started to prepare herself for the meeting, dressing up in her best attire, putting on a confident smile, and reminding herself of all the accomplishments …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s58098a52ee6",
+   "repeat": true,
+   "window": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "trials": [
+    {
+     "trial_id": "s58098a52ee6-m",
+     "role": "main",
+     "target_id": "s58098a52ee6",
+     "options": [
+      {
+       "stim_id": "s16157e2a222",
+       "text": "d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …"
+      },
+      {
+       "stim_id": "s43befc6864c",
+       "text": "d the wick carefully, as he always did. But as he looked up to check the beacon, his eyes caught an …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8f6fd7705ee",
+   "repeat": false,
+   "window": "When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "trials": [
+    {
+     "trial_id": "s8f6fd7705ee-m",
+     "role": "main",
+     "target_id": "s8f6fd7705ee",
+     "options": [
+      {
+       "stim_id": "s8f7d4988e0d",
+       "text": "it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …"
+      },
+      {
+       "stim_id": "s73bd044891c",
+       "text": "the rope a gentle tug, testing its strength. To her surprise, the boat began to drift away from the shore, carrying her with it. The current was stronger than she …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s857771d247e",
+   "repeat": false,
+   "window": "Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "preceding": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness.",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness. Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "trials": [
+    {
+     "trial_id": "s857771d247e-m",
+     "role": "main",
+     "target_id": "s857771d247e",
+     "options": [
+      {
+       "stim_id": "s9cd7d6d3a56",
+       "text": "thinner and colder, until she finally reached a small hut. However, nobody was home. She tried to knock on the door and bang on the windows, but after a while, she …"
+      },
+      {
+       "stim_id": "s4d68d1c999f",
+       "text": "thicker with an otherworldly energy, and the sound of distant roaring echoed through the valleys. Eliana's heart quickened as she caught sight of Penelope's hut …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa00a9ed26c0",
+   "repeat": true,
+   "window": "His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "preceding": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter.",
+   "full": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter. His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "trials": [
+    {
+     "trial_id": "sa00a9ed26c0-m",
+     "role": "main",
+     "target_id": "sa00a9ed26c0",
+     "options": [
+      {
+       "stim_id": "s7df6381aa39",
+       "text": "vessel, marveling at the intricate carvings and ancient design. Inside, he finds remnants of long-forgotten artifacts, covered in a thin layer of frost. The …"
+      },
+      {
+       "stim_id": "s5ef5b13472c",
+       "text": "vessel, finding it eerily intact. The air inside is stagnant and colder, but it offers a respite from the biting wind outside. Jeff closes the door behind him …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": false,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "s885048cfaec",
+       "text": "vanished without a trace. Confused and intrigued, Mia decided to investigate further, determined to uncover the mystery behind the strange encounter. She shared her experience …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": false,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "s12013ab6c26",
+       "text": "as he went about his routine, the warm sun beating down on his back, and the sound of the stream providing a soothing background hum. He knew every inch of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saba49c6d13b",
+   "repeat": false,
+   "window": "Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark.",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "trials": [
+    {
+     "trial_id": "saba49c6d13b-m",
+     "role": "main",
+     "target_id": "saba49c6d13b",
+     "options": [
+      {
+       "stim_id": "s1ba7d8ad0a5",
+       "text": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship …"
+      },
+      {
+       "stim_id": "s8b091e163bd",
+       "text": "Or could it be something more sinister, a ship in distress, or perhaps even a ghost from the many tales her father used to tell her? She …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

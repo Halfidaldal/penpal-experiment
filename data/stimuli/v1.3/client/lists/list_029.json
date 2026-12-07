@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 29,
+ "repeat_block_ids": [
+  "sfd735b9201b",
+  "scb4eb7d6749"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfd735b9201b",
+   "repeat": true,
+   "window": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "preceding": "",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "trials": [
+    {
+     "trial_id": "sfd735b9201b-m",
+     "role": "main",
+     "target_id": "sfd735b9201b",
+     "options": [
+      {
+       "stim_id": "s181c8b681c4",
+       "text": "you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the …"
+      },
+      {
+       "stim_id": "sb68aa663015",
+       "text": "you,\" the gull said, hopping closer on the wet cobblestones. \"Everyone else in this town gets to pretend they're clean. You at least wear your mess honestly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s62de9a597f0",
+       "text": "through her last winters, when the hallways of the retirement home grew quiet and her friends came to visit less and less. Every morning Pluto would …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9316ed2a42f",
+   "repeat": false,
+   "window": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "preceding": "",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "trials": [
+    {
+     "trial_id": "s9316ed2a42f-m",
+     "role": "main",
+     "target_id": "s9316ed2a42f",
+     "options": [
+      {
+       "stim_id": "s9c2ec174603",
+       "text": "is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …"
+      },
+      {
+       "stim_id": "s8eeb88485d8",
+       "text": "was a normal thing there, just like the cats/dogs having identity crises. The hamster, whose name was …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb91c71d56ba",
+   "repeat": false,
+   "window": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "preceding": "",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "trials": [
+    {
+     "trial_id": "sb91c71d56ba-m",
+     "role": "main",
+     "target_id": "sb91c71d56ba",
+     "options": [
+      {
+       "stim_id": "s85e6847bc78",
+       "text": "but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it …"
+      },
+      {
+       "stim_id": "se30feefbd49",
+       "text": "the pavement like slow-moving dancers on a stage. The older cat, a tabby named Marlon with one torn ear and eyes the color …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb4eb7d6749",
+   "repeat": true,
+   "window": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "preceding": "",
+   "full": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "trials": [
+    {
+     "trial_id": "scb4eb7d6749-m",
+     "role": "main",
+     "target_id": "scb4eb7d6749",
+     "options": [
+      {
+       "stim_id": "s96ae4b9e230",
+       "text": "on the dark floor. Everyone looked at Mother and spilled drink on the floor, before her insistent eyes finally led the rest of the group to …"
+      },
+      {
+       "stim_id": "s6ac71e5e2ee",
+       "text": "beneath the tree. For a heartbeat no one moved. The room held its breath around the little flame climbing greedily through the ribbon in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s226b9ac475f",
+   "repeat": false,
+   "window": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s226b9ac475f-m",
+     "role": "main",
+     "target_id": "s226b9ac475f",
+     "options": [
+      {
+       "stim_id": "s890bb145e2b",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "s1625f59dcbe",
+       "text": "seemed to belong to no single place or time. There was a brass spyglass, a bundle of silk ribbons that shimmered like fish scales, a clock with no …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se011cc2dd0a",
+   "repeat": false,
+   "window": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "preceding": "",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "trials": [
+    {
+     "trial_id": "se011cc2dd0a-m",
+     "role": "main",
+     "target_id": "se011cc2dd0a",
+     "options": [
+      {
+       "stim_id": "sf0ecd8b0431",
+       "text": "could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there …"
+      },
+      {
+       "stim_id": "sefebdbf6d2b",
+       "text": "made me laugh at first. The ticket shimmered when I held it up to the light, not like foil or glitter, but like fresh snow under a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3b76d36a595",
+   "repeat": false,
+   "window": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …",
+   "preceding": "",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …",
+   "trials": [
+    {
+     "trial_id": "s3b76d36a595-m",
+     "role": "main",
+     "target_id": "s3b76d36a595",
+     "options": [
+      {
+       "stim_id": "s6d0bb34b6a7",
+       "text": "he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in …"
+      },
+      {
+       "stim_id": "s9092aaa60c8",
+       "text": "he only stretched a little more. Clarence laughed along, but at night he lay awake wondering what the clouds were really like. One evening, after the cabbage family …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sff505cfee73",
+   "repeat": false,
+   "window": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to …",
+   "preceding": "",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to …",
+   "trials": [
+    {
+     "trial_id": "sff505cfee73-m",
+     "role": "main",
+     "target_id": "sff505cfee73",
+     "options": [
+      {
+       "stim_id": "s9cb679a483f",
+       "text": "open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began …"
+      },
+      {
+       "stim_id": "s9039964112b",
+       "text": "break the seal. He reasoned that if the bottle responded to the essence of what he loved most, then chocolate milk was the key. That night he poured his finest …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s69d49ae3c5e",
+   "repeat": false,
+   "window": "There was once a man in a sauna who really liked the smell of sandalwood. This man was also known for his love of surfing the waves with a certain mechanical assistance in the form of a sleek, silver jet-powered surfboard that allowed him to ride the waves with incredible speed and agility. As he sat in the sauna, surrounded by the warm, saunagus, he really got to thinking about life and what it brings. The heat of the sauna combined with the artful smell combinations …",
+   "preceding": "",
+   "full": "There was once a man in a sauna who really liked the smell of sandalwood. This man was also known for his love of surfing the waves with a certain mechanical assistance in the form of a sleek, silver jet-powered surfboard that allowed him to ride the waves with incredible speed and agility. As he sat in the sauna, surrounded by the warm, saunagus, he really got to thinking about life and what it brings. The heat of the sauna combined with the artful smell combinations …",
+   "trials": [
+    {
+     "trial_id": "s69d49ae3c5e-m",
+     "role": "main",
+     "target_id": "s69d49ae3c5e",
+     "options": [
+      {
+       "stim_id": "s8d75ea35965",
+       "text": "of sandalwood and eucalyptus wafting through the air seemed to clarify his thoughts, and he found himself pondering the similarities between the fleeting nature of …"
+      },
+      {
+       "stim_id": "sdec09ee5167",
+       "text": "made his mind wander to places it rarely ventured in the cold fluorescent light of his workshop. The saunagus master—a wiry woman named Astrid with forearms like bra …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

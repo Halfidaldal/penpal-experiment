@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 95,
+ "repeat_block_ids": [
+  "s3f0b54bb933",
+  "s9286329bb6c"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s04a4cb42a2b",
+   "repeat": false,
+   "window": "One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "preceding": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life.",
+   "full": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life. One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "trials": [
+    {
+     "trial_id": "s04a4cb42a2b-m",
+     "role": "main",
+     "target_id": "s04a4cb42a2b",
+     "options": [
+      {
+       "stim_id": "s79b2b80251a",
+       "text": "his \"support\" all the time. Their relationship had been toxic in many ways, and he would always make her feel like she really needed him – which she didn't. But he manipulated her …"
+      },
+      {
+       "stim_id": "s529101b6f98",
+       "text": "his validation anymore. She decided to focus on her new life, embracing her studies and her passion for art. She spent hours in the cozy corner café, sketching scenes from …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9812a4738a4",
+   "repeat": false,
+   "window": "He even offered his peers teaching classes to help, but it didn't matter. He was just on another level. For step two, Carl practiced new knitting techniques involving impossible hand-eye coordination analysis. He read numerous research papers on how the mind works with muscles. This elevated his technique by magnitudes greater than any non-übermensch could understand. However, for the third and final step, Carl realized he had to take it to an even higher level. …",
+   "preceding": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive preparations. He researched every little detail of the process to optimize his knitting speed. His peers looked at his dedication and thought \"there's no way I'm gonna I'm gonna train my fingers and hands for hours every single day! Carl was humble and obviously dedicated.",
+   "full": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive preparations. He researched every little detail of the process to optimize his knitting speed. His peers looked at his dedication and thought \"there's no way I'm gonna I'm gonna train my fingers and hands for hours every single day! Carl was humble and obviously dedicated. He even offered his peers teaching classes to help, but it didn't matter. He was just on another level. For step two, Carl practiced new knitting techniques involving impossible hand-eye coordination analysis. He read numerous research papers on how the mind works with muscles. This elevated his technique by magnitudes greater than any non-übermensch could understand. However, for the third and final step, Carl realized he had to take it to an even higher level. …",
+   "trials": [
+    {
+     "trial_id": "s9812a4738a4-m",
+     "role": "main",
+     "target_id": "s9812a4738a4",
+     "options": [
+      {
+       "stim_id": "s65b56f18c4f",
+       "text": "All throughout his learning he experimented in different environments. And in nature. He didn't only knit with yarn but began knitting with various things such as …"
+      },
+      {
+       "stim_id": "sec612ec59c1",
+       "text": "He began to merge his knitting with advanced technology, incorporating robotic arms and artificial intelligence to further enhance his speed and precision. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s197444868b0",
+   "repeat": false,
+   "window": "The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "preceding": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food.",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "trials": [
+    {
+     "trial_id": "s197444868b0-m",
+     "role": "main",
+     "target_id": "s197444868b0",
+     "options": [
+      {
+       "stim_id": "s56d8813cae9",
+       "text": "dinner together, and one day they met Julia Roberts. She was filming Eat Pray Love. She got inspired by the beautiful friendship of the hamster and dog/cat, and …"
+      },
+      {
+       "stim_id": "sebd39915914",
+       "text": "long conversations about their dreams and aspirations, and the hamster was actually quite the philosopher, often quoting ancient Indian proverbs and sharing tales …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s46b03d41fcd",
+   "repeat": false,
+   "window": "The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "preceding": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea.",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "trials": [
+    {
+     "trial_id": "s46b03d41fcd-m",
+     "role": "main",
+     "target_id": "s46b03d41fcd",
+     "options": [
+      {
+       "stim_id": "s8d884f40090",
+       "text": "to make her plea for an early spring that would stock up the supplies of not only her village but of everyone …"
+      },
+      {
+       "stim_id": "s5bdd99bf74f",
+       "text": "with the hope that she could find a way to help them all. As she approached, the tree seemed to glow softly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f1e3ca18f7",
+   "repeat": false,
+   "window": "Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "preceding": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr.",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "trials": [
+    {
+     "trial_id": "s3f1e3ca18f7-m",
+     "role": "main",
+     "target_id": "s3f1e3ca18f7",
+     "options": [
+      {
+       "stim_id": "s6a03fc59a27",
+       "text": "down the thief Mr. Big Dingleberry. Finn the detective knew that Mr. Big was known as the best thief on this side of the …"
+      },
+      {
+       "stim_id": "s02fa05fc3e1",
+       "text": "down the thief and recover the stolen treats. Finn, with his sharp mind and quick wit, set out to follow the trail of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f0b54bb933",
+   "repeat": true,
+   "window": "David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "preceding": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself.",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "trials": [
+    {
+     "trial_id": "s3f0b54bb933-m",
+     "role": "main",
+     "target_id": "s3f0b54bb933",
+     "options": [
+      {
+       "stim_id": "s4d313813a9f",
+       "text": "working, hope finally becomes tangible. David is so close to finding a cure for his grandmother. But the system …"
+      },
+      {
+       "stim_id": "s61db36bfe4b",
+       "text": "to process vast amounts of medical data, it starts to identify patterns and connections that human researchers …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc3ec7113717",
+   "repeat": false,
+   "window": "She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "trials": [
+    {
+     "trial_id": "sc3ec7113717-m",
+     "role": "main",
+     "target_id": "sc3ec7113717",
+     "options": [
+      {
+       "stim_id": "s0832e5eaf46",
+       "text": "massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …"
+      },
+      {
+       "stim_id": "s70af96c7990",
+       "text": "massive body somehow compacting, her fins transforming into limbs, and her blowhole into a pair of lungs that burned with the first gasps of air. She stood …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s475d4306a73",
+   "repeat": false,
+   "window": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "preceding": "",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "trials": [
+    {
+     "trial_id": "s475d4306a73-m",
+     "role": "main",
+     "target_id": "s475d4306a73",
+     "options": [
+      {
+       "stim_id": "s68fc05405fc",
+       "text": "the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart …"
+      },
+      {
+       "stim_id": "s48df13c42cd",
+       "text": "the ruins of the old world, where crumbling skyscrapers and overgrown streets held secrets and treasures that only the bravest and most skilled scavengers …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9286329bb6c",
+   "repeat": true,
+   "window": "One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "preceding": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it.",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "trials": [
+    {
+     "trial_id": "s9286329bb6c-m",
+     "role": "main",
+     "target_id": "s9286329bb6c",
+     "options": [
+      {
+       "stim_id": "sbba92115ef6",
+       "text": "and felt a warmth in her chest she hadn't expected. \"Well, you certainly know how to brighten a day,\" she replied, her eyes twinkling. \"What …"
+      },
+      {
+       "stim_id": "s09670e22a6d",
+       "text": "'s kind words, feeling a warmth spread through her. \"Well, I'm glad to be here with you,\" she replied, sitting down beside him. As they shared …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8bfb4c2b9be",
+   "repeat": false,
+   "window": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "preceding": "",
+   "full": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "trials": [
+    {
+     "trial_id": "s8bfb4c2b9be-m",
+     "role": "main",
+     "target_id": "s8bfb4c2b9be",
+     "options": [
+      {
+       "stim_id": "sc6252414191",
+       "text": "them to create dishes that are not only delicious but also nourishing. People from nearby villages often come to her small cottage, seeking her culinary wisdom and the healing properties of her …"
+      },
+      {
+       "stim_id": "s28bd9b312e6",
+       "text": "their natural hues to create vibrant scenes on her massive wooden chopping board. The villagers often marveled at her edible masterpieces, but few understood the secret whispers of the forest …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

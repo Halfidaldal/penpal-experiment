@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 229,
+ "repeat_block_ids": [
+  "s17791f37bc5",
+  "s69ad85a46cf"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s17791f37bc5",
+   "repeat": true,
+   "window": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her …",
+   "preceding": "",
+   "full": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her …",
+   "trials": [
+    {
+     "trial_id": "s17791f37bc5-m",
+     "role": "main",
+     "target_id": "s17791f37bc5",
+     "options": [
+      {
+       "stim_id": "s81becf819ed",
+       "text": "favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …"
+      },
+      {
+       "stim_id": "s87779c92611",
+       "text": "heart out, every Thursday, under the amber glow of the bar's crooked chandelier. The regulars lift their glasses when she steps up to the microphone, and for three songs …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s065cd0930d1",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "trials": [
+    {
+     "trial_id": "s065cd0930d1-m",
+     "role": "main",
+     "target_id": "s065cd0930d1",
+     "options": [
+      {
+       "stim_id": "sb99c7f57476",
+       "text": "and discovered that it was a pill bug, rolled up tight. The ladybug told their friends that they had to save the poor creature. The rabbit and frog jumped into the …"
+      },
+      {
+       "stim_id": "s25c6bfe5dea",
+       "text": "and landed on its woven rim, her tiny legs trembling with excitement. \"There's something inside,\" she whispered. \"Something breathing.\" The timid toad shrank back …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s852f6503540",
+   "repeat": false,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "trials": [
+    {
+     "trial_id": "s852f6503540-m",
+     "role": "main",
+     "target_id": "s852f6503540",
+     "options": [
+      {
+       "stim_id": "se4241e85497",
+       "text": "one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …"
+      },
+      {
+       "stim_id": "sedfdec67cd1",
+       "text": "one, but Maggie was a private person and didn't like to trouble others, so she reluctantly got dressed and headed out to the local shops to buy some replacements …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7d8db838772",
+   "repeat": false,
+   "window": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "preceding": "",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "trials": [
+    {
+     "trial_id": "s7d8db838772-m",
+     "role": "main",
+     "target_id": "s7d8db838772",
+     "options": [
+      {
+       "stim_id": "seb1ed4e3746",
+       "text": "to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that …"
+      },
+      {
+       "stim_id": "s37c016ffa3e",
+       "text": "to find out where all that food came from. He trotted along the pavement, tail high, past the bakery with its warm, buttery smell …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf6a3257a384",
+   "repeat": false,
+   "window": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "preceding": "",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "trials": [
+    {
+     "trial_id": "sf6a3257a384-m",
+     "role": "main",
+     "target_id": "sf6a3257a384",
+     "options": [
+      {
+       "stim_id": "s9373315ae0d",
+       "text": "in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I …"
+      },
+      {
+       "stim_id": "sddbb4bf8d8b",
+       "text": "day, while rearranging the shelves, I stumbled upon a mysterious, leather-bound book with no title or author. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se011cc2dd0a",
+   "repeat": false,
+   "window": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "preceding": "",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "trials": [
+    {
+     "trial_id": "se011cc2dd0a-m",
+     "role": "main",
+     "target_id": "se011cc2dd0a",
+     "options": [
+      {
+       "stim_id": "sf0ecd8b0431",
+       "text": "could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there …"
+      },
+      {
+       "stim_id": "sd4a51335a18",
+       "text": "I could barely believe. The ticket shimmered with an otherworldly glow, and as I held it in my trembling hands, a sense of wonder …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s69ad85a46cf",
+   "repeat": true,
+   "window": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "preceding": "",
+   "full": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "trials": [
+    {
+     "trial_id": "s69ad85a46cf-m",
+     "role": "main",
+     "target_id": "s69ad85a46cf",
+     "options": [
+      {
+       "stim_id": "s341654f3477",
+       "text": "valgkort laid out on the table. Sooooo many options. What would his mother say? Argh, it is of no use. The dilemma was even still thundering in his …"
+      },
+      {
+       "stim_id": "s33ea9fb6790",
+       "text": "cozy hygge-filled cabin was quiet, except for the ticking of the grandfather clock in the corner. Per Hansen rubbed his temples, feeling the weight …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf87c1bc35ce",
+   "repeat": false,
+   "window": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "preceding": "",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "trials": [
+    {
+     "trial_id": "sf87c1bc35ce-m",
+     "role": "main",
+     "target_id": "sf87c1bc35ce",
+     "options": [
+      {
+       "stim_id": "s7063463ba1b",
+       "text": "Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …"
+      },
+      {
+       "stim_id": "s80f30cf7587",
+       "text": "but me.\" Mira didn't understand the words, not really. She understood the way her mother's hands shook while folding laundry, the way her father stopped …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd31c998d95f",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …",
+   "trials": [
+    {
+     "trial_id": "sd31c998d95f-m",
+     "role": "main",
+     "target_id": "sd31c998d95f",
+     "options": [
+      {
+       "stim_id": "sd1b5386b1a2",
+       "text": "not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes …"
+      },
+      {
+       "stim_id": "sf4ea5b55e1e",
+       "text": "not strike the rocks below. Instead, the darkness opened around her like a curtain. Mara found herself suspended in a cold, weightless black, neither falling …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se6e16c3c4de",
+   "repeat": false,
+   "window": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "preceding": "",
+   "full": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "trials": [
+    {
+     "trial_id": "se6e16c3c4de-m",
+     "role": "main",
+     "target_id": "se6e16c3c4de",
+     "options": [
+      {
+       "stim_id": "se58299f60d0",
+       "text": "reach, and they never seem to stop multiplying. But Clara, my sister, has this way of making even the most skeptical of us believe in something magical. One day …"
+      },
+      {
+       "stim_id": "s8ae331b1067",
+       "text": "reach, twitching their noses like they know something you don't. They chew through garden fences, steal the tops off carrots, and leave little pellets everywhere …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

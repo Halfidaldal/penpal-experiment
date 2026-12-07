@@ -1,0 +1,70 @@
+v1.3: 1129 items {'frozen': 1129}, 2400 frozen-list trial instances -> /Users/halfidaldal/Documents/Research/penpal-reception/data/judges/v1.3/jev_window
+1129 requests, 2258 choice questions written to requests.jsonl
+  50/1129 requests
+  100/1129 requests
+  150/1129 requests
+  200/1129 requests
+  250/1129 requests
+  300/1129 requests
+  350/1129 requests
+  400/1129 requests
+  450/1129 requests
+  500/1129 requests
+  550/1129 requests
+  600/1129 requests
+  650/1129 requests
+  700/1129 requests
+  750/1129 requests
+  800/1129 requests
+  850/1129 requests
+  900/1129 requests
+  950/1129 requests
+  1000/1129 requests
+  1050/1129 requests
+  1100/1129 requests
+{
+ "mode": "run",
+ "tag": "jev",
+ "base_url": "https://api.typesafe.ai",
+ "model": "jev-latest",
+ "served_model": [
+  "jev-1.14.0"
+ ],
+ "context": "window",
+ "items": "frozen",
+ "instructions": "Which continuation do you think is best?",
+ "runs": 10,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.1547,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "A_HH": {
+   "mean": 0.1721,
+   "share_above_half": 0.05,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.4933903003111482e-09
+  },
+  "B": {
+   "mean": 0.4742,
+   "share_above_half": 0.475,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.0
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.2987,
+   "gpt-5.5": 0.3174,
+   "llama-4-maverick": 0.204,
+   "qwen4-max": 0.2473
+  }
+ },
+ "position_bias": {
+  "0": 0.5013,
+  "1": 0.4987
+ },
+ "order_sensitivity_mean_sd": 0.0353
+}

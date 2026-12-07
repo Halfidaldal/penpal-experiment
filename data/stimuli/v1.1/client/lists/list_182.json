@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 182,
+ "repeat_block_ids": [
+  "saa6fe4aa67f",
+  "se77dd4bbbdb"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sd7ed567fdbb",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "sd7ed567fdbb-m",
+     "role": "main",
+     "target_id": "sd7ed567fdbb",
+     "options": [
+      {
+       "stim_id": "s872949c6de3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "s50b0176f116",
+       "text": "that swayed ominously in the chilly breeze. The place felt both mysterious and inviting. Curiosity piqued, Cat ventured into …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saa6fe4aa67f",
+   "repeat": true,
+   "window": "The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "Once upon a time, a princess lived in a small town in a far away land.",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "saa6fe4aa67f-m",
+     "role": "main",
+     "target_id": "saa6fe4aa67f",
+     "options": [
+      {
+       "stim_id": "sd9756278393",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s56a727f3685",
+       "text": "up her carefree lifestyle, and the tension between her and the kingdom's advisors grew thicker than the castle walls …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd8851457a25",
+   "repeat": false,
+   "window": "This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "preceding": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.'",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "trials": [
+    {
+     "trial_id": "sd8851457a25-m",
+     "role": "main",
+     "target_id": "sd8851457a25",
+     "options": [
+      {
+       "stim_id": "s42ec599a331",
+       "text": "\"oh fuck\" flew through his head. He wanted to run away but his paws were stuck in the piss-pool. He started panicking when a miracle happened …"
+      },
+      {
+       "stim_id": "sb25750f5893",
+       "text": "and he quickly jumped out of the way, but his paws were still slippery from the pool, and he slid on the pavement, landing on his side with a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s083d5101767",
+   "repeat": false,
+   "window": "Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find supplies the ground crews cannot reach—medical kits sealed in pharmacies thirty floors up, solar batteries from rooftop installations, sometimes even books from the upper floors of collapsed …",
+   "preceding": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department.",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find supplies the ground crews cannot reach—medical kits sealed in pharmacies thirty floors up, solar batteries from rooftop installations, sometimes even books from the upper floors of collapsed …",
+   "trials": [
+    {
+     "trial_id": "s083d5101767-m",
+     "role": "main",
+     "target_id": "s083d5101767",
+     "options": [
+      {
+       "stim_id": "s66f5a4de1b0",
+       "text": "libraries. They use the books and supplies to create magic spells for restoring the world after it was broken by humans. Luckily, they …"
+      },
+      {
+       "stim_id": "sd8e90035470",
+       "text": "libraries, where the silence is only broken by the sound of her own wings beating against the dusty air. She remembers one particular …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1d8ee0f55e7",
+   "repeat": false,
+   "window": "She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon.",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s1d8ee0f55e7-m",
+     "role": "main",
+     "target_id": "s1d8ee0f55e7",
+     "options": [
+      {
+       "stim_id": "sfba4b7fad84",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "sdf29074b12e",
+       "text": "sparked her curiosity. The basket finally lowered to the ground with a gentle thud, and the pilot, a kind-looking elderly woman, stepped out, her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sca086c9dae1",
+   "repeat": false,
+   "window": "She was sure that the creatures were honestly good and just wanted attention and connection with the human world. One night, Sophia decided to follow the whispering sounds into the woods, and as she walked deeper into the darkness, the whispers grew louder and suddenly she saw a small gathering of the creatures. They were whispering to each other and hadn't seen Sophia, they were all tiny, mischievous beings with delicate wings and leaves for hair, their eyes twinkling like fireflies as they conversed in hushed tones, completely absorbed …",
+   "preceding": "A young girl named Sophia, who lived in a small, secluded village surrounded by dense woods and winding rivers. She had always been fascinated by the whispers of an ancient magic that always were whispering about the woods and the rivers. Sophia was sure that we humans are not alone in this world, and that there were creatures lurking just beyond the edge of the village, watching and waiting. The villagers had always been tight-lipped about the strange whispering. But Sophia wasn't afraid.",
+   "full": "A young girl named Sophia, who lived in a small, secluded village surrounded by dense woods and winding rivers. She had always been fascinated by the whispers of an ancient magic that always were whispering about the woods and the rivers. Sophia was sure that we humans are not alone in this world, and that there were creatures lurking just beyond the edge of the village, watching and waiting. The villagers had always been tight-lipped about the strange whispering. But Sophia wasn't afraid. She was sure that the creatures were honestly good and just wanted attention and connection with the human world. One night, Sophia decided to follow the whispering sounds into the woods, and as she walked deeper into the darkness, the whispers grew louder and suddenly she saw a small gathering of the creatures. They were whispering to each other and hadn't seen Sophia, they were all tiny, mischievous beings with delicate wings and leaves for hair, their eyes twinkling like fireflies as they conversed in hushed tones, completely absorbed …",
+   "trials": [
+    {
+     "trial_id": "sca086c9dae1-m",
+     "role": "main",
+     "target_id": "sca086c9dae1",
+     "options": [
+      {
+       "stim_id": "s850eda6a55c",
+       "text": "in each other's company, and they giggled too. And they had small cute fingers, six on each hand, one hand green and the …"
+      },
+      {
+       "stim_id": "s32dd69316a2",
+       "text": "in their discussion. Sophia held her breath, not wanting to startle them. She crouched behind a thick oak tree, straining …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se77dd4bbbdb",
+   "repeat": true,
+   "window": "One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "trials": [
+    {
+     "trial_id": "se77dd4bbbdb-m",
+     "role": "main",
+     "target_id": "se77dd4bbbdb",
+     "options": [
+      {
+       "stim_id": "s2b61dbbf381",
+       "text": "local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus …"
+      },
+      {
+       "stim_id": "se1cb1b9728b",
+       "text": "race for a local council position, driven by a desire to make meaningful changes in his community. His platform focused on environmental reforms, inspired by his harrowing encounter with the sea …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": false,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "s3ebcf54c22c",
+       "text": "as he tended to his small vegetable garden, nurturing the tender shoots that promised sustenance in the weeks to come. As the sun climbed higher, Theo would …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s27a15491e30",
+   "repeat": false,
+   "window": "She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests.",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests. She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "trials": [
+    {
+     "trial_id": "s27a15491e30-m",
+     "role": "main",
+     "target_id": "s27a15491e30",
+     "options": [
+      {
+       "stim_id": "s77fe46a8c4b",
+       "text": "all her allowance and even some of her earnings from helping her mother with the family bakery, just to get her hands on a cup of the vibrant green drink from the traveling merchant …"
+      },
+      {
+       "stim_id": "se9b6c3b7466",
+       "text": "every spare coin at the village's only tea shop, run by an eccentric merchant who imported rare ingredients from distant lands. But that evening, the merchant informed her with reg …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s191ac3ddde7",
+   "repeat": false,
+   "window": "The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "trials": [
+    {
+     "trial_id": "s191ac3ddde7-m",
+     "role": "main",
+     "target_id": "s191ac3ddde7",
+     "options": [
+      {
+       "stim_id": "s6f9179a0531",
+       "text": "the old man's belongings. The thieves, realizing they were outmatched, began to back away. The leader of the thugs sneered and snarled, \"This isn't over …"
+      },
+      {
+       "stim_id": "s4abd890a413",
+       "text": "the old man's property before the thieves could react. The three ruffians exchanged nervous glances, clearly unprepared for armed resistance. The largest …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

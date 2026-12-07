@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 85,
+ "repeat_block_ids": [
+  "sce7d20244ec",
+  "s8bfb4c2b9be"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sb2257ec7dd9",
+   "repeat": false,
+   "window": "However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "preceding": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon.",
+   "full": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "trials": [
+    {
+     "trial_id": "sb2257ec7dd9-m",
+     "role": "main",
+     "target_id": "sb2257ec7dd9",
+     "options": [
+      {
+       "stim_id": "sd4276319a70",
+       "text": "fast as ever. Outside the music was everywhere and it took over his body. Suddenly, he was dancing around the room and up the walls and his dream of dancing to …"
+      },
+      {
+       "stim_id": "sb0313ad1deb",
+       "text": "fast as his legs could carry him. Following the sound of music, Flipflop discovered a group of street dancers performing in the courtyard. Their moves were …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saa4e027156c",
+   "repeat": false,
+   "window": "The mushrooms' effects were hallucination but with the mix of LSD they started to become part of a superdrug. The scientists gathered the mushrooms and began selling them on the black market where they branded them as the new king of EPIC DRUGS. Later it was discovered that a side effect of the drugs was becoming a mushroom yourself. The mushroom was a parasitic mushroom from the south of America, but since the side effects were unknown at first, the export to Europe was massive. This resulted in a huge outburst …",
+   "preceding": "How a mushroom got high on LSD. The weird part of the story was how mushrooms normally got eaten by humans to intoxicate them. But this time it was the mushrooms Mushrooms are living organisms, and therefore they are able to absorb LSD. It has not been observed many times, but in this story you will hear the exclusive material of how a special species of mushrooms got collectively high in Colombia because of an LSD parcel being dropped in the forest and the LSD being released into the water systems. The rivers were able to transport enormous amounts of LSD to large areas of the jungles. The mushrooms started behaving in peculiar ways, for example some effects were how they were able to grow new colours and shapes. Some were glowing in the dark and some were big and stringy. Scientists were confused by the mushrooms' behavior so they tested them. The scientists did not expect the effects that they experienced.",
+   "full": "How a mushroom got high on LSD. The weird part of the story was how mushrooms normally got eaten by humans to intoxicate them. But this time it was the mushrooms Mushrooms are living organisms, and therefore they are able to absorb LSD. It has not been observed many times, but in this story you will hear the exclusive material of how a special species of mushrooms got collectively high in Colombia because of an LSD parcel being dropped in the forest and the LSD being released into the water systems. The rivers were able to transport enormous amounts of LSD to large areas of the jungles. The mushrooms started behaving in peculiar ways, for example some effects were how they were able to grow new colours and shapes. Some were glowing in the dark and some were big and stringy. Scientists were confused by the mushrooms' behavior so they tested them. The scientists did not expect the effects that they experienced. The mushrooms' effects were hallucination but with the mix of LSD they started to become part of a superdrug. The scientists gathered the mushrooms and began selling them on the black market where they branded them as the new king of EPIC DRUGS. Later it was discovered that a side effect of the drugs was becoming a mushroom yourself. The mushroom was a parasitic mushroom from the south of America, but since the side effects were unknown at first, the export to Europe was massive. This resulted in a huge outburst …",
+   "trials": [
+    {
+     "trial_id": "saa4e027156c-m",
+     "role": "main",
+     "target_id": "saa4e027156c",
+     "options": [
+      {
+       "stim_id": "s9f889302382",
+       "text": "of human-looking mushrooms. It took over the news and the mushrooms which were eaten by the humans were infectious. More people therefore got possessed by mushrooms who …"
+      },
+      {
+       "stim_id": "sa96f8349a8b",
+       "text": "of people growing fungal growths on their bodies, with some even fully transforming into humanoid mushroom creatures. The streets of major European cities were filled …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2e4c089a600",
+   "repeat": false,
+   "window": "Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "preceding": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities.",
+   "full": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities. Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "trials": [
+    {
+     "trial_id": "s2e4c089a600-m",
+     "role": "main",
+     "target_id": "s2e4c089a600",
+     "options": [
+      {
+       "stim_id": "se6678a4fbbd",
+       "text": "his life.\" They were actually all almost at the end of their studies and started planning trips according to his travel route …"
+      },
+      {
+       "stim_id": "sc58d26cd593",
+       "text": "his life.\" The room erupted in laughter and more cheers as someone shouted, \"You're absolutely mental, Simon!\" He grinned widely …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6364f6a8a96",
+   "repeat": false,
+   "window": "It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …",
+   "preceding": "Once, not far too many years ago, a big accident happened.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …",
+   "trials": [
+    {
+     "trial_id": "s6364f6a8a96-m",
+     "role": "main",
+     "target_id": "s6364f6a8a96",
+     "options": [
+      {
+       "stim_id": "se89fea3fbf6",
+       "text": "in the old part of town. A part she normally was not allowed to go near, but the circumstances made …"
+      },
+      {
+       "stim_id": "s93ce32bc5a8",
+       "text": "into the fog, her breath forming small clouds in the cold night air. The seventh accident had claimed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb0ceb46fa4d",
+   "repeat": false,
+   "window": "As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "preceding": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder.",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "trials": [
+    {
+     "trial_id": "sb0ceb46fa4d-m",
+     "role": "main",
+     "target_id": "sb0ceb46fa4d",
+     "options": [
+      {
+       "stim_id": "sead830f4498",
+       "text": "at the end of the brush, being lathered against the walls. His secret. His secret only. But problems arose the first day …"
+      },
+      {
+       "stim_id": "sce3a471a64d",
+       "text": "under his fingertips, and the melodies of tunes he used to compose all felt vivid and real. It was a realm where time …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sce7d20244ec",
+   "repeat": true,
+   "window": "People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi had a peculiar habit of showing up at key moments in people's lives, as if guiding or warning them. Many townsfolk believed its presence was a sign that something significant was about …",
+   "preceding": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi.",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi had a peculiar habit of showing up at key moments in people's lives, as if guiding or warning them. Many townsfolk believed its presence was a sign that something significant was about …",
+   "trials": [
+    {
+     "trial_id": "sce7d20244ec-m",
+     "role": "main",
+     "target_id": "sce7d20244ec",
+     "options": [
+      {
+       "stim_id": "sbfc24728da2",
+       "text": "to occur, the corgi purge. An event where all black and white corgis disappear. Nobody knows how or what the …"
+      },
+      {
+       "stim_id": "s5eb5e868f45",
+       "text": "to unfold. On this particular evening, young Clara spotted the mismatched corgi sitting beneath the oldest oak …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8bfb4c2b9be",
+   "repeat": true,
+   "window": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "preceding": "",
+   "full": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "trials": [
+    {
+     "trial_id": "s8bfb4c2b9be-m",
+     "role": "main",
+     "target_id": "s8bfb4c2b9be",
+     "options": [
+      {
+       "stim_id": "sc6252414191",
+       "text": "them to create dishes that are not only delicious but also nourishing. People from nearby villages often come to her small cottage, seeking her culinary wisdom and the healing properties of her …"
+      },
+      {
+       "stim_id": "s280eb0a5c3d",
+       "text": "them to create dishes that are not only visually stunning, but also bursting with flavors that seem to transport those who taste them to a different world. The villagers would often gather at …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s27a15491e30",
+   "repeat": false,
+   "window": "She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests.",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests. She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "trials": [
+    {
+     "trial_id": "s27a15491e30-m",
+     "role": "main",
+     "target_id": "s27a15491e30",
+     "options": [
+      {
+       "stim_id": "s77fe46a8c4b",
+       "text": "all her allowance and even some of her earnings from helping her mother with the family bakery, just to get her hands on a cup of the vibrant green drink from the traveling merchant …"
+      },
+      {
+       "stim_id": "s3e78d46d1c0",
+       "text": "hours experimenting in her kitchen, trying to perfect the recipe. On this particular evening, she realized she was out of her special ingredient—wild honey from the forest, known for …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1c7025bf2d9",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "s1c7025bf2d9-m",
+     "role": "main",
+     "target_id": "s1c7025bf2d9",
+     "options": [
+      {
+       "stim_id": "s39106d97932",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "s51547e76f13",
+       "text": "strike up a conversation. \"Excuse me, madam,\" Annie called out in her tiny voice, climbing onto a mushroom to be better seen. \"I couldn't …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a332b3eb5",
+   "repeat": false,
+   "window": "Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "preceding": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny.",
+   "full": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny. Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "trials": [
+    {
+     "trial_id": "se1a332b3eb5-m",
+     "role": "main",
+     "target_id": "se1a332b3eb5",
+     "options": [
+      {
+       "stim_id": "sa221aab9298",
+       "text": "and decided to join forces with Silly Billy, using her quick wit and his carefree nature to devise a plan to outsmart Gohda and bring prosperity back to the …"
+      },
+      {
+       "stim_id": "s712afe2386e",
+       "text": "enough to catch his attention, though, with her penchant for cat-themed hats. Billy wandered into her café one day, accidentally stepping on a squeaky toy …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

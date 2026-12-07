@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 42,
+ "repeat_block_ids": [
+  "sda513b1200e",
+  "s5cd0cb1bddf"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s8a8eb579bc8",
+   "repeat": false,
+   "window": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "s8a8eb579bc8-m",
+     "role": "main",
+     "target_id": "s8a8eb579bc8",
+     "options": [
+      {
+       "stim_id": "sffea279b345",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s96a1caceb6c",
+       "text": "up her nights of dancing, and that refusal became the talk of every market stall and tavern in the kingdom. But the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfd735b9201b",
+   "repeat": false,
+   "window": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "preceding": "",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "trials": [
+    {
+     "trial_id": "sfd735b9201b-m",
+     "role": "main",
+     "target_id": "sfd735b9201b",
+     "options": [
+      {
+       "stim_id": "s181c8b681c4",
+       "text": "you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the …"
+      },
+      {
+       "stim_id": "s9a32f652c61",
+       "text": "you,\" she squawked, hopping closer along the wet cobblestones. \"A dog who greets everyone like they're his long-lost cousin, and now he stinks like the back alley …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda513b1200e",
+   "repeat": true,
+   "window": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "preceding": "",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "trials": [
+    {
+     "trial_id": "sda513b1200e-m",
+     "role": "main",
+     "target_id": "sda513b1200e",
+     "options": [
+      {
+       "stim_id": "s89f163e2324",
+       "text": "which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be …"
+      },
+      {
+       "stim_id": "sb4699da4923",
+       "text": "stead just vibing in your little anemone, blissfully ignorant of the currents that could carry you anywhere. But if your name starts with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6bf9b3c732c",
+   "repeat": false,
+   "window": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "preceding": "",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "trials": [
+    {
+     "trial_id": "s6bf9b3c732c-m",
+     "role": "main",
+     "target_id": "s6bf9b3c732c",
+     "options": [
+      {
+       "stim_id": "sd2f6da2a07d",
+       "text": "their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …"
+      },
+      {
+       "stim_id": "s7101ed488ed",
+       "text": "the first great obstacle of the journey: a wide, rushing stream that cut across the foothills, far louder and swifter than the gentle river the mouse knew back in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8b31080e209",
+   "repeat": false,
+   "window": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s8b31080e209-m",
+     "role": "main",
+     "target_id": "s8b31080e209",
+     "options": [
+      {
+       "stim_id": "sf6bb7d69dec",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "scee8851d6b2",
+       "text": "that had washed ashore after a storm. He dragged it to the highest ridge of the glacier, the same one where he'd once fallen face-first into a snowdrift, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5cd0cb1bddf",
+   "repeat": true,
+   "window": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: …",
+   "preceding": "",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: …",
+   "trials": [
+    {
+     "trial_id": "s5cd0cb1bddf-m",
+     "role": "main",
+     "target_id": "s5cd0cb1bddf",
+     "options": [
+      {
+       "stim_id": "sdce03d50079",
+       "text": "From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find …"
+      },
+      {
+       "stim_id": "sd5ef6f22f45",
+       "text": "the collapsed overpass that made a bridge over the sulfur flats, the stairwell in the old bank building where you could still find …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfe38fd397ae",
+   "repeat": false,
+   "window": "A lighthouse keeper who stopped believing in the sea. Her name was Maren, and she had tended the beacon at Crow's Point Hun mente, at havet ikke havde noget godt at bringe med sig, eftersom at hun havde mistet hele sin familie for twenty years now. She believed the sea brought nothing good, having lost her entire family to its depths—her father and two brothers taken by a storm when she was just …",
+   "preceding": "",
+   "full": "A lighthouse keeper who stopped believing in the sea. Her name was Maren, and she had tended the beacon at Crow's Point Hun mente, at havet ikke havde noget godt at bringe med sig, eftersom at hun havde mistet hele sin familie for twenty years now. She believed the sea brought nothing good, having lost her entire family to its depths—her father and two brothers taken by a storm when she was just …",
+   "trials": [
+    {
+     "trial_id": "sfe38fd397ae-m",
+     "role": "main",
+     "target_id": "sfe38fd397ae",
+     "options": [
+      {
+       "stim_id": "se266b160704",
+       "text": "10 år gammel. Hendes mor havde været så ulykkelig, at hun havde kastet sig ud fra en klippe og ned i havet. Dette havde …"
+      },
+      {
+       "stim_id": "s768d9d07df4",
+       "text": "a girl, their bodies never recovered, leaving a void in her life that she filled with the routine of maintaining the light …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se68e01b2ad9",
+   "repeat": false,
+   "window": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "preceding": "",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "trials": [
+    {
+     "trial_id": "se68e01b2ad9-m",
+     "role": "main",
+     "target_id": "se68e01b2ad9",
+     "options": [
+      {
+       "stim_id": "s24fecb317cf",
+       "text": "destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups …"
+      },
+      {
+       "stim_id": "s9f67dc468e7",
+       "text": "erase from history, a man named Viktor Karnov, had risen from a provincial schoolteacher to the iron-fisted ruler of half a continent. Julius had …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s09da7c6bb8c",
+   "repeat": false,
+   "window": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a …",
+   "preceding": "",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a …",
+   "trials": [
+    {
+     "trial_id": "s09da7c6bb8c-m",
+     "role": "main",
+     "target_id": "s09da7c6bb8c",
+     "options": [
+      {
+       "stim_id": "s2cfd152f8b3",
+       "text": "steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …"
+      },
+      {
+       "stim_id": "s44bddef1ff1",
+       "text": "little faster with every step, because Elara had learned to count the way the dunkle people moved — not like shadows thrown by lamplight, but like something that remembered …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c1a71988bc",
+   "repeat": false,
+   "window": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "preceding": "",
+   "full": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "trials": [
+    {
+     "trial_id": "s4c1a71988bc-m",
+     "role": "main",
+     "target_id": "s4c1a71988bc",
+     "options": [
+      {
+       "stim_id": "s9cc75fb1dd7",
+       "text": "narrow, winding streets of Ravenswood, where the smell of salt and fish filled the air, and the sound of gulls crying overhead was a constant reminder of the sea …"
+      },
+      {
+       "stim_id": "sd3cf26d11fe",
+       "text": "path that wound along the cliff tops, where the grass grew thin and the wind carried the smell of salt and old rope. But warnings, Ava had learned, only made the …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

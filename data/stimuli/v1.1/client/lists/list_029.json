@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 29,
+ "repeat_block_ids": [
+  "s8f6fd7705ee",
+  "s51e157c4439"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s709a9374390",
+   "repeat": false,
+   "window": "But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "preceding": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life.",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "trials": [
+    {
+     "trial_id": "s709a9374390-m",
+     "role": "main",
+     "target_id": "s709a9374390",
+     "options": [
+      {
+       "stim_id": "sf424ae91f05",
+       "text": "kill the poor with the insane amounts of unchecked money that they have and finally begin the final human techno dark age. They will buy …"
+      },
+      {
+       "stim_id": "sf9c70a07018",
+       "text": "invest their untaxed wealth in various ventures, creating jobs and stimulating economic growth, which in turn could benefit the poor by …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac68bbd4cc5",
+   "repeat": false,
+   "window": "I had never been to India before, but I could just feel that I belonged to this magical place, I felt as though I had never been more alive. All the colors wow. I went directly to the store looking for a genie in a bottle to my disappointment I only found kebab and McDonalds. Just to make everything worse, apparently Indian McDonalds do this crazy thing where they eat raw snake meat, and because of that claim that you will receive magical abilities. I thought to myself, do I have to test …",
+   "preceding": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up and when I woke up I found myself in India.",
+   "full": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up and when I woke up I found myself in India. I had never been to India before, but I could just feel that I belonged to this magical place, I felt as though I had never been more alive. All the colors wow. I went directly to the store looking for a genie in a bottle to my disappointment I only found kebab and McDonalds. Just to make everything worse, apparently Indian McDonalds do this crazy thing where they eat raw snake meat, and because of that claim that you will receive magical abilities. I thought to myself, do I have to test …",
+   "trials": [
+    {
+     "trial_id": "sac68bbd4cc5-m",
+     "role": "main",
+     "target_id": "sac68bbd4cc5",
+     "options": [
+      {
+       "stim_id": "s3e79ce016ff",
+       "text": "this out? But thought to myself it would not be the craziest thing that had happened to me this day. So I decided to buy …"
+      },
+      {
+       "stim_id": "s80c6968430c",
+       "text": "this bizarre claim? Feeling adventurous, I took a hesitant bite. Surprisingly, it tasted surprisingly tender, and soon I …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7a63dbb644c",
+   "repeat": false,
+   "window": "Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "preceding": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight.",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "trials": [
+    {
+     "trial_id": "s7a63dbb644c-m",
+     "role": "main",
+     "target_id": "s7a63dbb644c",
+     "options": [
+      {
+       "stim_id": "s6438405d025",
+       "text": "two cats however, decided that it was time to abandon their peaceful ways. They pulled out their fish-swords, made out of …"
+      },
+      {
+       "stim_id": "s0944279b842",
+       "text": "first cat, a ginger tabby named Leo, took a tentative step back while his friend, the calico named Luna, batted her paws …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8f6fd7705ee",
+   "repeat": true,
+   "window": "When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "trials": [
+    {
+     "trial_id": "s8f6fd7705ee-m",
+     "role": "main",
+     "target_id": "s8f6fd7705ee",
+     "options": [
+      {
+       "stim_id": "s8f7d4988e0d",
+       "text": "it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …"
+      },
+      {
+       "stim_id": "sb4006abf0df",
+       "text": "the rope a gentle tug, testing its hold. To her surprise, the boat came free, drifting slowly towards her. Without hesitation, Elara climbed aboard, feeling the worn …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5a5bce54803",
+   "repeat": false,
+   "window": "They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "preceding": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom.",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "trials": [
+    {
+     "trial_id": "s5a5bce54803-m",
+     "role": "main",
+     "target_id": "s5a5bce54803",
+     "options": [
+      {
+       "stim_id": "s26d8f0d6b98",
+       "text": "their unity and to represent the light and hope that were so inherent to the kingdom's community. People admired the two princesses and held …"
+      },
+      {
+       "stim_id": "s02976799b4d",
+       "text": "their shared destiny. Both princesses were beloved by their people, not just for their beauty but for their kindness and bravery. One day, a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s46b03d41fcd",
+   "repeat": false,
+   "window": "The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "preceding": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea.",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "trials": [
+    {
+     "trial_id": "s46b03d41fcd-m",
+     "role": "main",
+     "target_id": "s46b03d41fcd",
+     "options": [
+      {
+       "stim_id": "s8d884f40090",
+       "text": "to make her plea for an early spring that would stock up the supplies of not only her village but of everyone …"
+      },
+      {
+       "stim_id": "s2223cc76a10",
+       "text": "when the moon cast silver shadows through the ancient branches. As she approached, the gnarled bark seemed to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4ff82970346",
+   "repeat": false,
+   "window": "The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "preceding": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves.",
+   "full": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "trials": [
+    {
+     "trial_id": "s4ff82970346-m",
+     "role": "main",
+     "target_id": "s4ff82970346",
+     "options": [
+      {
+       "stim_id": "s836b5780d93",
+       "text": "narrow, winding streets of Ravenswood, where the smell of salt and fish filled the air, and the sound of gulls crying overhead was a constant reminder of the sea …"
+      },
+      {
+       "stim_id": "s49c30b63255",
+       "text": "safe paths of the town, but Ava's curiosity only grew stronger. One misty evening, as the sun dipped below the horizon, painting the sky in shades of orange and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9286329bb6c",
+   "repeat": false,
+   "window": "One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "preceding": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it.",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "trials": [
+    {
+     "trial_id": "s9286329bb6c-m",
+     "role": "main",
+     "target_id": "s9286329bb6c",
+     "options": [
+      {
+       "stim_id": "sbba92115ef6",
+       "text": "and felt a warmth in her chest she hadn't expected. \"Well, you certainly know how to brighten a day,\" she replied, her eyes twinkling. \"What …"
+      },
+      {
+       "stim_id": "sb32ca4f7683",
+       "text": "'s kind words, her ears twitching with delight. She hadn't expected such wisdom from someone she'd just met. \"You have a beautiful way of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s51e157c4439",
+   "repeat": true,
+   "window": "Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "preceding": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home.",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "trials": [
+    {
+     "trial_id": "s51e157c4439-m",
+     "role": "main",
+     "target_id": "s51e157c4439",
+     "options": [
+      {
+       "stim_id": "sf92850f9959",
+       "text": "recognized some elements from his grandmother's tales. With a touch of hesitation and excitement, he murmured the words aloud. Suddenly, the air around him shimmered, and a …"
+      },
+      {
+       "stim_id": "s3e5a2359ac5",
+       "text": "could understand their meaning. The words read: \"For the one who craves the sweetness, drink from me and your desires shall be fulfilled.\" Andreas' eyes widened with excitement …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb872e1bbbe",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "trials": [
+    {
+     "trial_id": "scb872e1bbbe-m",
+     "role": "main",
+     "target_id": "scb872e1bbbe",
+     "options": [
+      {
+       "stim_id": "s6c114606e16",
+       "text": "led to a complex dance of pedestrians, each trying to navigate the bridges while respecting the ancient tradition, and it was not uncommon to see a group of people awkwardly waiting at …"
+      },
+      {
+       "stim_id": "s72919d517d0",
+       "text": "often led to playful, if not frustrating, encounters. The villagers would have to carefully time their crossings, coordinating with others to avoid collisions, and this intricate dance …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

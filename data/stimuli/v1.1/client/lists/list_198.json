@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 198,
+ "repeat_block_ids": [
+  "s197444868b0",
+  "s191ac3ddde7"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s6cf8c839587",
+   "repeat": false,
+   "window": "It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "preceding": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes.",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "trials": [
+    {
+     "trial_id": "s6cf8c839587-m",
+     "role": "main",
+     "target_id": "s6cf8c839587",
+     "options": [
+      {
+       "stim_id": "s4f08b9b196c",
+       "text": "more challenging, but also much more fun! He soon found a group of nine friends on the ocean to sail with. These …"
+      },
+      {
+       "stim_id": "s8ee49d0ba98",
+       "text": "larger than he had ever imagined, and as he sailed from port to port, he encountered people and creatures of all …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb2257ec7dd9",
+   "repeat": false,
+   "window": "However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "preceding": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon.",
+   "full": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "trials": [
+    {
+     "trial_id": "sb2257ec7dd9-m",
+     "role": "main",
+     "target_id": "sb2257ec7dd9",
+     "options": [
+      {
+       "stim_id": "sd4276319a70",
+       "text": "fast as ever. Outside the music was everywhere and it took over his body. Suddenly, he was dancing around the room and up the walls and his dream of dancing to …"
+      },
+      {
+       "stim_id": "s977061ca267",
+       "text": "fast as his legs could carry him. Following the sound of the music, Flipflop discovered a traveling circus had set up in the park across from school. There …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s197444868b0",
+   "repeat": true,
+   "window": "The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "preceding": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food.",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "trials": [
+    {
+     "trial_id": "s197444868b0-m",
+     "role": "main",
+     "target_id": "s197444868b0",
+     "options": [
+      {
+       "stim_id": "s56d8813cae9",
+       "text": "dinner together, and one day they met Julia Roberts. She was filming Eat Pray Love. She got inspired by the beautiful friendship of the hamster and dog/cat, and …"
+      },
+      {
+       "stim_id": "s75dfc07948b",
+       "text": "disagreements about interior decorating. The hamster wanted more wheels—spinning wheels, water wheels, wheels within wheels. The dog preferred cushions, at least …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s79352b7d900",
+   "repeat": false,
+   "window": "No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\".",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\". No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "trials": [
+    {
+     "trial_id": "s79352b7d900-m",
+     "role": "main",
+     "target_id": "s79352b7d900",
+     "options": [
+      {
+       "stim_id": "sd250ed3c680",
+       "text": "and moved through the dark parts of the village. She was not to be seen, as this in fact was …"
+      },
+      {
+       "stim_id": "sa247acbaf1a",
+       "text": "of the village and made her way toward the prairie. The night air was cool and thick with the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa23dd939df0",
+   "repeat": false,
+   "window": "I will grant you a wish, but only if they are used wisely and for the good of all in Wonderland. What will you wish for?\" Lila, surprised but excited, thought hard about the possibilities. She knew that her mother was always bothered by their lack of wealth and now this was a chance for her to help her, and take away her worries. But is that really the best use of such powerful wishes? Lila's heart ached with the weight of the decision. She looked around at her fairy friends playing in the sunbeams, their laughter …",
+   "preceding": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila I am the flower of three wishes. You have discovered me... Now you can have 3 wishes.",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila I am the flower of three wishes. You have discovered me... Now you can have 3 wishes. I will grant you a wish, but only if they are used wisely and for the good of all in Wonderland. What will you wish for?\" Lila, surprised but excited, thought hard about the possibilities. She knew that her mother was always bothered by their lack of wealth and now this was a chance for her to help her, and take away her worries. But is that really the best use of such powerful wishes? Lila's heart ached with the weight of the decision. She looked around at her fairy friends playing in the sunbeams, their laughter …",
+   "trials": [
+    {
+     "trial_id": "sa23dd939df0-m",
+     "role": "main",
+     "target_id": "sa23dd939df0",
+     "options": [
+      {
+       "stim_id": "s88d12162b54",
+       "text": "reminded her of some children in the community. Sometimes a mysterious illness would appear in Wonderland …"
+      },
+      {
+       "stim_id": "sf0d15dcbb04",
+       "text": "echoing through the trees. Suddenly, she knew what to do. \"For my first wish,\" she said softly, \"I wish …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f50e058b2c",
+   "repeat": false,
+   "window": "Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "preceding": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening.",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "trials": [
+    {
+     "trial_id": "s3f50e058b2c-m",
+     "role": "main",
+     "target_id": "s3f50e058b2c",
+     "options": [
+      {
+       "stim_id": "s5bfb7db982a",
+       "text": "map thus became the starting point of their next adventure. Only now they needed to decide how they were going …"
+      },
+      {
+       "stim_id": "s9a10b996f90",
+       "text": "island was marked with a strange symbol—a lighthouse surrounded by spiraling waves. \"This has to be connected …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s82243009928",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "trials": [
+    {
+     "trial_id": "s82243009928-m",
+     "role": "main",
+     "target_id": "s82243009928",
+     "options": [
+      {
+       "stim_id": "sed6322aee45",
+       "text": "the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …"
+      },
+      {
+       "stim_id": "s41bfe8b934b",
+       "text": "my entire visit, a silence that was palpable and uncomfortable. My son, trying to fill the void, chatted with me about everything and nothing, but I could sense …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13e13b2ede9",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s13e13b2ede9-m",
+     "role": "main",
+     "target_id": "s13e13b2ede9",
+     "options": [
+      {
+       "stim_id": "sb8075ab1d94",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "s0cd17da5e31",
+       "text": "and eyes as deep as the midnight sky. Despite their differences, they were as close as two sisters could be, always exploring the enchanted forests …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s191ac3ddde7",
+   "repeat": true,
+   "window": "The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "trials": [
+    {
+     "trial_id": "s191ac3ddde7-m",
+     "role": "main",
+     "target_id": "s191ac3ddde7",
+     "options": [
+      {
+       "stim_id": "s6f9179a0531",
+       "text": "the old man's belongings. The thieves, realizing they were outmatched, began to back away. The leader of the thugs sneered and snarled, \"This isn't over …"
+      },
+      {
+       "stim_id": "s0ccdff1bd4f",
+       "text": "the old man's belongings. The thieves, now realizing they were outmatched, hesitated. The fighter's stern gaze and the mage's glowing hands were more than …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4e8bc28148e",
+   "repeat": false,
+   "window": "The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "preceding": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill.",
+   "full": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "trials": [
+    {
+     "trial_id": "s4e8bc28148e-m",
+     "role": "main",
+     "target_id": "s4e8bc28148e",
+     "options": [
+      {
+       "stim_id": "s30ad90edca1",
+       "text": "collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …"
+      },
+      {
+       "stim_id": "s660692dbf25",
+       "text": "fingers drummed impatiently on the logbook's cover as she waited for the supply boat that seldom came on time. The monotonous roar of the sea outside …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

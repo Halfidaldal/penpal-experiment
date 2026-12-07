@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 99,
+ "repeat_block_ids": [
+  "sfa1260aac54",
+  "s6a73992f970"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sb2257ec7dd9",
+   "repeat": false,
+   "window": "However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "preceding": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon.",
+   "full": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "trials": [
+    {
+     "trial_id": "sb2257ec7dd9-m",
+     "role": "main",
+     "target_id": "sb2257ec7dd9",
+     "options": [
+      {
+       "stim_id": "sd4276319a70",
+       "text": "fast as ever. Outside the music was everywhere and it took over his body. Suddenly, he was dancing around the room and up the walls and his dream of dancing to …"
+      },
+      {
+       "stim_id": "sb30dcd36cf7",
+       "text": "fast as he could, heading for the playground where the music was louder. There, surrounded by peers who shared his passion, Flipflop broke into a series of spins …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sea169534556",
+   "repeat": false,
+   "window": "For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "preceding": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are.",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "trials": [
+    {
+     "trial_id": "sea169534556-m",
+     "role": "main",
+     "target_id": "sea169534556",
+     "options": [
+      {
+       "stim_id": "sf964fe91a4c",
+       "text": "it was born as a big sexy shark. The king of the ocean, getting any female shark he could dream of. On average he'd have like 6-7 of …"
+      },
+      {
+       "stim_id": "s6527bd0c20c",
+       "text": "instead found themselves fascinated by stories of the mountains. One stormy night, a powerful current swept them away from their …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4cd42fd384e",
+   "repeat": false,
+   "window": "It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "preceding": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love.",
+   "full": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love. It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "trials": [
+    {
+     "trial_id": "s4cd42fd384e-m",
+     "role": "main",
+     "target_id": "s4cd42fd384e",
+     "options": [
+      {
+       "stim_id": "s08f9d1d46b7",
+       "text": "coffee cup. I stood close to him as he took a seat in the café, while I waited for my drink. That was the first time we met eyes …"
+      },
+      {
+       "stim_id": "s35db8c3b3f1",
+       "text": "cup he held. The moment felt cinematic, like a scene pulled from a romantic film. Our eyes met briefly, and there was a spark …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s58098a52ee6",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "trials": [
+    {
+     "trial_id": "s58098a52ee6-m",
+     "role": "main",
+     "target_id": "s58098a52ee6",
+     "options": [
+      {
+       "stim_id": "s16157e2a222",
+       "text": "d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …"
+      },
+      {
+       "stim_id": "sff0398bceab",
+       "text": "d the wick with a practiced hand, the soft glow of the lantern casting a warm light over the glass prism …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfa1260aac54",
+   "repeat": true,
+   "window": "With no funding whatsoever, he is first in the local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus. His electoral campaign includes measures to tackle beer shortages at Friday bars, with a big budget being invested in beer for free for all students every single Friday at the local universities and colleges. This bold promise quickly gains him a loyal following among the younger voters, who see him as a champion of their social and economic interests. As election …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus. His electoral campaign includes measures to tackle beer shortages at Friday bars, with a big budget being invested in beer for free for all students every single Friday at the local universities and colleges. This bold promise quickly gains him a loyal following among the younger voters, who see him as a champion of their social and economic interests. As election …",
+   "trials": [
+    {
+     "trial_id": "sfa1260aac54-m",
+     "role": "main",
+     "target_id": "sfa1260aac54",
+     "options": [
+      {
+       "stim_id": "s0ca9e41946a",
+       "text": "day is over, it is time to celebrate, going wild. For the special occasion, the Chinese Ambassador to Denmark has joined the party, with over 3,000 students …"
+      },
+      {
+       "stim_id": "s3cfa2722ac5",
+       "text": "day approaches, Magnus's popularity continues to soar, with his message of hope and change striking a chord with people from all walks of life. The town's …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c916991f2c",
+   "repeat": false,
+   "window": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "preceding": "",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "trials": [
+    {
+     "trial_id": "s4c916991f2c-m",
+     "role": "main",
+     "target_id": "s4c916991f2c",
+     "options": [
+      {
+       "stim_id": "sdd7f371937a",
+       "text": "she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the …"
+      },
+      {
+       "stim_id": "s7a58ac605a2",
+       "text": "the sun dipped into the sea, casting a warm orange glow over the thatched roofs and the bustling harbor, Eliana would sit …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1c7025bf2d9",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "s1c7025bf2d9-m",
+     "role": "main",
+     "target_id": "s1c7025bf2d9",
+     "options": [
+      {
+       "stim_id": "s39106d97932",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "saf156021ef1",
+       "text": "follow her, curious about where she was going and what she planned to do with the apple. The witch, humming a dark tune, seemed oblivious to the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13e13b2ede9",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s13e13b2ede9-m",
+     "role": "main",
+     "target_id": "s13e13b2ede9",
+     "options": [
+      {
+       "stim_id": "sb8075ab1d94",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "sd2afebde5d7",
+       "text": "and eyes that sparkled like emeralds in the morning light. Though different in appearance, the sisters were inseparable, spending their days exploring …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s82243009928",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "trials": [
+    {
+     "trial_id": "s82243009928-m",
+     "role": "main",
+     "target_id": "s82243009928",
+     "options": [
+      {
+       "stim_id": "sed6322aee45",
+       "text": "the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …"
+      },
+      {
+       "stim_id": "s29960e39632",
+       "text": "the entirety of my stay, a behavior that was both puzzling and concerning. My son, usually cheerful and chatty, seemed subdued, his eyes darting nervously towards …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6a73992f970",
+   "repeat": true,
+   "window": "The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "preceding": "A young girl named Sophia, who lived in a small village nestled between two great mountains.",
+   "full": "A young girl named Sophia, who lived in a small village nestled between two great mountains. The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "trials": [
+    {
+     "trial_id": "s6a73992f970-m",
+     "role": "main",
+     "target_id": "s6a73992f970",
+     "options": [
+      {
+       "stim_id": "s62aeb13a792",
+       "text": "with a strange, far-off look in their eyes, as if they had seen something that no human was meant to see. They would speak in hushed tones of the wonders …"
+      },
+      {
+       "stim_id": "s3eabb822d4f",
+       "text": "with tokens of the Keeper's favor, such as shimmering stones or ancient scrolls. Despite the warnings, Sophia was filled with a burning curiosity about …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

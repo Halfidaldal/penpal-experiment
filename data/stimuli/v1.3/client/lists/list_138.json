@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 138,
+ "repeat_block_ids": [
+  "s065cd0930d1",
+  "se4500edec5b"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s7d8db838772",
+   "repeat": false,
+   "window": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "preceding": "",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "trials": [
+    {
+     "trial_id": "s7d8db838772-m",
+     "role": "main",
+     "target_id": "s7d8db838772",
+     "options": [
+      {
+       "stim_id": "seb1ed4e3746",
+       "text": "to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that …"
+      },
+      {
+       "stim_id": "s6e4e7fa8813",
+       "text": "to find out where all that food came from. He trotted along the pavement, tail high like a little flag, past the bakery that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s065cd0930d1",
+   "repeat": true,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "trials": [
+    {
+     "trial_id": "s065cd0930d1-m",
+     "role": "main",
+     "target_id": "s065cd0930d1",
+     "options": [
+      {
+       "stim_id": "sb99c7f57476",
+       "text": "and discovered that it was a pill bug, rolled up tight. The ladybug told their friends that they had to save the poor creature. The rabbit and frog jumped into the …"
+      },
+      {
+       "stim_id": "s0ed3f9391e4",
+       "text": "and landed on the rim, her tiny feet gripping the woven reeds. \"There's something inside,\" she called out, her voice thin against the rush of the current. \"Something …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8c157317124",
+   "repeat": false,
+   "window": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he …",
+   "preceding": "",
+   "full": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he …",
+   "trials": [
+    {
+     "trial_id": "s8c157317124-m",
+     "role": "main",
+     "target_id": "s8c157317124",
+     "options": [
+      {
+       "stim_id": "s2bd4a5f49b2",
+       "text": "jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly …"
+      },
+      {
+       "stim_id": "sa558da34121",
+       "text": "waded into the water without a moment's hesitation, his little boots squelching against the muddy bottom. The current …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s715cbc98506",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "s715cbc98506-m",
+     "role": "main",
+     "target_id": "s715cbc98506",
+     "options": [
+      {
+       "stim_id": "sa1ec27fa2f3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "sc11505deed3",
+       "text": "leaning over the tracks like they were whispering secrets to one another. Cat shook dust from his whiskers and lifted his …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se4500edec5b",
+   "repeat": true,
+   "window": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "preceding": "",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "trials": [
+    {
+     "trial_id": "se4500edec5b-m",
+     "role": "main",
+     "target_id": "se4500edec5b",
+     "options": [
+      {
+       "stim_id": "s58fb7ea1586",
+       "text": "neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into …"
+      },
+      {
+       "stim_id": "sb290e51a303",
+       "text": "only sound was the refrigerator's hum and the occasional sigh of the old pipes in the walls, Michael would sit at the kitchen table with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0abc606550b",
+   "repeat": false,
+   "window": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "preceding": "",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "trials": [
+    {
+     "trial_id": "s0abc606550b-m",
+     "role": "main",
+     "target_id": "s0abc606550b",
+     "options": [
+      {
+       "stim_id": "sced6da8492f",
+       "text": "how its broken beams of light shattered the water into millions of pieces and the comforting silence …"
+      },
+      {
+       "stim_id": "s92bcde9bd71",
+       "text": "every groan of the iron steps, every mood of the wind as it worried the gallery rail. She could tell …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se68e01b2ad9",
+   "repeat": false,
+   "window": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "preceding": "",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "trials": [
+    {
+     "trial_id": "se68e01b2ad9-m",
+     "role": "main",
+     "target_id": "se68e01b2ad9",
+     "options": [
+      {
+       "stim_id": "s24fecb317cf",
+       "text": "destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups …"
+      },
+      {
+       "stim_id": "s623f03abd6a",
+       "text": "erase from history, a man named Viktor Draal, had risen to power decades earlier and left a trail of burned villages, silenced newspapers, and empty …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf6a3257a384",
+   "repeat": false,
+   "window": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "preceding": "",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "trials": [
+    {
+     "trial_id": "sf6a3257a384-m",
+     "role": "main",
+     "target_id": "sf6a3257a384",
+     "options": [
+      {
+       "stim_id": "s9373315ae0d",
+       "text": "in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I …"
+      },
+      {
+       "stim_id": "s18df78673e3",
+       "text": "rainy Tuesday morning, while Josh was in the back unpacking a delivery, I climbed the rolling ladder to dust the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sde9f61a57bc",
+   "repeat": false,
+   "window": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had …",
+   "preceding": "",
+   "full": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had …",
+   "trials": [
+    {
+     "trial_id": "sde9f61a57bc-m",
+     "role": "main",
+     "target_id": "sde9f61a57bc",
+     "options": [
+      {
+       "stim_id": "sb6af098a1f9",
+       "text": "were precious beyond measure—her grandmother's silk scarves that shimmered with impossible colors, a deck of cards so worn the edges felt like velvet, and most importantly …"
+      },
+      {
+       "stim_id": "sb165f34ed1e",
+       "text": "she treasured with a devotion that made them seem enchanted: a red velvet cloak with a frayed silver lining, a battered top hat that had belonged to her grandmother …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc02cabd480c",
+   "repeat": false,
+   "window": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly …",
+   "preceding": "",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly …",
+   "trials": [
+    {
+     "trial_id": "sc02cabd480c-m",
+     "role": "main",
+     "target_id": "sc02cabd480c",
+     "options": [
+      {
+       "stim_id": "s57a97921b03",
+       "text": "bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …"
+      },
+      {
+       "stim_id": "s946a94e7c15",
+       "text": "bump his leafy green top against the low-hanging branches of the old apple tree, and whenever the family gathered for dinner around their underground burrow-table, Clarence …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

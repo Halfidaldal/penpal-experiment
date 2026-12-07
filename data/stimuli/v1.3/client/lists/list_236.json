@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 236,
+ "repeat_block_ids": [
+  "s852f6503540",
+  "s49980e290cb"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s852f6503540",
+   "repeat": true,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "trials": [
+    {
+     "trial_id": "s852f6503540-m",
+     "role": "main",
+     "target_id": "s852f6503540",
+     "options": [
+      {
+       "stim_id": "se4241e85497",
+       "text": "one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …"
+      },
+      {
+       "stim_id": "sd5068de5d95",
+       "text": "one, but the thought of making conversation before sunrise made her pull her dressing gown tighter around herself and stare accusingly at the cat. Winston, a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s8c4cd435193",
+       "text": "them from the bend in the river. At first it looked like a bundle of reeds tangled with moss, but as it drifted closer, the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s84111bb8f12",
+       "text": "through her final winter, when her knees ached and the hallway to the dining room felt a mile long. Every morning Pluto waited by her chair, tail …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6bf9b3c732c",
+   "repeat": false,
+   "window": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "preceding": "",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "trials": [
+    {
+     "trial_id": "s6bf9b3c732c-m",
+     "role": "main",
+     "target_id": "s6bf9b3c732c",
+     "options": [
+      {
+       "stim_id": "sd2f6da2a07d",
+       "text": "their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …"
+      },
+      {
+       "stim_id": "sd0d36665705",
+       "text": "a steep slope, with rocks and loose gravel that made every step a challenge; the mouse was grateful for the lobster's steady claws that helped it climb, and in return …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s190ff323b95",
+   "repeat": false,
+   "window": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "preceding": "",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "trials": [
+    {
+     "trial_id": "s190ff323b95-m",
+     "role": "main",
+     "target_id": "s190ff323b95",
+     "options": [
+      {
+       "stim_id": "s09d2f4da360",
+       "text": "and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me …"
+      },
+      {
+       "stim_id": "sc584e372f6b",
+       "text": "a window onto a world far wider than the fields and fences I knew. While my father's voice rumbled through tales of sailors and sorcerers, I would trace …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se13f2d5fa16",
+   "repeat": false,
+   "window": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "preceding": "",
+   "full": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "trials": [
+    {
+     "trial_id": "se13f2d5fa16-m",
+     "role": "main",
+     "target_id": "se13f2d5fa16",
+     "options": [
+      {
+       "stim_id": "s8ad5c0be4c1",
+       "text": "biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about …"
+      },
+      {
+       "stim_id": "sc9254d237a0",
+       "text": "the wild, untamed magic of the woods. Zephyr's fur shimmered with faint circuitry patterns that pulsed softly in the twilight, and his …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s49980e290cb",
+   "repeat": true,
+   "window": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "preceding": "",
+   "full": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "trials": [
+    {
+     "trial_id": "s49980e290cb-m",
+     "role": "main",
+     "target_id": "s49980e290cb",
+     "options": [
+      {
+       "stim_id": "s4a92e51e7af",
+       "text": "the measures to improve his life, and the lives of those around him. After years of seeking, eventually Thaddeus found the secret to greatness …"
+      },
+      {
+       "stim_id": "s6eb55c069fd",
+       "text": "the unknown, to challenge the status quo, and to defy the conventions that bound others. He was a wanderer, a seeker of truth and adventure …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s4f5872c4061",
+       "text": "forgotten forum thread, buried deep beneath years of unrelated posts. A retired nurse had written about an old herbal tonic …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s261986e72c3",
+   "repeat": false,
+   "window": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "preceding": "",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "trials": [
+    {
+     "trial_id": "s261986e72c3-m",
+     "role": "main",
+     "target_id": "s261986e72c3",
+     "options": [
+      {
+       "stim_id": "s2a65643aed3",
+       "text": "the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila …"
+      },
+      {
+       "stim_id": "s423f96b3ff8",
+       "text": "one of its glowing petals. The moment her fingertip brushed the flower, a tiny bell-like chime rang through the forest. The petals opened wider, spilling …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa4ef6739e1b",
+   "repeat": false,
+   "window": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sa4ef6739e1b-m",
+     "role": "main",
+     "target_id": "sa4ef6739e1b",
+     "options": [
+      {
+       "stim_id": "s4d2cc38c454",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "sd19eca8fcf0",
+       "text": "has come from human hands. We build towers taller than mountains, machines faster than hawks, lamps brighter than the moon. We bend rivers, tame lightning …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

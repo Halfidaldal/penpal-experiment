@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 191,
+ "repeat_block_ids": [
+  "s3f1e3ca18f7",
+  "s9286329bb6c"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9786607f78e",
+   "repeat": false,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "s651920b669f",
+       "text": "a new family who would appreciate and pamper him. At the retirement home, Pluto's gentle demeanor and playful spirit …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2e4c089a600",
+   "repeat": false,
+   "window": "Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "preceding": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities.",
+   "full": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities. Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "trials": [
+    {
+     "trial_id": "s2e4c089a600-m",
+     "role": "main",
+     "target_id": "s2e4c089a600",
+     "options": [
+      {
+       "stim_id": "se6678a4fbbd",
+       "text": "his life.\" They were actually all almost at the end of their studies and started planning trips according to his travel route …"
+      },
+      {
+       "stim_id": "sa83ad24e047",
+       "text": "his life.\" The room erupted in laughter and disbelief. Someone shouted from the back, \"You're absolutely mad, Simon!\" but there …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saa6fe4aa67f",
+   "repeat": false,
+   "window": "The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "Once upon a time, a princess lived in a small town in a far away land.",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "saa6fe4aa67f-m",
+     "role": "main",
+     "target_id": "saa6fe4aa67f",
+     "options": [
+      {
+       "stim_id": "sd9756278393",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s6cdfe70b014",
+       "text": "up her freedom and the joy she found in her nightly escapades. One evening, while dancing under the glow of the full …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f1e3ca18f7",
+   "repeat": true,
+   "window": "Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "preceding": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr.",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "trials": [
+    {
+     "trial_id": "s3f1e3ca18f7-m",
+     "role": "main",
+     "target_id": "s3f1e3ca18f7",
+     "options": [
+      {
+       "stim_id": "s6a03fc59a27",
+       "text": "down the thief Mr. Big Dingleberry. Finn the detective knew that Mr. Big was known as the best thief on this side of the …"
+      },
+      {
+       "stim_id": "s693f4be1d0a",
+       "text": "down the culprit. Finn, with his keen senses and sharp instincts, followed the sweet scent lingering in the air. He knew …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8493e2f9ae6",
+   "repeat": false,
+   "window": "The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "preceding": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive.",
+   "full": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "trials": [
+    {
+     "trial_id": "s8493e2f9ae6-m",
+     "role": "main",
+     "target_id": "s8493e2f9ae6",
+     "options": [
+      {
+       "stim_id": "s7daf6eb5caa",
+       "text": "glimpse of light she pursued into the small village near her cabin on the outskirts of the woods. The light was so …"
+      },
+      {
+       "stim_id": "s7426e5739db",
+       "text": "mysterious hum, she ventured deeper into the forest than ever before, her path illuminated by an ethereal glow that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd777d6fe6a2",
+   "repeat": false,
+   "window": "I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "preceding": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds.",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "trials": [
+    {
+     "trial_id": "sd777d6fe6a2-m",
+     "role": "main",
+     "target_id": "sd777d6fe6a2",
+     "options": [
+      {
+       "stim_id": "se4382c059eb",
+       "text": "I see a little drawing, not part of the original layout, I smile to myself, thinking that Josh must have …"
+      },
+      {
+       "stim_id": "s12a685934d3",
+       "text": "late one evening after we'd closed up shop, something strange happened. A yellowed piece of paper slipped …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a332b3eb5",
+   "repeat": false,
+   "window": "Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "preceding": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny.",
+   "full": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny. Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "trials": [
+    {
+     "trial_id": "se1a332b3eb5-m",
+     "role": "main",
+     "target_id": "se1a332b3eb5",
+     "options": [
+      {
+       "stim_id": "sa221aab9298",
+       "text": "and decided to join forces with Silly Billy, using her quick wit and his carefree nature to devise a plan to outsmart Gohda and bring prosperity back to the …"
+      },
+      {
+       "stim_id": "s16f06c7f11b",
+       "text": "and always had a friendly treat for Billy whenever he passed by the café. Noticing the growing despair around him, Billy decided to do what he did best: create …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": false,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "s76672c76627",
+       "text": "She pressed forward, her lantern casting wavering light on the weathered buildings that leaned against each other like tired sentinels. The seventh accident had happened just …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9286329bb6c",
+   "repeat": true,
+   "window": "One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "preceding": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it.",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "trials": [
+    {
+     "trial_id": "s9286329bb6c-m",
+     "role": "main",
+     "target_id": "s9286329bb6c",
+     "options": [
+      {
+       "stim_id": "sbba92115ef6",
+       "text": "and felt a warmth in her chest she hadn't expected. \"Well, you certainly know how to brighten a day,\" she replied, her eyes twinkling. \"What …"
+      },
+      {
+       "stim_id": "s09670e22a6d",
+       "text": "'s kind words, feeling a warmth spread through her. \"Well, I'm glad to be here with you,\" she replied, sitting down beside him. As they shared …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3dcec482d35",
+   "repeat": false,
+   "window": "Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "preceding": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust.",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "trials": [
+    {
+     "trial_id": "s3dcec482d35-m",
+     "role": "main",
+     "target_id": "s3dcec482d35",
+     "options": [
+      {
+       "stim_id": "sc4198e10778",
+       "text": "would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …"
+      },
+      {
+       "stim_id": "s6752ebb38ae",
+       "text": "would say, but Mira saw the fear in his eyes, the way he glanced over his shoulder as if expecting someone to be lurking in the alleys. He began to …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

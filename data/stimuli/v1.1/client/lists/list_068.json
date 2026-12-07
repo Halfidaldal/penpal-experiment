@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 68,
+ "repeat_block_ids": [
+  "s709a9374390",
+  "s4667ca93794"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9786607f78e",
+   "repeat": false,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "sad82fc99280",
+       "text": "his new family. At the retirement home, Pluto was well cared for, but he longed for a forever home. His spirit remained …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s709a9374390",
+   "repeat": true,
+   "window": "But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "preceding": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life.",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "trials": [
+    {
+     "trial_id": "s709a9374390-m",
+     "role": "main",
+     "target_id": "s709a9374390",
+     "options": [
+      {
+       "stim_id": "sf424ae91f05",
+       "text": "kill the poor with the insane amounts of unchecked money that they have and finally begin the final human techno dark age. They will buy …"
+      },
+      {
+       "stim_id": "seb8b0599092",
+       "text": "invest their untouched wealth in various ventures, creating jobs and stimulating economic growth, which in turn could benefit the poor by …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd7ed567fdbb",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "sd7ed567fdbb-m",
+     "role": "main",
+     "target_id": "sd7ed567fdbb",
+     "options": [
+      {
+       "stim_id": "s872949c6de3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "sa4bc6d1d491",
+       "text": "that whispered secrets in the night. Despite the unfamiliar surroundings, Cat's curiosity was piqued. He began to explore …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s46b03d41fcd",
+   "repeat": false,
+   "window": "The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "preceding": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea.",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "trials": [
+    {
+     "trial_id": "s46b03d41fcd-m",
+     "role": "main",
+     "target_id": "s46b03d41fcd",
+     "options": [
+      {
+       "stim_id": "s8d884f40090",
+       "text": "to make her plea for an early spring that would stock up the supplies of not only her village but of everyone …"
+      },
+      {
+       "stim_id": "s002cca2fb7f",
+       "text": "when the moon hung full and luminous above the canopy. She slipped past the sleeping cottages, her breath misting …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c916991f2c",
+   "repeat": false,
+   "window": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "preceding": "",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "trials": [
+    {
+     "trial_id": "s4c916991f2c-m",
+     "role": "main",
+     "target_id": "s4c916991f2c",
+     "options": [
+      {
+       "stim_id": "sdd7f371937a",
+       "text": "she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the …"
+      },
+      {
+       "stim_id": "s59cb72c8808",
+       "text": "the sun dipped below the horizon, Eliana would sit on the rocky shore, listening to the waves whisper secrets of distant …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s666925485fa",
+   "repeat": false,
+   "window": "I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "trials": [
+    {
+     "trial_id": "s666925485fa-m",
+     "role": "main",
+     "target_id": "s666925485fa",
+     "options": [
+      {
+       "stim_id": "s68d74857105",
+       "text": "together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …"
+      },
+      {
+       "stim_id": "s9fdee449a93",
+       "text": "often joined me on imaginary quests during recess. Together, we would wield sticks as swords and pretend the playground was a vast kingdom in need of heroes. As we …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4667ca93794",
+   "repeat": true,
+   "window": "But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "preceding": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages.",
+   "full": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "trials": [
+    {
+     "trial_id": "s4667ca93794-m",
+     "role": "main",
+     "target_id": "s4667ca93794",
+     "options": [
+      {
+       "stim_id": "s4ebd0fb6b5d",
+       "text": "regret his decision for a moment. The city's vibrant atmosphere and the warmth of its people quickly made him feel at home. Every day, he would visit cafes, parks …"
+      },
+      {
+       "stim_id": "sdcd6bbf0dc9",
+       "text": "regret his decision, for the city's charming canals, vibrant markets, and friendly locals soon won him over, and he found himself struck by the melodic sound of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s475d4306a73",
+   "repeat": false,
+   "window": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "preceding": "",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "trials": [
+    {
+     "trial_id": "s475d4306a73-m",
+     "role": "main",
+     "target_id": "s475d4306a73",
+     "options": [
+      {
+       "stim_id": "s68fc05405fc",
+       "text": "the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart …"
+      },
+      {
+       "stim_id": "s275a112c758",
+       "text": "the sprawling remnants of the Old World. The sky was her domain, and she soared gracefully over collapsed buildings and wide stretches of overgrown …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s191ac3ddde7",
+   "repeat": false,
+   "window": "The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "trials": [
+    {
+     "trial_id": "s191ac3ddde7-m",
+     "role": "main",
+     "target_id": "s191ac3ddde7",
+     "options": [
+      {
+       "stim_id": "s6f9179a0531",
+       "text": "the old man's belongings. The thieves, realizing they were outmatched, began to back away. The leader of the thugs sneered and snarled, \"This isn't over …"
+      },
+      {
+       "stim_id": "s825494f28d0",
+       "text": "the old man's belongings, and as the thieves turned to flee, the fighter stood tall, chest heaving with anticipation, and declared, \"You're not going anywhere\" …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6a73992f970",
+   "repeat": false,
+   "window": "The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "preceding": "A young girl named Sophia, who lived in a small village nestled between two great mountains.",
+   "full": "A young girl named Sophia, who lived in a small village nestled between two great mountains. The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "trials": [
+    {
+     "trial_id": "s6a73992f970-m",
+     "role": "main",
+     "target_id": "s6a73992f970",
+     "options": [
+      {
+       "stim_id": "s62aeb13a792",
+       "text": "with a strange, far-off look in their eyes, as if they had seen something that no human was meant to see. They would speak in hushed tones of the wonders …"
+      },
+      {
+       "stim_id": "s6f6a6a31626",
+       "text": "changed, speaking of breathtaking sights and profound revelations. Despite the warnings, Sophia was curious and determined to uncover the truth behind the …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

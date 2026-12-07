@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 154,
+ "repeat_block_ids": [
+  "s8a8eb579bc8",
+  "s65846ad0369"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s4b36145f6b0",
+       "text": "when her health began to decline. As Mary's condition worsened, Pluto stayed by her side, offering comfort and companionship until the very end. After …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb91c71d56ba",
+   "repeat": false,
+   "window": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "preceding": "",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "trials": [
+    {
+     "trial_id": "sb91c71d56ba-m",
+     "role": "main",
+     "target_id": "sb91c71d56ba",
+     "options": [
+      {
+       "stim_id": "s85e6847bc78",
+       "text": "but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it …"
+      },
+      {
+       "stim_id": "s7b507129b21",
+       "text": "the brass stars like tiny dancers on a stage. The smaller cat, a gray tabby named Biscuit, paused beside a star that read …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a8eb579bc8",
+   "repeat": true,
+   "window": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "s8a8eb579bc8-m",
+     "role": "main",
+     "target_id": "s8a8eb579bc8",
+     "options": [
+      {
+       "stim_id": "sffea279b345",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "sbf3470db816",
+       "text": "up her nights at the tavern, insisting that a crown was no reason to surrender joy. The townsfolk whispered behind …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sba972185eca",
+   "repeat": false,
+   "window": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "preceding": "",
+   "full": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "trials": [
+    {
+     "trial_id": "sba972185eca-m",
+     "role": "main",
+     "target_id": "sba972185eca",
+     "options": [
+      {
+       "stim_id": "s178a2e8d41a",
+       "text": "clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those …"
+      },
+      {
+       "stim_id": "sf2f2872c4a1",
+       "text": "buy any more tins of sardines or sweep any more dog hair from the corners. Freedom, she thought, had arrived in the shape of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96260c837a2",
+   "repeat": false,
+   "window": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs …",
+   "trials": [
+    {
+     "trial_id": "s96260c837a2-m",
+     "role": "main",
+     "target_id": "s96260c837a2",
+     "options": [
+      {
+       "stim_id": "sc2387986771",
+       "text": "impossible to miss. Usually the water was calm, only a handful of ships passing by. This was not usual. Even the lights were glimmering …"
+      },
+      {
+       "stim_id": "sa09433409b6",
+       "text": "ibly steady and serene, its wake a gentle caress on the waves as it glided past Skellig Point, leaving behind a trail of soft, golden …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65846ad0369",
+   "repeat": true,
+   "window": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "preceding": "",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "trials": [
+    {
+     "trial_id": "s65846ad0369-m",
+     "role": "main",
+     "target_id": "s65846ad0369",
+     "options": [
+      {
+       "stim_id": "s2522258aef4",
+       "text": "but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp …"
+      },
+      {
+       "stim_id": "sf1a3633e8c6",
+       "text": "she had seen beneath the whispering canopy. Laura, bold and quick to laugh, preferred climbing the mossy branches and racing along the narrow deer …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s2b6737497e0",
+       "text": "mention of a rare flower said to grow only in the deepest parts of the Thornwood, a forest that bordered their small village …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sec3180300e7",
+   "repeat": false,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "trials": [
+    {
+     "trial_id": "sec3180300e7-m",
+     "role": "main",
+     "target_id": "sec3180300e7",
+     "options": [
+      {
+       "stim_id": "sad56e85fc49",
+       "text": "the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time …"
+      },
+      {
+       "stim_id": "seeb0e8d36a4",
+       "text": "the gloom like thin silver blades. On the last day of that summer, when they were both twelve, Max's beam caught something neither of them had seen before: a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sff505cfee73",
+   "repeat": false,
+   "window": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to …",
+   "preceding": "",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to …",
+   "trials": [
+    {
+     "trial_id": "sff505cfee73-m",
+     "role": "main",
+     "target_id": "sff505cfee73",
+     "options": [
+      {
+       "stim_id": "s9cb679a483f",
+       "text": "open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began …"
+      },
+      {
+       "stim_id": "sab9e848e12e",
+       "text": "break the seal. He had spent years training his grip on the handlebars of his bike and the rim of his old rowing machine, and surely a cork was no match for those …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa497ee3e064",
+   "repeat": false,
+   "window": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "trials": [
+    {
+     "trial_id": "sa497ee3e064-m",
+     "role": "main",
+     "target_id": "sa497ee3e064",
+     "options": [
+      {
+       "stim_id": "s4ad8a882204",
+       "text": "shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …"
+      },
+      {
+       "stim_id": "s4228ecfcc18",
+       "text": "shape of something that had never been built by human hands. It glided past the reef without sound, without wake, its hull dark as a bruise against the silver …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

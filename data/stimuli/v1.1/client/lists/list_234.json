@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 234,
+ "repeat_block_ids": [
+  "sba52d87887c",
+  "sf4ece359f85"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sba52d87887c",
+   "repeat": true,
+   "window": "Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "preceding": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent.",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "trials": [
+    {
+     "trial_id": "sba52d87887c-m",
+     "role": "main",
+     "target_id": "sba52d87887c",
+     "options": [
+      {
+       "stim_id": "sfca5294cb86",
+       "text": "way that this was not actually happening. Marc had just imagined it, and decided that he was not going to …"
+      },
+      {
+       "stim_id": "s09093539e50",
+       "text": "taste, which made Marc feel rather embarrassed. John laughed so hard he nearly fell off the elephant's back …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s709a9374390",
+   "repeat": false,
+   "window": "But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "preceding": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life.",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "trials": [
+    {
+     "trial_id": "s709a9374390-m",
+     "role": "main",
+     "target_id": "s709a9374390",
+     "options": [
+      {
+       "stim_id": "sf424ae91f05",
+       "text": "kill the poor with the insane amounts of unchecked money that they have and finally begin the final human techno dark age. They will buy …"
+      },
+      {
+       "stim_id": "seb8b0599092",
+       "text": "invest their untouched wealth in various ventures, creating jobs and stimulating economic growth, which in turn could benefit the poor by …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4cd42fd384e",
+   "repeat": false,
+   "window": "It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "preceding": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love.",
+   "full": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love. It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "trials": [
+    {
+     "trial_id": "s4cd42fd384e-m",
+     "role": "main",
+     "target_id": "s4cd42fd384e",
+     "options": [
+      {
+       "stim_id": "s08f9d1d46b7",
+       "text": "coffee cup. I stood close to him as he took a seat in the café, while I waited for my drink. That was the first time we met eyes …"
+      },
+      {
+       "stim_id": "sddd6b0d8be0",
+       "text": "cappuccino. I couldn't help but smile back at him, even though I was just standing there, waiting for my order. We started talking …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7fb260774c6",
+   "repeat": false,
+   "window": "A thing Mia still struggled to talk about, even though five years had passed. The orb sat on a small velvet cushion beside her bunk, catching light in ways that defied physics—sometimes swirling sometimes glistening with more than twenty colours at once, truly a magnificent thing that orb. Pretty unreal actually, but Mia knew better than most that the line between illusion and reality was thinner than audiences believed. Tonight's performance in Prague would be special. …",
+   "preceding": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had were precious beyond measure—her grandmother's silk scarves that shimmered with impossible colors, a deck of cards so worn the edges felt like velvet, and most importantly the glass orb she got when her mother died from cancer.",
+   "full": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had were precious beyond measure—her grandmother's silk scarves that shimmered with impossible colors, a deck of cards so worn the edges felt like velvet, and most importantly the glass orb she got when her mother died from cancer. A thing Mia still struggled to talk about, even though five years had passed. The orb sat on a small velvet cushion beside her bunk, catching light in ways that defied physics—sometimes swirling sometimes glistening with more than twenty colours at once, truly a magnificent thing that orb. Pretty unreal actually, but Mia knew better than most that the line between illusion and reality was thinner than audiences believed. Tonight's performance in Prague would be special. …",
+   "trials": [
+    {
+     "trial_id": "s7fb260774c6-m",
+     "role": "main",
+     "target_id": "s7fb260774c6",
+     "options": [
+      {
+       "stim_id": "s2ebf7736cc6",
+       "text": "Five newcomers had joined the troupe since last performance, and all of the audience were excited to get to know …"
+      },
+      {
+       "stim_id": "sb611f81fdb9",
+       "text": "The city was alive with an air of mystique, and the crowds that gathered at the old town square were buzzing with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s645636e6328",
+   "repeat": false,
+   "window": "Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "preceding": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something.",
+   "full": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something. Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "trials": [
+    {
+     "trial_id": "s645636e6328-m",
+     "role": "main",
+     "target_id": "s645636e6328",
+     "options": [
+      {
+       "stim_id": "sa27b6be2623",
+       "text": "seemed to change in character. Just the slightest. Enough to feel it without being able to point out quite what had changed. But something had …"
+      },
+      {
+       "stim_id": "s1163b623978",
+       "text": "grew louder, more distinct, as if whatever was making them no longer cared about being discovered. The scratching intensified, deliberate and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8493e2f9ae6",
+   "repeat": false,
+   "window": "The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "preceding": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive.",
+   "full": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "trials": [
+    {
+     "trial_id": "s8493e2f9ae6-m",
+     "role": "main",
+     "target_id": "s8493e2f9ae6",
+     "options": [
+      {
+       "stim_id": "s7daf6eb5caa",
+       "text": "glimpse of light she pursued into the small village near her cabin on the outskirts of the woods. The light was so …"
+      },
+      {
+       "stim_id": "s7bacdc677d7",
+       "text": "mysterious light, she ventured deeper into the forest than ever before, her heart pounding with a mix of excitement …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96cc60a937d",
+   "repeat": false,
+   "window": "From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "preceding": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests.",
+   "full": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "trials": [
+    {
+     "trial_id": "s96cc60a937d-m",
+     "role": "main",
+     "target_id": "s96cc60a937d",
+     "options": [
+      {
+       "stim_id": "s7dd8e7c5125",
+       "text": "the village, whispers often labeling her as such. But Elara's heart was resilient, her spirit unbroken. With each fall, she learned to adapt, finding other ways …"
+      },
+      {
+       "stim_id": "s60b36d81bd1",
+       "text": "the village. But Elara was determined not to let this define her. She spent hours each day practicing, her hands growing calloused and her muscles aching, but her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb95498d7cc3",
+   "repeat": false,
+   "window": "In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne.",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sb95498d7cc3-m",
+     "role": "main",
+     "target_id": "sb95498d7cc3",
+     "options": [
+      {
+       "stim_id": "sab899551989",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "sb6b231971d4",
+       "text": "humans have created - the machines, the computers, the cities that stretch as far as the eye can see. What can nature possibly offer that compares to that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s674e5dfa251",
+   "repeat": false,
+   "window": "But as the first humans would change that. Through their incredible amount of faults and human-ness they would develop what can only be thought of as... Words. Words, the building blocks of communication, began as simple sounds, grunts, and gestures. These early humans found that by combining these sounds, they could convey more complex ideas, thoughts and nonsense. Because that was, as many scholars still agree, a large percentage of what the words were being used for. Although it did …",
+   "preceding": "How stories were created in the very first place and how we have all, and still continue to be, manipulated by the threads of narrative that weave through our lives. In the beginning, there was only the vast expanse of silence, a world untouched by words.",
+   "full": "How stories were created in the very first place and how we have all, and still continue to be, manipulated by the threads of narrative that weave through our lives. In the beginning, there was only the vast expanse of silence, a world untouched by words. But as the first humans would change that. Through their incredible amount of faults and human-ness they would develop what can only be thought of as... Words. Words, the building blocks of communication, began as simple sounds, grunts, and gestures. These early humans found that by combining these sounds, they could convey more complex ideas, thoughts and nonsense. Because that was, as many scholars still agree, a large percentage of what the words were being used for. Although it did …",
+   "trials": [
+    {
+     "trial_id": "s674e5dfa251-m",
+     "role": "main",
+     "target_id": "s674e5dfa251",
+     "options": [
+      {
+       "stim_id": "sd48e8bff5b6",
+       "text": "serve a deeper purpose. As communities grew, so did the need for shared understanding and cooperation. Stories emerged as a way to pass down knowledge, traditions, and warnings from one …"
+      },
+      {
+       "stim_id": "s019f9d874b7",
+       "text": "help to establish a sense of community and shared understanding among the early humans, it also created a platform for misinformation, exaggeration, and downright fabrication. And so, the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": true,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "s0e1b96270a5",
+       "text": "vanished into the depths of the forest, leaving Mia bewildered and curious. She knew she had to uncover the mystery behind this strange encounter. Gathering her courage, she …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

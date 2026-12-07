@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 160,
+ "repeat_block_ids": [
+  "saa4e027156c",
+  "s823c5480a5d"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2e35786091a",
+   "repeat": false,
+   "window": "The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "trials": [
+    {
+     "trial_id": "s2e35786091a-m",
+     "role": "main",
+     "target_id": "s2e35786091a",
+     "options": [
+      {
+       "stim_id": "s41006cb2071",
+       "text": "the meal in some nearby bushes, and slowly the foxes began to pick up the scent from the meal. They both left the passage, and the mouse and the …"
+      },
+      {
+       "stim_id": "s38f55048a84",
+       "text": "behind a bush and the lobster slowly began to scatter some of the food towards a different path, leading the foxes away from the passage. As the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd7ed567fdbb",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "sd7ed567fdbb-m",
+     "role": "main",
+     "target_id": "sd7ed567fdbb",
+     "options": [
+      {
+       "stim_id": "s872949c6de3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "sfbb46343a06",
+       "text": "that whispered secrets to one another. The sun was setting, casting long shadows that danced with the breeze. Cat, feeling …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saa4e027156c",
+   "repeat": true,
+   "window": "The mushrooms' effects were hallucination but with the mix of LSD they started to become part of a superdrug. The scientists gathered the mushrooms and began selling them on the black market where they branded them as the new king of EPIC DRUGS. Later it was discovered that a side effect of the drugs was becoming a mushroom yourself. The mushroom was a parasitic mushroom from the south of America, but since the side effects were unknown at first, the export to Europe was massive. This resulted in a huge outburst …",
+   "preceding": "How a mushroom got high on LSD. The weird part of the story was how mushrooms normally got eaten by humans to intoxicate them. But this time it was the mushrooms Mushrooms are living organisms, and therefore they are able to absorb LSD. It has not been observed many times, but in this story you will hear the exclusive material of how a special species of mushrooms got collectively high in Colombia because of an LSD parcel being dropped in the forest and the LSD being released into the water systems. The rivers were able to transport enormous amounts of LSD to large areas of the jungles. The mushrooms started behaving in peculiar ways, for example some effects were how they were able to grow new colours and shapes. Some were glowing in the dark and some were big and stringy. Scientists were confused by the mushrooms' behavior so they tested them. The scientists did not expect the effects that they experienced.",
+   "full": "How a mushroom got high on LSD. The weird part of the story was how mushrooms normally got eaten by humans to intoxicate them. But this time it was the mushrooms Mushrooms are living organisms, and therefore they are able to absorb LSD. It has not been observed many times, but in this story you will hear the exclusive material of how a special species of mushrooms got collectively high in Colombia because of an LSD parcel being dropped in the forest and the LSD being released into the water systems. The rivers were able to transport enormous amounts of LSD to large areas of the jungles. The mushrooms started behaving in peculiar ways, for example some effects were how they were able to grow new colours and shapes. Some were glowing in the dark and some were big and stringy. Scientists were confused by the mushrooms' behavior so they tested them. The scientists did not expect the effects that they experienced. The mushrooms' effects were hallucination but with the mix of LSD they started to become part of a superdrug. The scientists gathered the mushrooms and began selling them on the black market where they branded them as the new king of EPIC DRUGS. Later it was discovered that a side effect of the drugs was becoming a mushroom yourself. The mushroom was a parasitic mushroom from the south of America, but since the side effects were unknown at first, the export to Europe was massive. This resulted in a huge outburst …",
+   "trials": [
+    {
+     "trial_id": "saa4e027156c-m",
+     "role": "main",
+     "target_id": "saa4e027156c",
+     "options": [
+      {
+       "stim_id": "s9f889302382",
+       "text": "of human-looking mushrooms. It took over the news and the mushrooms which were eaten by the humans were infectious. More people therefore got possessed by mushrooms who …"
+      },
+      {
+       "stim_id": "sd11783e73f9",
+       "text": "of strange occurrences. People began reporting bizarre transformations, their skin taking on textures and colors akin to the psychedelic mushrooms. As the phenomenon …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "s60ccb2965ec",
+       "text": "an incantation that caused the thieves weapons to glow red hot. They dropped them with yelps of pain and scattered into the darkness like rats …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6364f6a8a96",
+   "repeat": false,
+   "window": "It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …",
+   "preceding": "Once, not far too many years ago, a big accident happened.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …",
+   "trials": [
+    {
+     "trial_id": "s6364f6a8a96-m",
+     "role": "main",
+     "target_id": "s6364f6a8a96",
+     "options": [
+      {
+       "stim_id": "se89fea3fbf6",
+       "text": "in the old part of town. A part she normally was not allowed to go near, but the circumstances made …"
+      },
+      {
+       "stim_id": "sd0cc1f666f8",
+       "text": "into the heart of the town, where the shadows seemed to whisper secrets. The old clock tower stood …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s58098a52ee6",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "trials": [
+    {
+     "trial_id": "s58098a52ee6-m",
+     "role": "main",
+     "target_id": "s58098a52ee6",
+     "options": [
+      {
+       "stim_id": "s16157e2a222",
+       "text": "d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …"
+      },
+      {
+       "stim_id": "s928cd57d82a",
+       "text": "d the wick with meticulous care, the flame casting a warm glow over the lens as he worked. As the last …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saba49c6d13b",
+   "repeat": false,
+   "window": "Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark.",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "trials": [
+    {
+     "trial_id": "saba49c6d13b-m",
+     "role": "main",
+     "target_id": "saba49c6d13b",
+     "options": [
+      {
+       "stim_id": "s1ba7d8ad0a5",
+       "text": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship …"
+      },
+      {
+       "stim_id": "s8b091e163bd",
+       "text": "Or could it be something more sinister, a ship in distress, or perhaps even a ghost from the many tales her father used to tell her? She …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s36318a5f8e4",
+   "repeat": false,
+   "window": "As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "preceding": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest.",
+   "full": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest. As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "trials": [
+    {
+     "trial_id": "s36318a5f8e4-m",
+     "role": "main",
+     "target_id": "s36318a5f8e4",
+     "options": [
+      {
+       "stim_id": "s65a350d85b0",
+       "text": "ancestor's mistakes or forging a new path. Torn by this revelation, Rowan must decide whether to embrace the magic within or find a separate way to protect Eldergrove from looming …"
+      },
+      {
+       "stim_id": "s13c53a9fcc6",
+       "text": "predecessor's mistakes or breaking the curse entirely. The trees reveal that the original sorcerer had tried to achieve immortality by merging with the forest, but the spell went …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s823c5480a5d",
+   "repeat": true,
+   "window": "The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "trials": [
+    {
+     "trial_id": "s823c5480a5d-m",
+     "role": "main",
+     "target_id": "s823c5480a5d",
+     "options": [
+      {
+       "stim_id": "sc02ed03ccb0",
+       "text": "her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara …"
+      },
+      {
+       "stim_id": "s586cf75a7e9",
+       "text": "her age, with a strong jawline and piercing blue eyes that seemed to see right through her. His name was Erian, and he was always polite and courteous …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": false,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "s12013ab6c26",
+       "text": "as he went about his routine, the warm sun beating down on his back, and the sound of the stream providing a soothing background hum. He knew every inch of …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

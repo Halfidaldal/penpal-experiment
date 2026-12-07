@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 226,
+ "repeat_block_ids": [
+  "s800947d3098",
+  "s39a0f1f0a59"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s25a0221cb05",
+   "repeat": false,
+   "window": "Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "trials": [
+    {
+     "trial_id": "s25a0221cb05-m",
+     "role": "main",
+     "target_id": "s25a0221cb05",
+     "options": [
+      {
+       "stim_id": "s254238a839e",
+       "text": "tV of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen …"
+      },
+      {
+       "stim_id": "sc7474562c39",
+       "text": "world instantly? This thought stuck with her, planting the seed of an idea. Tecnología was always second nature to her, and suddenly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s04a4cb42a2b",
+   "repeat": false,
+   "window": "One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "preceding": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life.",
+   "full": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life. One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "trials": [
+    {
+     "trial_id": "s04a4cb42a2b-m",
+     "role": "main",
+     "target_id": "s04a4cb42a2b",
+     "options": [
+      {
+       "stim_id": "s79b2b80251a",
+       "text": "his \"support\" all the time. Their relationship had been toxic in many ways, and he would always make her feel like she really needed him – which she didn't. But he manipulated her …"
+      },
+      {
+       "stim_id": "s38f33ef0282",
+       "text": "him in her life anymore. She started to prepare herself for the meeting, dressing up in her best attire, putting on a confident smile, and reminding herself of all the accomplishments …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s800947d3098",
+   "repeat": true,
+   "window": "It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "preceding": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups.",
+   "full": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups. It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "trials": [
+    {
+     "trial_id": "s800947d3098-m",
+     "role": "main",
+     "target_id": "s800947d3098",
+     "options": [
+      {
+       "stim_id": "s33383c4b1c5",
+       "text": "rest kept at it and gave it their all. At 20 only two students remained. The rest of the students stood around …"
+      },
+      {
+       "stim_id": "s7e235580d4d",
+       "text": "math students proved to be quite resilient, managing to push through until the 10th push-up. As the competition …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfa1260aac54",
+   "repeat": false,
+   "window": "With no funding whatsoever, he is first in the local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus. His electoral campaign includes measures to tackle beer shortages at Friday bars, with a big budget being invested in beer for free for all students every single Friday at the local universities and colleges. This bold promise quickly gains him a loyal following among the younger voters, who see him as a champion of their social and economic interests. As election …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus. His electoral campaign includes measures to tackle beer shortages at Friday bars, with a big budget being invested in beer for free for all students every single Friday at the local universities and colleges. This bold promise quickly gains him a loyal following among the younger voters, who see him as a champion of their social and economic interests. As election …",
+   "trials": [
+    {
+     "trial_id": "sfa1260aac54-m",
+     "role": "main",
+     "target_id": "sfa1260aac54",
+     "options": [
+      {
+       "stim_id": "s0ca9e41946a",
+       "text": "day is over, it is time to celebrate, going wild. For the special occasion, the Chinese Ambassador to Denmark has joined the party, with over 3,000 students …"
+      },
+      {
+       "stim_id": "s624b946ecfd",
+       "text": "day approaches, Magnus's popularity continues to soar, with his message of free beer and improved student facilities striking a chord with the community. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f1e3ca18f7",
+   "repeat": false,
+   "window": "Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "preceding": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr.",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "trials": [
+    {
+     "trial_id": "s3f1e3ca18f7-m",
+     "role": "main",
+     "target_id": "s3f1e3ca18f7",
+     "options": [
+      {
+       "stim_id": "s6a03fc59a27",
+       "text": "down the thief Mr. Big Dingleberry. Finn the detective knew that Mr. Big was known as the best thief on this side of the …"
+      },
+      {
+       "stim_id": "sc0ca306ea8d",
+       "text": "down the thief and recover the stolen treats. Finn was a master of disguise and deception, with a penchant for playing the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8249ccf511d",
+   "repeat": false,
+   "window": "She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "preceding": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine.",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine. She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "trials": [
+    {
+     "trial_id": "s8249ccf511d-m",
+     "role": "main",
+     "target_id": "s8249ccf511d",
+     "options": [
+      {
+       "stim_id": "saf9add62917",
+       "text": "am fine, but thanks.\" The man looked amused at Mara, and then went inside again. Mara was relieved. But moments after he …"
+      },
+      {
+       "stim_id": "sd6588e75c9f",
+       "text": "guess I could use a hand,\" she replied, a bit embarrassed. As the young man approached, the lighthouse beam swept over …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s39a0f1f0a59",
+   "repeat": true,
+   "window": "Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "preceding": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field.",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "trials": [
+    {
+     "trial_id": "s39a0f1f0a59-m",
+     "role": "main",
+     "target_id": "s39a0f1f0a59",
+     "options": [
+      {
+       "stim_id": "s4105a9cae2f",
+       "text": "evolution that sets them apart from their kin. Yet Marcus had discovered something that troubled him during his years of ornithological research—a pattern that didn't fit the text …"
+      },
+      {
+       "stim_id": "s7a8ff5def9e",
+       "text": "their evolution, redefining what it means to thrive within their niches. Marcus pondered this as he wandered the woods, contemplating how a change of environment could lead to such …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5b660cf4e16",
+   "repeat": false,
+   "window": "It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "preceding": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first.",
+   "full": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first. It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "trials": [
+    {
+     "trial_id": "s5b660cf4e16-m",
+     "role": "main",
+     "target_id": "s5b660cf4e16",
+     "options": [
+      {
+       "stim_id": "scd552ce4cd3",
+       "text": "routes. Joe started noticing odd detours, sending him through busy highways or leading him to dead ends. Frustrated yet trusting, he followed Glitch's instructions. During …"
+      },
+      {
+       "stim_id": "s122801e0eda",
+       "text": "routes and training regimens. What began as minor inconveniences soon turned into full-blown detours and misguided workouts. Joe started to notice that his times were slipping …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb872e1bbbe",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "trials": [
+    {
+     "trial_id": "scb872e1bbbe-m",
+     "role": "main",
+     "target_id": "scb872e1bbbe",
+     "options": [
+      {
+       "stim_id": "s6c114606e16",
+       "text": "led to a complex dance of pedestrians, each trying to navigate the bridges while respecting the ancient tradition, and it was not uncommon to see a group of people awkwardly waiting at …"
+      },
+      {
+       "stim_id": "sa443ecd5231",
+       "text": "led to frequent standstills where villagers would pause, offering nods and smiles, while they waited for the perfect moment to proceed. This intricate dance turned crossing the bridges …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1c7025bf2d9",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "s1c7025bf2d9-m",
+     "role": "main",
+     "target_id": "s1c7025bf2d9",
+     "options": [
+      {
+       "stim_id": "s39106d97932",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "s8e168a8cc47",
+       "text": "approach her, hoping to change the morning routine. \"Excuse me, ma'am,\" said Annie with a tiny but firm voice. \"Could you use your magic to …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 19,
+ "repeat_block_ids": [
+  "s4dac71eb299",
+  "se011cc2dd0a"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s8bdebea7c02",
+       "text": "them. The rabbit reached out with a long stick and pulled it closer, his nose twitching at the unfamiliar smell that clung to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4dac71eb299",
+   "repeat": true,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "s4dac71eb299-m",
+     "role": "main",
+     "target_id": "s4dac71eb299",
+     "options": [
+      {
+       "stim_id": "s1a5c5f7c78a",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "s6b569125bc2",
+       "text": "fox with a crooked ear, curled beside a mossy stump and shivering despite the warmth of the evening. She knelt …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc097760551",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "sdfa9cdc1987",
+       "text": "and she felt an unexplainable connection. As they started talking, Sofie discovered they shared a love for old books and forgotten places …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7d8db838772",
+   "repeat": false,
+   "window": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "preceding": "",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "trials": [
+    {
+     "trial_id": "s7d8db838772-m",
+     "role": "main",
+     "target_id": "s7d8db838772",
+     "options": [
+      {
+       "stim_id": "seb1ed4e3746",
+       "text": "to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that …"
+      },
+      {
+       "stim_id": "s6e4e7fa8813",
+       "text": "to find out where all that food came from. He trotted along the pavement, tail high like a little flag, past the bakery that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf87c1bc35ce",
+   "repeat": false,
+   "window": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "preceding": "",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "trials": [
+    {
+     "trial_id": "sf87c1bc35ce-m",
+     "role": "main",
+     "target_id": "sf87c1bc35ce",
+     "options": [
+      {
+       "stim_id": "s7063463ba1b",
+       "text": "Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …"
+      },
+      {
+       "stim_id": "s80f30cf7587",
+       "text": "but me.\" Mira didn't understand the words, not really. She understood the way her mother's hands shook while folding laundry, the way her father stopped …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se011cc2dd0a",
+   "repeat": true,
+   "window": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "preceding": "",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "trials": [
+    {
+     "trial_id": "se011cc2dd0a-m",
+     "role": "main",
+     "target_id": "se011cc2dd0a",
+     "options": [
+      {
+       "stim_id": "sf0ecd8b0431",
+       "text": "could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there …"
+      },
+      {
+       "stim_id": "s910cef93a88",
+       "text": "adults could receive. Children believed because they wanted to; adults, the letter explained in small silver print along the bottom …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9113789b9f6",
+   "repeat": false,
+   "window": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "preceding": "",
+   "full": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "trials": [
+    {
+     "trial_id": "s9113789b9f6-m",
+     "role": "main",
+     "target_id": "s9113789b9f6",
+     "options": [
+      {
+       "stim_id": "se6af2c3403a",
+       "text": "that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close …"
+      },
+      {
+       "stim_id": "s2fce1035a80",
+       "text": "a small gallery opening she'd nearly skipped, that she noticed a man standing alone before a painting, studying it with an unhurried patience …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6be2068b890",
+   "repeat": false,
+   "window": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "preceding": "",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "trials": [
+    {
+     "trial_id": "s6be2068b890-m",
+     "role": "main",
+     "target_id": "s6be2068b890",
+     "options": [
+      {
+       "stim_id": "s630677e0773",
+       "text": "d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on …"
+      },
+      {
+       "stim_id": "sfbd2aa61842",
+       "text": "d, then breaking apart and rejoining without collision or command he could see. He stood with his boots sunk in the damp edge of the furrows …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7ec419dfb97",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "trials": [
+    {
+     "trial_id": "s7ec419dfb97-m",
+     "role": "main",
+     "target_id": "s7ec419dfb97",
+     "options": [
+      {
+       "stim_id": "s4613909c9eb",
+       "text": "but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and …"
+      },
+      {
+       "stim_id": "sf5954c02753",
+       "text": "but only half of them returned, and those who did would speak of it to no one. Their captain, a grizzled man named Corvin Hale, had taken to sitting alone …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd617f504340",
+   "repeat": false,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "trials": [
+    {
+     "trial_id": "sd617f504340-m",
+     "role": "main",
+     "target_id": "sd617f504340",
+     "options": [
+      {
+       "stim_id": "s785ac548a5c",
+       "text": "this quest for what felt like an eternity, meeting many girls along the way, but none of them seemed quite right. He had almost given up hope when he heard about a …"
+      },
+      {
+       "stim_id": "s9ac22541cf0",
+       "text": "the same hopeless search for many years now, because every girl who came to the castle wanted either his crown or his gold, and none of them wanted him. The trolls …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 9,
+ "repeat_block_ids": [
+  "sfc1197bb7dc",
+  "s9113789b9f6"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s4dac71eb299",
+   "repeat": false,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "s4dac71eb299-m",
+     "role": "main",
+     "target_id": "s4dac71eb299",
+     "options": [
+      {
+       "stim_id": "s1a5c5f7c78a",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "se25b9f77656",
+       "text": "fox caught in a snare, its russet fur tangled with brambles and its bright eyes trembling with fear. The maiden …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8c157317124",
+   "repeat": false,
+   "window": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he …",
+   "preceding": "",
+   "full": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he …",
+   "trials": [
+    {
+     "trial_id": "s8c157317124-m",
+     "role": "main",
+     "target_id": "s8c157317124",
+     "options": [
+      {
+       "stim_id": "s2bd4a5f49b2",
+       "text": "jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly …"
+      },
+      {
+       "stim_id": "sc7d5fb038e9",
+       "text": "cupped his hands around his mouth and shouted, \"Ho there! Are you pig or person?\" The pinkish figure snorted. That …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc1197bb7dc",
+   "repeat": true,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "trials": [
+    {
+     "trial_id": "sfc1197bb7dc-m",
+     "role": "main",
+     "target_id": "sfc1197bb7dc",
+     "options": [
+      {
+       "stim_id": "sd09ed072a63",
+       "text": "how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he …"
+      },
+      {
+       "stim_id": "s1ccfdca7418",
+       "text": "whether to be thrilled or terrified as he stepped into a realm where creatures with iridescent wings flitted about, and trees with bark that shimmered …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s156c2876d10",
+       "text": "when the pain of losing her husband became too much to bear. Pluto's presence was a comfort to her, and as she grew older, he became more than just a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45a470df302",
+   "repeat": false,
+   "window": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "preceding": "",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "trials": [
+    {
+     "trial_id": "s45a470df302-m",
+     "role": "main",
+     "target_id": "s45a470df302",
+     "options": [
+      {
+       "stim_id": "s7737466f78f",
+       "text": "to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it …"
+      },
+      {
+       "stim_id": "se0034018762",
+       "text": "to those who approached it with a pure heart and a true intention. Many had attempted to test the legend, but few …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8b31080e209",
+   "repeat": false,
+   "window": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s8b31080e209-m",
+     "role": "main",
+     "target_id": "s8b31080e209",
+     "options": [
+      {
+       "stim_id": "sf6bb7d69dec",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "s0b6c42ef883",
+       "text": "he claimed had once belonged to a wizard who got lost on a cruise ship. Halfdan watched from a safe distance, polishing his chest feathers with the smugness …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9113789b9f6",
+   "repeat": true,
+   "window": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "preceding": "",
+   "full": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "trials": [
+    {
+     "trial_id": "s9113789b9f6-m",
+     "role": "main",
+     "target_id": "s9113789b9f6",
+     "options": [
+      {
+       "stim_id": "se6af2c3403a",
+       "text": "that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close …"
+      },
+      {
+       "stim_id": "scedfe27194d",
+       "text": "a crowded rooftop gathering overlooking the city, that she met Daniel. He was not the loudest person there, nor the most eager to impress. In …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s226b9ac475f",
+   "repeat": false,
+   "window": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s226b9ac475f-m",
+     "role": "main",
+     "target_id": "s226b9ac475f",
+     "options": [
+      {
+       "stim_id": "s890bb145e2b",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "s1fd652a1343",
+       "text": "seemed to have been gathered from a dozen different worlds. There were glass bottles stoppered with wax, each holding a swirl of light that moved …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cdd37e465a",
+   "repeat": false,
+   "window": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "preceding": "",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "trials": [
+    {
+     "trial_id": "s6cdd37e465a-m",
+     "role": "main",
+     "target_id": "s6cdd37e465a",
+     "options": [
+      {
+       "stim_id": "sb51d38371d7",
+       "text": "sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l …"
+      },
+      {
+       "stim_id": "s11d0b2b695a",
+       "text": "something colder, something heavier than rage. Grief. Across from him, propped in the corner beside the cold forge, stood the thing that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96de83d454c",
+   "repeat": false,
+   "window": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential …",
+   "preceding": "",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential …",
+   "trials": [
+    {
+     "trial_id": "s96de83d454c-m",
+     "role": "main",
+     "target_id": "s96de83d454c",
+     "options": [
+      {
+       "stim_id": "s4d46897902a",
+       "text": "yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea …"
+      },
+      {
+       "stim_id": "sd25513fc420",
+       "text": "campaign poster. At least, that was how the newspapers chose to phrase it. In truth, the poster had torn loose from a fence along the harbour, where …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

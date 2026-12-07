@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 185,
+ "repeat_block_ids": [
+  "s296d2688eeb",
+  "se68e01b2ad9"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": true,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s0375b303dbb",
+       "text": "when the pain of her losing her husband years ago still lingered. The staff at the retirement home remembered how Pluto would sit by Mary's side as …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbd9f0bafb53",
+   "repeat": false,
+   "window": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "preceding": "",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "trials": [
+    {
+     "trial_id": "sbd9f0bafb53-m",
+     "role": "main",
+     "target_id": "sbd9f0bafb53",
+     "options": [
+      {
+       "stim_id": "se9e148a1de6",
+       "text": "loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared …"
+      },
+      {
+       "stim_id": "s1cf8dffe6c8",
+       "text": "crossed his path, he spotted a tiny lantern sitting on the cobblestones, glowing a soft, impossible blue. No one else seemed to notice it. The grum …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb91c71d56ba",
+   "repeat": false,
+   "window": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "preceding": "",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "trials": [
+    {
+     "trial_id": "sb91c71d56ba-m",
+     "role": "main",
+     "target_id": "sb91c71d56ba",
+     "options": [
+      {
+       "stim_id": "s85e6847bc78",
+       "text": "but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it …"
+      },
+      {
+       "stim_id": "s20e0c6a6e8e",
+       "text": "the star-studded walkway like tiny ballerinas. The smaller cat, a tabby named Biscuit, stretched out across a gold-edged …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s17791f37bc5",
+   "repeat": false,
+   "window": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her …",
+   "preceding": "",
+   "full": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her …",
+   "trials": [
+    {
+     "trial_id": "s17791f37bc5-m",
+     "role": "main",
+     "target_id": "s17791f37bc5",
+     "options": [
+      {
+       "stim_id": "s81becf819ed",
+       "text": "favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …"
+      },
+      {
+       "stim_id": "s980e7bf81ec",
+       "text": "heart out every Thursday, pouring everything she has into the smoky little room until the glasses on the shelves seem to hum along with her. On the third Thursday of autumn …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "s5e851ba58f6",
+       "text": "curiosity and a sense of adventure, decided to explore the cave, despite the warnings from the townsfolk. As she stepped inside, the air grew …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s480483001df",
+   "repeat": false,
+   "window": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "preceding": "",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "trials": [
+    {
+     "trial_id": "s480483001df-m",
+     "role": "main",
+     "target_id": "s480483001df",
+     "options": [
+      {
+       "stim_id": "scf2655d0f90",
+       "text": "and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did …"
+      },
+      {
+       "stim_id": "sc27f188b01a",
+       "text": "like a plate left too long in the oven. He could see the shapes of things down there — the ribcage of a fishing …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se68e01b2ad9",
+   "repeat": true,
+   "window": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "preceding": "",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "trials": [
+    {
+     "trial_id": "se68e01b2ad9-m",
+     "role": "main",
+     "target_id": "se68e01b2ad9",
+     "options": [
+      {
+       "stim_id": "s24fecb317cf",
+       "text": "destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups …"
+      },
+      {
+       "stim_id": "s79a299789f7",
+       "text": "erase from history had not yet risen in Julius's present, but the signs were everywhere: rallies swelling in the squares, flags unfurling from balconies …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65846ad0369",
+   "repeat": false,
+   "window": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "preceding": "",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "trials": [
+    {
+     "trial_id": "s65846ad0369-m",
+     "role": "main",
+     "target_id": "s65846ad0369",
+     "options": [
+      {
+       "stim_id": "s2522258aef4",
+       "text": "but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp …"
+      },
+      {
+       "stim_id": "sc36164475ca",
+       "text": "she discovered. Laura, who was bold and daring, preferred climbing the tallest trees and leaping across mossy stones in the streams, while Emily …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd617f504340",
+   "repeat": false,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "trials": [
+    {
+     "trial_id": "sd617f504340-m",
+     "role": "main",
+     "target_id": "sd617f504340",
+     "options": [
+      {
+       "stim_id": "s785ac548a5c",
+       "text": "this quest for what felt like an eternity, meeting many girls along the way, but none of them seemed quite right. He had almost given up hope when he heard about a …"
+      },
+      {
+       "stim_id": "se1ac638f510",
+       "text": "the same question for years: how could he ever recognize her? Every maiden who came to the castle was lovely in her own way, yet none of them made the old stones …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa497ee3e064",
+   "repeat": false,
+   "window": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "trials": [
+    {
+     "trial_id": "sa497ee3e064-m",
+     "role": "main",
+     "target_id": "sa497ee3e064",
+     "options": [
+      {
+       "stim_id": "s4ad8a882204",
+       "text": "shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …"
+      },
+      {
+       "stim_id": "s4fff608bf96",
+       "text": "shape of something older than any vessel she'd ever studied. Its hull seemed carved from a single piece of obsidian, and the sails — if they were sails at all …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

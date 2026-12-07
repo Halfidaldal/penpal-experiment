@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 81,
+ "repeat_block_ids": [
+  "s7d8db838772",
+  "sf87c1bc35ce"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9316ed2a42f",
+   "repeat": false,
+   "window": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "preceding": "",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "trials": [
+    {
+     "trial_id": "s9316ed2a42f-m",
+     "role": "main",
+     "target_id": "s9316ed2a42f",
+     "options": [
+      {
+       "stim_id": "s9c2ec174603",
+       "text": "is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …"
+      },
+      {
+       "stim_id": "s5103f5e1027",
+       "text": "was the norm in this bizarre world. The cat/dog's hamster, named Ramesh, was quite the companion, often …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7d8db838772",
+   "repeat": true,
+   "window": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "preceding": "",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able …",
+   "trials": [
+    {
+     "trial_id": "s7d8db838772-m",
+     "role": "main",
+     "target_id": "s7d8db838772",
+     "options": [
+      {
+       "stim_id": "seb1ed4e3746",
+       "text": "to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that …"
+      },
+      {
+       "stim_id": "se3987d57012",
+       "text": "to see the colourful packets and tantalizing treats that lined the shelves. As he approached the store, the automatic door swung …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4dac71eb299",
+   "repeat": false,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "s4dac71eb299-m",
+     "role": "main",
+     "target_id": "s4dac71eb299",
+     "options": [
+      {
+       "stim_id": "s1a5c5f7c78a",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "se6365d50435",
+       "text": "cottage, smoke drifted lazily from the chimney, and the sound of soft music floated through the air, entrancing …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1074496c6bd",
+   "repeat": false,
+   "window": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was …",
+   "preceding": "",
+   "full": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was …",
+   "trials": [
+    {
+     "trial_id": "s1074496c6bd-m",
+     "role": "main",
+     "target_id": "s1074496c6bd",
+     "options": [
+      {
+       "stim_id": "scf54086d118",
+       "text": "used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected …"
+      },
+      {
+       "stim_id": "s776a685e253",
+       "text": "determined to press on, undeterred by the stench of her own making that seemed to clear a path through the crowds of creatures scurrying about. As she wander …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s49980e290cb",
+   "repeat": false,
+   "window": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "preceding": "",
+   "full": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "trials": [
+    {
+     "trial_id": "s49980e290cb-m",
+     "role": "main",
+     "target_id": "s49980e290cb",
+     "options": [
+      {
+       "stim_id": "s4a92e51e7af",
+       "text": "the measures to improve his life, and the lives of those around him. After years of seeking, eventually Thaddeus found the secret to greatness …"
+      },
+      {
+       "stim_id": "s3069a35a11e",
+       "text": "the unknown, to challenge the status quo, and to defy the conventions that bound others. He spent countless nights poring over dusty tomes in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s914c8f54db1",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "trials": [
+    {
+     "trial_id": "s914c8f54db1-m",
+     "role": "main",
+     "target_id": "s914c8f54db1",
+     "options": [
+      {
+       "stim_id": "s369a0faa150",
+       "text": "looking at the door. But as I stand in the busy street, I realize that it may not be their relationship which is tense, but my …"
+      },
+      {
+       "stim_id": "s2b4e619c1e4",
+       "text": "drifting toward the closed bedroom door as though he expected it to open at any moment. He poured me tea twice, forgetting the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5cd0cb1bddf",
+   "repeat": false,
+   "window": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: …",
+   "preceding": "",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart: …",
+   "trials": [
+    {
+     "trial_id": "s5cd0cb1bddf-m",
+     "role": "main",
+     "target_id": "s5cd0cb1bddf",
+     "options": [
+      {
+       "stim_id": "sdce03d50079",
+       "text": "From the base she flies past a large lake surrounded by ancient oak trees. From here she has to navigate the broken city and find …"
+      },
+      {
+       "stim_id": "s703820cfca6",
+       "text": "the cracked highway where thistles grew through the lanes, the flooded underpass where frogs sang louder than engines ever had, the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf87c1bc35ce",
+   "repeat": true,
+   "window": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "preceding": "",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "trials": [
+    {
+     "trial_id": "sf87c1bc35ce-m",
+     "role": "main",
+     "target_id": "sf87c1bc35ce",
+     "options": [
+      {
+       "stim_id": "s7063463ba1b",
+       "text": "Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …"
+      },
+      {
+       "stim_id": "s80f30cf7587",
+       "text": "but me.\" Mira didn't understand the words, not really. She understood the way her mother's hands shook while folding laundry, the way her father stopped …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s66e13eaf984",
+   "repeat": false,
+   "window": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life …",
+   "preceding": "",
+   "full": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life …",
+   "trials": [
+    {
+     "trial_id": "s66e13eaf984-m",
+     "role": "main",
+     "target_id": "s66e13eaf984",
+     "options": [
+      {
+       "stim_id": "s7c325984bbd",
+       "text": "had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …"
+      },
+      {
+       "stim_id": "s4030945e5a3",
+       "text": "had a way of burying that heart under spreadsheets, invoices, and a calendar that never let him breathe. His name was Daniel, and the small consulting office on Marlowe …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd617f504340",
+   "repeat": false,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "trials": [
+    {
+     "trial_id": "sd617f504340-m",
+     "role": "main",
+     "target_id": "sd617f504340",
+     "options": [
+      {
+       "stim_id": "s785ac548a5c",
+       "text": "this quest for what felt like an eternity, meeting many girls along the way, but none of them seemed quite right. He had almost given up hope when he heard about a …"
+      },
+      {
+       "stim_id": "sfb1585f5b34",
+       "text": "this quest for longer than anyone could remember, and the creatures had begun to worry. The fairies whispered that he searched not because no girl was worthy, but …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

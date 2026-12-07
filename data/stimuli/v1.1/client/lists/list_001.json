@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 1,
+ "repeat_block_ids": [
+  "s0405b0c8e61",
+  "s96cc60a937d"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sd56f9de239c",
+   "repeat": false,
+   "window": "The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. …",
+   "preceding": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future.",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. …",
+   "trials": [
+    {
+     "trial_id": "sd56f9de239c-m",
+     "role": "main",
+     "target_id": "sd56f9de239c",
+     "options": [
+      {
+       "stim_id": "s9dad7f81b0e",
+       "text": "Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The …"
+      },
+      {
+       "stim_id": "s9f396042900",
+       "text": "His profile, which featured a poorly lit photo of himself with a forced smile, was constantly swiped left, and his attempts at charming potential matches with his witty quacks …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2e35786091a",
+   "repeat": false,
+   "window": "The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "trials": [
+    {
+     "trial_id": "s2e35786091a-m",
+     "role": "main",
+     "target_id": "s2e35786091a",
+     "options": [
+      {
+       "stim_id": "s41006cb2071",
+       "text": "the meal in some nearby bushes, and slowly the foxes began to pick up the scent from the meal. They both left the passage, and the mouse and the …"
+      },
+      {
+       "stim_id": "s38f55048a84",
+       "text": "behind a bush and the lobster slowly began to scatter some of the food towards a different path, leading the foxes away from the passage. As the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2965a87fa88",
+   "repeat": false,
+   "window": "This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "preceding": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him.",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "trials": [
+    {
+     "trial_id": "s2965a87fa88-m",
+     "role": "main",
+     "target_id": "s2965a87fa88",
+     "options": [
+      {
+       "stim_id": "sae05a682140",
+       "text": "circus master would finally let him juggle his collection of hairless mice the way he had always hoped he would. He couldn't wait to see the crowd's faces …"
+      },
+      {
+       "stim_id": "sf0fc910ed68",
+       "text": "circus performers would have some tricks to teach him. As he arrived, the sounds of vibrant music and laughter filled the air. He saw a tent with colorful …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s79352b7d900",
+   "repeat": false,
+   "window": "No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\".",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\". No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "trials": [
+    {
+     "trial_id": "s79352b7d900-m",
+     "role": "main",
+     "target_id": "s79352b7d900",
+     "options": [
+      {
+       "stim_id": "sd250ed3c680",
+       "text": "and moved through the dark parts of the village. She was not to be seen, as this in fact was …"
+      },
+      {
+       "stim_id": "sa247acbaf1a",
+       "text": "of the village and made her way toward the prairie. The night air was cool and thick with the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0405b0c8e61",
+   "repeat": true,
+   "window": "The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "preceding": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck.",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck. The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "trials": [
+    {
+     "trial_id": "s0405b0c8e61-m",
+     "role": "main",
+     "target_id": "s0405b0c8e61",
+     "options": [
+      {
+       "stim_id": "s9fb405484b7",
+       "text": "her father's old bracelet hanging on the wall. The light moved, as if it had come to life. Emily was stunned by …"
+      },
+      {
+       "stim_id": "sd231b7a9719",
+       "text": "that the markings seemed to be a mix of language and symbols, etched into the stone with a precision that belied …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s97a19633022",
+   "repeat": false,
+   "window": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "preceding": "",
+   "full": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "trials": [
+    {
+     "trial_id": "s97a19633022-m",
+     "role": "main",
+     "target_id": "s97a19633022",
+     "options": [
+      {
+       "stim_id": "s1e9cc0ba879",
+       "text": "valgkort laid out on the table. Sooooo many options. What would his mother say? Argh, it is of no use. The dilemma was even still thundering in his …"
+      },
+      {
+       "stim_id": "s1eb4e70582f",
+       "text": "mind began to wander, drifting back to the days when he was just a simple bear, roaming the forests and mountains of Norway, without a care in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s82243009928",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "trials": [
+    {
+     "trial_id": "s82243009928-m",
+     "role": "main",
+     "target_id": "s82243009928",
+     "options": [
+      {
+       "stim_id": "sed6322aee45",
+       "text": "the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …"
+      },
+      {
+       "stim_id": "s1211943d1d7",
+       "text": "our entire visit. My son shuffled awkwardly from room to room, offering vague excuses about feeling under the weather. I could sense there was more to the story …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96cc60a937d",
+   "repeat": true,
+   "window": "From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "preceding": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests.",
+   "full": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "trials": [
+    {
+     "trial_id": "s96cc60a937d-m",
+     "role": "main",
+     "target_id": "s96cc60a937d",
+     "options": [
+      {
+       "stim_id": "s7dd8e7c5125",
+       "text": "the village, whispers often labeling her as such. But Elara's heart was resilient, her spirit unbroken. With each fall, she learned to adapt, finding other ways …"
+      },
+      {
+       "stim_id": "s29b505a266a",
+       "text": "the village. But this year, Elara decided things would be different. She spent countless hours practicing in secret, determined to prove everyone wrong. As the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s823c5480a5d",
+   "repeat": false,
+   "window": "The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "trials": [
+    {
+     "trial_id": "s823c5480a5d-m",
+     "role": "main",
+     "target_id": "s823c5480a5d",
+     "options": [
+      {
+       "stim_id": "sc02ed03ccb0",
+       "text": "her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara …"
+      },
+      {
+       "stim_id": "sb09e8b3c5fe",
+       "text": "her age, with piercing blue eyes and a strong jawline. His name was Finn, and he was always courteous to her, yet maintained a respectful distance …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4e8bc28148e",
+   "repeat": false,
+   "window": "The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "preceding": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill.",
+   "full": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "trials": [
+    {
+     "trial_id": "s4e8bc28148e-m",
+     "role": "main",
+     "target_id": "s4e8bc28148e",
+     "options": [
+      {
+       "stim_id": "s30ad90edca1",
+       "text": "collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …"
+      },
+      {
+       "stim_id": "se5d0a04e4fc",
+       "text": "current stash was dwindling, and the familiar stories were beginning to feel like worn paths in her mind, comforting but unchallenging. She longed …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

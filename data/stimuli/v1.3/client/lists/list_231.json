@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 231,
+ "repeat_block_ids": [
+  "sb91c71d56ba",
+  "sec3180300e7"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s065cd0930d1",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "trials": [
+    {
+     "trial_id": "s065cd0930d1-m",
+     "role": "main",
+     "target_id": "s065cd0930d1",
+     "options": [
+      {
+       "stim_id": "sb99c7f57476",
+       "text": "and discovered that it was a pill bug, rolled up tight. The ladybug told their friends that they had to save the poor creature. The rabbit and frog jumped into the …"
+      },
+      {
+       "stim_id": "s0ed3f9391e4",
+       "text": "and landed on the rim, her tiny feet gripping the woven reeds. \"There's something inside,\" she called out, her voice thin against the rush of the current. \"Something …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se810dd94b95",
+   "repeat": false,
+   "window": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "preceding": "",
+   "full": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "trials": [
+    {
+     "trial_id": "se810dd94b95-m",
+     "role": "main",
+     "target_id": "se810dd94b95",
+     "options": [
+      {
+       "stim_id": "s08f8a772983",
+       "text": "then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up …"
+      },
+      {
+       "stim_id": "se54ccda688b",
+       "text": "when I woke up again, the udder was still there, and to my surprise, it was producing milk. I was shocked and confused, trying to make sense …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb91c71d56ba",
+   "repeat": true,
+   "window": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "preceding": "",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "trials": [
+    {
+     "trial_id": "sb91c71d56ba-m",
+     "role": "main",
+     "target_id": "sb91c71d56ba",
+     "options": [
+      {
+       "stim_id": "s85e6847bc78",
+       "text": "but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it …"
+      },
+      {
+       "stim_id": "s361f7e171ae",
+       "text": "the stars embedded in the sidewalk. The tabby — a stocky fellow with one torn ear and a tail like a bent question mark …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfd735b9201b",
+   "repeat": false,
+   "window": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "preceding": "",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "trials": [
+    {
+     "trial_id": "sfd735b9201b-m",
+     "role": "main",
+     "target_id": "sfd735b9201b",
+     "options": [
+      {
+       "stim_id": "s181c8b681c4",
+       "text": "you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the …"
+      },
+      {
+       "stim_id": "sf375d1e5fcb",
+       "text": "you,\" she cackled, hopping closer on the wet cobblestones. \"A dog nobody can read. No wagging, no waving, just a stinking little mystery trotting around …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sec3180300e7",
+   "repeat": true,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "trials": [
+    {
+     "trial_id": "sec3180300e7-m",
+     "role": "main",
+     "target_id": "sec3180300e7",
+     "options": [
+      {
+       "stim_id": "sad56e85fc49",
+       "text": "the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time …"
+      },
+      {
+       "stim_id": "s26a4f9e90ad",
+       "text": "the darkness like beacons, illuminating ancient graffiti and mysterious symbols etched into the walls. One summer, they stumbled upon a hidden chamber deep within …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d0f779fe85",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "trials": [
+    {
+     "trial_id": "s4d0f779fe85-m",
+     "role": "main",
+     "target_id": "s4d0f779fe85",
+     "options": [
+      {
+       "stim_id": "sec5800f90fc",
+       "text": "unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area …"
+      },
+      {
+       "stim_id": "sc920a1aad62",
+       "text": "natural occurrences that took place there. They spoke of travelers who had ventured too close to the mountain and never returned, or if they did, came …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0fd48ce7fc8",
+   "repeat": false,
+   "window": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "preceding": "",
+   "full": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "trials": [
+    {
+     "trial_id": "s0fd48ce7fc8-m",
+     "role": "main",
+     "target_id": "s0fd48ce7fc8",
+     "options": [
+      {
+       "stim_id": "sb67805d7631",
+       "text": "small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time …"
+      },
+      {
+       "stim_id": "s81dd4d63197",
+       "text": "tiny, steam-clouded stall tucked beneath a crooked awning, where an old woman ladled something golden and fragrant into paper bowls. Lila …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s480483001df",
+   "repeat": false,
+   "window": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "preceding": "",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "trials": [
+    {
+     "trial_id": "s480483001df-m",
+     "role": "main",
+     "target_id": "s480483001df",
+     "options": [
+      {
+       "stim_id": "scf2655d0f90",
+       "text": "and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did …"
+      },
+      {
+       "stim_id": "s8bb16c2f1bf",
+       "text": "dotted with rusting hulks of ships, their masts like skeletal fingers reaching for the sky. Maris felt a shiver run …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6c7a6de5d29",
+   "repeat": false,
+   "window": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in …",
+   "preceding": "",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in …",
+   "trials": [
+    {
+     "trial_id": "s6c7a6de5d29-m",
+     "role": "main",
+     "target_id": "s6c7a6de5d29",
+     "options": [
+      {
+       "stim_id": "s3df0471082e",
+       "text": "the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning …"
+      },
+      {
+       "stim_id": "s654f07f9e5b",
+       "text": "the world. He had no neighbors, no visitors, and no reason to keep track of the days beyond what the forest told him — the lengthening light, the softening …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s69d49ae3c5e",
+   "repeat": false,
+   "window": "There was once a man in a sauna who really liked the smell of sandalwood. This man was also known for his love of surfing the waves with a certain mechanical assistance in the form of a sleek, silver jet-powered surfboard that allowed him to ride the waves with incredible speed and agility. As he sat in the sauna, surrounded by the warm, saunagus, he really got to thinking about life and what it brings. The heat of the sauna combined with the artful smell combinations …",
+   "preceding": "",
+   "full": "There was once a man in a sauna who really liked the smell of sandalwood. This man was also known for his love of surfing the waves with a certain mechanical assistance in the form of a sleek, silver jet-powered surfboard that allowed him to ride the waves with incredible speed and agility. As he sat in the sauna, surrounded by the warm, saunagus, he really got to thinking about life and what it brings. The heat of the sauna combined with the artful smell combinations …",
+   "trials": [
+    {
+     "trial_id": "s69d49ae3c5e-m",
+     "role": "main",
+     "target_id": "s69d49ae3c5e",
+     "options": [
+      {
+       "stim_id": "s8d75ea35965",
+       "text": "of sandalwood and eucalyptus wafting through the air seemed to clarify his thoughts, and he found himself pondering the similarities between the fleeting nature of …"
+      },
+      {
+       "stim_id": "sdec09ee5167",
+       "text": "made his mind wander to places it rarely ventured in the cold fluorescent light of his workshop. The saunagus master—a wiry woman named Astrid with forearms like bra …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

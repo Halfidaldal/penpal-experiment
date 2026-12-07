@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 224,
+ "repeat_block_ids": [
+  "sbc24c965d9a",
+  "s190ff323b95"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sbc24c965d9a",
+   "repeat": true,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "trials": [
+    {
+     "trial_id": "sbc24c965d9a-m",
+     "role": "main",
+     "target_id": "sbc24c965d9a",
+     "options": [
+      {
+       "stim_id": "s8aa1ac28a91",
+       "text": "he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …"
+      },
+      {
+       "stim_id": "s17cea686077",
+       "text": "he saw a giant, ancient-looking door hidden behind a thick veil of foliage, with vines and moss covering …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s311d6417bab",
+   "repeat": false,
+   "window": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find …",
+   "preceding": "",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find …",
+   "trials": [
+    {
+     "trial_id": "s311d6417bab-m",
+     "role": "main",
+     "target_id": "s311d6417bab",
+     "options": [
+      {
+       "stim_id": "s4372d28bca1",
+       "text": "water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had …"
+      },
+      {
+       "stim_id": "sf102803e198",
+       "text": "d water even when it is buried deep beneath the dry riverbeds. \"They can smell it from miles away,\" Marc told John as they flapped steadily …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc64d1059496",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "trials": [
+    {
+     "trial_id": "sc64d1059496-m",
+     "role": "main",
+     "target_id": "sc64d1059496",
+     "options": [
+      {
+       "stim_id": "s76d4ee17101",
+       "text": "could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …"
+      },
+      {
+       "stim_id": "scf037d32445",
+       "text": "could get from her. He never understood why she sometimes pushed him gently off the couch or closed the bedroom door, but he always …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda513b1200e",
+   "repeat": false,
+   "window": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "preceding": "",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "trials": [
+    {
+     "trial_id": "sda513b1200e-m",
+     "role": "main",
+     "target_id": "sda513b1200e",
+     "options": [
+      {
+       "stim_id": "s89f163e2324",
+       "text": "which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be …"
+      },
+      {
+       "stim_id": "s489a397c290",
+       "text": "a little pocket of anemone where the biggest decision of the day is which tentacle to hide behind. Eddie was exactly this kind of fish. He …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s090a7ff0584",
+   "repeat": false,
+   "window": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "preceding": "",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "trials": [
+    {
+     "trial_id": "s090a7ff0584-m",
+     "role": "main",
+     "target_id": "s090a7ff0584",
+     "options": [
+      {
+       "stim_id": "s28e4dffc472",
+       "text": "a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began …"
+      },
+      {
+       "stim_id": "s8ddc209679d",
+       "text": "dred gold pieces spilling from a split leather purse, and beside it a merchant's clerk sprawled face-down in the mud, still breathing. Above …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s190ff323b95",
+   "repeat": true,
+   "window": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "preceding": "",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "trials": [
+    {
+     "trial_id": "s190ff323b95-m",
+     "role": "main",
+     "target_id": "s190ff323b95",
+     "options": [
+      {
+       "stim_id": "s09d2f4da360",
+       "text": "and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me …"
+      },
+      {
+       "stim_id": "s437d6eb1f58",
+       "text": "and before long they became my compass. I began to see every field beyond our fence as a kingdom waiting to be crossed, every line of trees as the edge …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0abc606550b",
+   "repeat": false,
+   "window": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "preceding": "",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "trials": [
+    {
+     "trial_id": "s0abc606550b-m",
+     "role": "main",
+     "target_id": "s0abc606550b",
+     "options": [
+      {
+       "stim_id": "sced6da8492f",
+       "text": "how its broken beams of light shattered the water into millions of pieces and the comforting silence …"
+      },
+      {
+       "stim_id": "se57ed0064c2",
+       "text": "every salt bloom on the brass fittings, every hour when the gulls fell silent and the fog came in like …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sec3180300e7",
+   "repeat": false,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "trials": [
+    {
+     "trial_id": "sec3180300e7-m",
+     "role": "main",
+     "target_id": "sec3180300e7",
+     "options": [
+      {
+       "stim_id": "sad56e85fc49",
+       "text": "the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time …"
+      },
+      {
+       "stim_id": "sa051b8af6b9",
+       "text": "the darkness in thin, trembling beams. On the last Saturday of August, as the summer light went gold and then gray, they pushed deeper than ever before, past …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa497ee3e064",
+   "repeat": false,
+   "window": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the …",
+   "trials": [
+    {
+     "trial_id": "sa497ee3e064-m",
+     "role": "main",
+     "target_id": "sa497ee3e064",
+     "options": [
+      {
+       "stim_id": "s4ad8a882204",
+       "text": "shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …"
+      },
+      {
+       "stim_id": "s32e59a17b5c",
+       "text": "shape of something that had never been meant to float. It sat low in the water like a cathedral that had sunk and then decided to rise again, its hull dark as wet …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sff21ed443b4",
+   "repeat": false,
+   "window": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, …",
+   "preceding": "",
+   "full": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, …",
+   "trials": [
+    {
+     "trial_id": "sff21ed443b4-m",
+     "role": "main",
+     "target_id": "sff21ed443b4",
+     "options": [
+      {
+       "stim_id": "sf19bf48020d",
+       "text": "widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …"
+      },
+      {
+       "stim_id": "s82f0972ec3b",
+       "text": "wide and white as porcelain, fixed on the place where her little brother had been standing just a moment before. The curl had drifted too close to the flame — she …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

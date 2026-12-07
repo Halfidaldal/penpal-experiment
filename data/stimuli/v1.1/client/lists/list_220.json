@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 220,
+ "repeat_block_ids": [
+  "s2e35786091a",
+  "s823c5480a5d"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2e35786091a",
+   "repeat": true,
+   "window": "The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "trials": [
+    {
+     "trial_id": "s2e35786091a-m",
+     "role": "main",
+     "target_id": "s2e35786091a",
+     "options": [
+      {
+       "stim_id": "s41006cb2071",
+       "text": "the meal in some nearby bushes, and slowly the foxes began to pick up the scent from the meal. They both left the passage, and the mouse and the …"
+      },
+      {
+       "stim_id": "sad05cfde54d",
+       "text": "behind a rock, carefully tossing small chunks of food to lure the foxes away. As the foxes followed the trail of tasty morsels, the duo quietly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9786607f78e",
+   "repeat": false,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "s24f1671e798",
+       "text": "his new owner, someone who would shower him with affection and attention all the time, without needing alone time. As …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s709a9374390",
+   "repeat": false,
+   "window": "But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "preceding": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life.",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "trials": [
+    {
+     "trial_id": "s709a9374390-m",
+     "role": "main",
+     "target_id": "s709a9374390",
+     "options": [
+      {
+       "stim_id": "sf424ae91f05",
+       "text": "kill the poor with the insane amounts of unchecked money that they have and finally begin the final human techno dark age. They will buy …"
+      },
+      {
+       "stim_id": "sc606ef924a5",
+       "text": "invest their retained capital into ventures that create jobs and opportunities, while the poor gain access to unreported income streams …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc149409d585",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "trials": [
+    {
+     "trial_id": "sc149409d585-m",
+     "role": "main",
+     "target_id": "sc149409d585",
+     "options": [
+      {
+       "stim_id": "s61711e09fda",
+       "text": "required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …"
+      },
+      {
+       "stim_id": "s4b6030757b4",
+       "text": "was believed to protect the village from hidden dangers lurking in the shadows. Aria's presence was still felt among the villagers, as …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2293e1af16d",
+   "repeat": false,
+   "window": "It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …",
+   "preceding": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it.",
+   "full": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …",
+   "trials": [
+    {
+     "trial_id": "s2293e1af16d-m",
+     "role": "main",
+     "target_id": "s2293e1af16d",
+     "options": [
+      {
+       "stim_id": "sf7706d8bb8d",
+       "text": "a king of old. She had opened it many times, and looked at the illustration on the first page, but she had never tried to read it. The story's …"
+      },
+      {
+       "stim_id": "sa2e11d7a7c0",
+       "text": "a lighthouse keeper who had found solace in the rhythm of the sea. She often wondered if that was true, if the sea could truly bring peace …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "s819a5901078",
+       "text": "a swift spell, illuminating the alleyway and casting an eerie glow over the scene. The warriors stood firm, their swords still at the ready …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": false,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "s075f4f63f80",
+       "text": "and Theo would sit by his small fire, repairing tools or crafting new ones from the materials he found. As the sun began to set, he would reflect on the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s823c5480a5d",
+   "repeat": true,
+   "window": "The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "trials": [
+    {
+     "trial_id": "s823c5480a5d-m",
+     "role": "main",
+     "target_id": "s823c5480a5d",
+     "options": [
+      {
+       "stim_id": "sc02ed03ccb0",
+       "text": "her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara …"
+      },
+      {
+       "stim_id": "s5f5f910f64b",
+       "text": "her age, with a charming smile and a way of making even the wildest flowers bloom. Elara ran her fingers along the smooth wood of the boat, her heart …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a571296aa",
+   "repeat": false,
+   "window": "Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "preceding": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him.",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him. Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "trials": [
+    {
+     "trial_id": "se1a571296aa-m",
+     "role": "main",
+     "target_id": "se1a571296aa",
+     "options": [
+      {
+       "stim_id": "sbd3e33ecc06",
+       "text": "must find a way to reach Giant Town. He spoke to his trusted friend, Benny the Beet, who was known for his witty ideas and adventurous spirit. Clarence asked …"
+      },
+      {
+       "stim_id": "s165ec8da4df",
+       "text": "had to see this festival for himself, to experience what it was like to be among others who understood the benefits and challenges of being a giant carrot …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": false,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "sf12ad2eecc6",
+       "text": "vanished without a trace. Shaken but determined, Mia decided to uncover the mystery behind the strange encounter. She gathered Laura and Emily, and together, they planned to …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 151,
+ "repeat_block_ids": [
+  "s666925485fa",
+  "s51e157c4439"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9d925343b10",
+   "repeat": false,
+   "window": "Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "preceding": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes.",
+   "full": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "trials": [
+    {
+     "trial_id": "s9d925343b10-m",
+     "role": "main",
+     "target_id": "s9d925343b10",
+     "options": [
+      {
+       "stim_id": "s38f10a8bbed",
+       "text": "Bloodlusted, he jumped the mother pig trying to rip her apart to pieces. Unbeknownst to him, dad pig …"
+      },
+      {
+       "stim_id": "sd406fb8e0ca",
+       "text": "The mother pig let out a deafening scream as the man drew closer, his eyes gleaming with a primal …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cf8c839587",
+   "repeat": false,
+   "window": "It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "preceding": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes.",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "trials": [
+    {
+     "trial_id": "s6cf8c839587-m",
+     "role": "main",
+     "target_id": "s6cf8c839587",
+     "options": [
+      {
+       "stim_id": "s4f08b9b196c",
+       "text": "more challenging, but also much more fun! He soon found a group of nine friends on the ocean to sail with. These …"
+      },
+      {
+       "stim_id": "s66afeff7e7e",
+       "text": "larger than his own, and the people in it were just as enormous as the landscape. Trees were like skyscrapers, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s800947d3098",
+   "repeat": false,
+   "window": "It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "preceding": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups.",
+   "full": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups. It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "trials": [
+    {
+     "trial_id": "s800947d3098-m",
+     "role": "main",
+     "target_id": "s800947d3098",
+     "options": [
+      {
+       "stim_id": "s33383c4b1c5",
+       "text": "rest kept at it and gave it their all. At 20 only two students remained. The rest of the students stood around …"
+      },
+      {
+       "stim_id": "s8b237287aad",
+       "text": "ironic lyrics echoing as they gasped for air. Laughter erupted when, out of the blue, one philosophy major managed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "s04759b2bd58",
+       "text": "a few words, conjuring a small burst of light that temporarily blinded the thieves. The warrior clashed swords with one, while the healer tended …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s666925485fa",
+   "repeat": true,
+   "window": "I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "trials": [
+    {
+     "trial_id": "s666925485fa-m",
+     "role": "main",
+     "target_id": "s666925485fa",
+     "options": [
+      {
+       "stim_id": "s68d74857105",
+       "text": "together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …"
+      },
+      {
+       "stim_id": "scddc8b30f31",
+       "text": "would often sneak away with me to the old oak tree on the outskirts of town, where we'd spend hours making up our own tales and pretending to be the heroes of our …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s72c7bc637e8",
+   "repeat": false,
+   "window": "She felt a pang of sorrow mixed with a longing for those simple, joyful moments. Determined to honor her grandmother's memory, Lila decided to recreate her lavender cookies using only butter. She had lost everything else, since she lost her grandmother. She couldn't get up in the morning and she had lost her job. The pain was too intense, and the world seemed colorless without her grandmother's warmth. But as she mixed the butter, flour, and carefully chosen lavender, she found solace in the familiar …",
+   "preceding": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time, she spent with her grandmother in the countryside. Her grandmother used to bake lavender cookies; their scent filled the air, mingling with the blossoms in the garden. Lila decided to go home. She missed her grandmother, and she just got reminded about how the grandfather took both of their lives a year ago.",
+   "full": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time, she spent with her grandmother in the countryside. Her grandmother used to bake lavender cookies; their scent filled the air, mingling with the blossoms in the garden. Lila decided to go home. She missed her grandmother, and she just got reminded about how the grandfather took both of their lives a year ago. She felt a pang of sorrow mixed with a longing for those simple, joyful moments. Determined to honor her grandmother's memory, Lila decided to recreate her lavender cookies using only butter. She had lost everything else, since she lost her grandmother. She couldn't get up in the morning and she had lost her job. The pain was too intense, and the world seemed colorless without her grandmother's warmth. But as she mixed the butter, flour, and carefully chosen lavender, she found solace in the familiar …",
+   "trials": [
+    {
+     "trial_id": "s72c7bc637e8-m",
+     "role": "main",
+     "target_id": "s72c7bc637e8",
+     "options": [
+      {
+       "stim_id": "sae73f52463d",
+       "text": "smell of butter. God damn, she loved butter. She once just ate a whole stick of butter because she had nothing left …"
+      },
+      {
+       "stim_id": "s12f9dd1748f",
+       "text": "routine. The kitchen filled with the comforting aroma, and Lila felt a gentle presence, as if her grandmother was …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s823c5480a5d",
+   "repeat": false,
+   "window": "The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "trials": [
+    {
+     "trial_id": "s823c5480a5d-m",
+     "role": "main",
+     "target_id": "s823c5480a5d",
+     "options": [
+      {
+       "stim_id": "sc02ed03ccb0",
+       "text": "her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara …"
+      },
+      {
+       "stim_id": "sa1fa73cf459",
+       "text": "her age, with a warm smile and strong, weathered hands from years of labor. Elara knew better than to take the boat without permission, but the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": false,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "s885048cfaec",
+       "text": "vanished without a trace. Confused and intrigued, Mia decided to investigate further, determined to uncover the mystery behind the strange encounter. She shared her experience …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb95498d7cc3",
+   "repeat": false,
+   "window": "In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne.",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sb95498d7cc3-m",
+     "role": "main",
+     "target_id": "sb95498d7cc3",
+     "options": [
+      {
+       "stim_id": "sab899551989",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "s39eb7812ff0",
+       "text": "we've achieved!\" She gestured towards her latest invention, a device that could control weather patterns. Thorne chuckled softly, his branches rustling like …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s51e157c4439",
+   "repeat": true,
+   "window": "Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "preceding": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home.",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "trials": [
+    {
+     "trial_id": "s51e157c4439-m",
+     "role": "main",
+     "target_id": "s51e157c4439",
+     "options": [
+      {
+       "stim_id": "sf92850f9959",
+       "text": "recognized some elements from his grandmother's tales. With a touch of hesitation and excitement, he murmured the words aloud. Suddenly, the air around him shimmered, and a …"
+      },
+      {
+       "stim_id": "s198a46d8cdb",
+       "text": "could decipher the message. He concentrated deeply, and to his astonishment, the words began to translate themselves in his mind. The message read: \"For the one who cr …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

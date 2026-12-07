@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 214,
+ "repeat_block_ids": [
+  "s74adaf91828",
+  "sf6a3257a384"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s74adaf91828",
+   "repeat": true,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "trials": [
+    {
+     "trial_id": "s74adaf91828-m",
+     "role": "main",
+     "target_id": "s74adaf91828",
+     "options": [
+      {
+       "stim_id": "s0925b4cfa46",
+       "text": "pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms …"
+      },
+      {
+       "stim_id": "scbc53843978",
+       "text": "pass!\" The words rolled through the trees like thunder, and every mushroom in the clearing seemed to lean away from the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9d5050516cc",
+   "repeat": false,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "trials": [
+    {
+     "trial_id": "s9d5050516cc-m",
+     "role": "main",
+     "target_id": "s9d5050516cc",
+     "options": [
+      {
+       "stim_id": "sa477b92000f",
+       "text": "sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …"
+      },
+      {
+       "stim_id": "s16bde19a0bf",
+       "text": "of her cheeks as she walked through them, their petals soft against her skin. She had never seen anything so beautiful …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se810dd94b95",
+   "repeat": false,
+   "window": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "preceding": "",
+   "full": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "trials": [
+    {
+     "trial_id": "se810dd94b95-m",
+     "role": "main",
+     "target_id": "se810dd94b95",
+     "options": [
+      {
+       "stim_id": "s08f8a772983",
+       "text": "then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up …"
+      },
+      {
+       "stim_id": "scf36eab9c45",
+       "text": "dreamed of green fields stretching endlessly under a pale moon, where hundreds of cows stood in perfect rows, all chewing in unison, all staring …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6d4a1746262",
+   "repeat": false,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "trials": [
+    {
+     "trial_id": "s6d4a1746262-m",
+     "role": "main",
+     "target_id": "s6d4a1746262",
+     "options": [
+      {
+       "stim_id": "s416278b6991",
+       "text": "everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock …"
+      },
+      {
+       "stim_id": "s5694ae04a5f",
+       "text": "everyone. The truth was simpler and sadder than the rumours: Maggie hadn't left the house in eleven months, not since the hospital, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf6a3257a384",
+   "repeat": true,
+   "window": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "preceding": "",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "trials": [
+    {
+     "trial_id": "sf6a3257a384-m",
+     "role": "main",
+     "target_id": "sf6a3257a384",
+     "options": [
+      {
+       "stim_id": "s9373315ae0d",
+       "text": "in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I …"
+      },
+      {
+       "stim_id": "sc574052c08a",
+       "text": "rainy Tuesday afternoon, while Josh was balanced on the rolling ladder restocking the adventure shelf, I found …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "s615c02e644f",
+       "text": "curiosity and a sense of adventure, decided to explore the cave one misty evening. As she stepped inside, the air grew thick with an otherworldly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s914c8f54db1",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "trials": [
+    {
+     "trial_id": "s914c8f54db1-m",
+     "role": "main",
+     "target_id": "s914c8f54db1",
+     "options": [
+      {
+       "stim_id": "s369a0faa150",
+       "text": "looking at the door. But as I stand in the busy street, I realize that it may not be their relationship which is tense, but my …"
+      },
+      {
+       "stim_id": "s1d8e34ffdca",
+       "text": "darting towards the closed bedroom door as if checking if it was still shut, or perhaps willing it to open. The dinner conversation …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se4500edec5b",
+   "repeat": false,
+   "window": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "preceding": "",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "trials": [
+    {
+     "trial_id": "se4500edec5b-m",
+     "role": "main",
+     "target_id": "se4500edec5b",
+     "options": [
+      {
+       "stim_id": "s58fb7ea1586",
+       "text": "neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into …"
+      },
+      {
+       "stim_id": "s2cef85b8276",
+       "text": "refrigerator hummed like a distant engine, Michael would sit alone at the kitchen table with a cooling cup of tea and a notebook he …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cdd37e465a",
+   "repeat": false,
+   "window": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "preceding": "",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "trials": [
+    {
+     "trial_id": "s6cdd37e465a-m",
+     "role": "main",
+     "target_id": "s6cdd37e465a",
+     "options": [
+      {
+       "stim_id": "sb51d38371d7",
+       "text": "sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l …"
+      },
+      {
+       "stim_id": "sd84cf207901",
+       "text": "despair as he gazed upon the empty chair opposite his broken desk, the chair where his apprentice, Grimgold, should have been sitting …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s69d49ae3c5e",
+   "repeat": false,
+   "window": "There was once a man in a sauna who really liked the smell of sandalwood. This man was also known for his love of surfing the waves with a certain mechanical assistance in the form of a sleek, silver jet-powered surfboard that allowed him to ride the waves with incredible speed and agility. As he sat in the sauna, surrounded by the warm, saunagus, he really got to thinking about life and what it brings. The heat of the sauna combined with the artful smell combinations …",
+   "preceding": "",
+   "full": "There was once a man in a sauna who really liked the smell of sandalwood. This man was also known for his love of surfing the waves with a certain mechanical assistance in the form of a sleek, silver jet-powered surfboard that allowed him to ride the waves with incredible speed and agility. As he sat in the sauna, surrounded by the warm, saunagus, he really got to thinking about life and what it brings. The heat of the sauna combined with the artful smell combinations …",
+   "trials": [
+    {
+     "trial_id": "s69d49ae3c5e-m",
+     "role": "main",
+     "target_id": "s69d49ae3c5e",
+     "options": [
+      {
+       "stim_id": "s8d75ea35965",
+       "text": "of sandalwood and eucalyptus wafting through the air seemed to clarify his thoughts, and he found himself pondering the similarities between the fleeting nature of …"
+      },
+      {
+       "stim_id": "s169985ff942",
+       "text": "of sandalwood and cedar drifting through the steam loosened something in his mind, and soon he found himself thinking about the morning he first strapped his boots …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

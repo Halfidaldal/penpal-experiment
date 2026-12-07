@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 45,
+ "repeat_block_ids": [
+  "s0e429609a16",
+  "sda7583444be"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s6cf8c839587",
+   "repeat": false,
+   "window": "It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "preceding": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes.",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he still wasn't satisfied. He decided to get a job as a sailor, as this would surely bring some sense of adventure without going to his old life. The new life allowed him to become a bigger person, not just metaphorically, but also literally. He noticed he had grown a lot! This new world was much …",
+   "trials": [
+    {
+     "trial_id": "s6cf8c839587-m",
+     "role": "main",
+     "target_id": "s6cf8c839587",
+     "options": [
+      {
+       "stim_id": "s4f08b9b196c",
+       "text": "more challenging, but also much more fun! He soon found a group of nine friends on the ocean to sail with. These …"
+      },
+      {
+       "stim_id": "s845d588abe7",
+       "text": "vaster than he'd imagined, with every journey bringing new lands, people, and mysteries. The boy, now a young man …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7a63dbb644c",
+   "repeat": false,
+   "window": "Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "preceding": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight.",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "trials": [
+    {
+     "trial_id": "s7a63dbb644c-m",
+     "role": "main",
+     "target_id": "s7a63dbb644c",
+     "options": [
+      {
+       "stim_id": "s6438405d025",
+       "text": "two cats however, decided that it was time to abandon their peaceful ways. They pulled out their fish-swords, made out of …"
+      },
+      {
+       "stim_id": "s36ca31f696d",
+       "text": "black cat, whose name was Midnight, stopped right in front of them, its eyes gleaming with a fierce intensity, but then, to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45bca1de81e",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s45bca1de81e-m",
+     "role": "main",
+     "target_id": "s45bca1de81e",
+     "options": [
+      {
+       "stim_id": "sc20ae408f1f",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s23efbed4bbc",
+       "text": "them, carried by the gentle current of the river. As it drew closer, they saw that it was a small, intricately carved wooden box …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c916991f2c",
+   "repeat": false,
+   "window": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "preceding": "",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "trials": [
+    {
+     "trial_id": "s4c916991f2c-m",
+     "role": "main",
+     "target_id": "s4c916991f2c",
+     "options": [
+      {
+       "stim_id": "sdd7f371937a",
+       "text": "she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the …"
+      },
+      {
+       "stim_id": "s12419089045",
+       "text": "the sun dipped below the horizon, painting the ocean in shades of amber and violet, Eliana would sit on the weathered dock …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0e429609a16",
+   "repeat": true,
+   "window": "She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "preceding": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters.",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "trials": [
+    {
+     "trial_id": "s0e429609a16-m",
+     "role": "main",
+     "target_id": "s0e429609a16",
+     "options": [
+      {
+       "stim_id": "s1daa369f070",
+       "text": "and kept moving closer and closer. It was not until the ominous giant suddenly stopped. Something was wrong and she …"
+      },
+      {
+       "stim_id": "s162e483ec06",
+       "text": "to the shore, its crew silent and unseen. Since that night, Maris found herself wide awake, her mind filled with the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s857771d247e",
+   "repeat": false,
+   "window": "Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "preceding": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness.",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness. Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "trials": [
+    {
+     "trial_id": "s857771d247e-m",
+     "role": "main",
+     "target_id": "s857771d247e",
+     "options": [
+      {
+       "stim_id": "s9cd7d6d3a56",
+       "text": "thinner and colder, until she finally reached a small hut. However, nobody was home. She tried to knock on the door and bang on the windows, but after a while, she …"
+      },
+      {
+       "stim_id": "se2579458f18",
+       "text": "warmer and the ground beneath her feet trembled with a subtle, rhythmic pulse—Ember's breathing, she realized. The witch's dwelling was carved into the mountain …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sed0c68d3b0e",
+   "repeat": false,
+   "window": "She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "trials": [
+    {
+     "trial_id": "sed0c68d3b0e-m",
+     "role": "main",
+     "target_id": "sed0c68d3b0e",
+     "options": [
+      {
+       "stim_id": "s65360f310e8",
+       "text": "themselves from the vessel. They moved with deliberate grace, as if the fog itself parted to allow their passage. Magdalena's hand froze on the lamp …"
+      },
+      {
+       "stim_id": "s090f78d599c",
+       "text": "itself from the mist, its presence both captivating and unsettling. The figure moved with a slow, deliberate pace, as if drawn to the lighthouse by …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda7583444be",
+   "repeat": true,
+   "window": "The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "preceding": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty.",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "trials": [
+    {
+     "trial_id": "sda7583444be-m",
+     "role": "main",
+     "target_id": "sda7583444be",
+     "options": [
+      {
+       "stim_id": "s9da8a7e7de3",
+       "text": "With a renewed sense of purpose, Julius began to assemble the components of his Time Machine. He scavenged parts from abandoned factories, raided libraries for forbidden knowledge, and conducted …"
+      },
+      {
+       "stim_id": "sa66c18766e6",
+       "text": "Julius meticulously gathered the materials he needed—rare minerals, advanced circuitry, and a mysterious crystal purported to stabilize temporal shifts. Each piece was carefully assembled into a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc3ec7113717",
+   "repeat": false,
+   "window": "She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "trials": [
+    {
+     "trial_id": "sc3ec7113717-m",
+     "role": "main",
+     "target_id": "sc3ec7113717",
+     "options": [
+      {
+       "stim_id": "s0832e5eaf46",
+       "text": "massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …"
+      },
+      {
+       "stim_id": "s14558f3fe02",
+       "text": "massive body contorting in ways she never thought possible, her flippers morphing into limbs that trembled with each step. The music seemed to be transforming …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8bfb4c2b9be",
+   "repeat": false,
+   "window": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "preceding": "",
+   "full": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "trials": [
+    {
+     "trial_id": "s8bfb4c2b9be-m",
+     "role": "main",
+     "target_id": "s8bfb4c2b9be",
+     "options": [
+      {
+       "stim_id": "sc6252414191",
+       "text": "them to create dishes that are not only delicious but also nourishing. People from nearby villages often come to her small cottage, seeking her culinary wisdom and the healing properties of her …"
+      },
+      {
+       "stim_id": "s280eb0a5c3d",
+       "text": "them to create dishes that are not only visually stunning, but also bursting with flavors that seem to transport those who taste them to a different world. The villagers would often gather at …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

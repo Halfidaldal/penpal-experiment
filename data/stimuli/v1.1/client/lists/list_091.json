@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 91,
+ "repeat_block_ids": [
+  "s97a19633022",
+  "s4d89c6647bf"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sb827c79fa38",
+   "repeat": false,
+   "window": "A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "trials": [
+    {
+     "trial_id": "sb827c79fa38-m",
+     "role": "main",
+     "target_id": "sb827c79fa38",
+     "options": [
+      {
+       "stim_id": "sa87479816a2",
+       "text": "insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the …"
+      },
+      {
+       "stim_id": "s9cce52d9042",
+       "text": "just chuckled and said that the foxes were old friends of his, and that they were actually quite friendly once you got to know them. The lobster …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s82156c7fe9d",
+   "repeat": false,
+   "window": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "preceding": "",
+   "full": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "trials": [
+    {
+     "trial_id": "s82156c7fe9d-m",
+     "role": "main",
+     "target_id": "s82156c7fe9d",
+     "options": [
+      {
+       "stim_id": "sf468a1943eb",
+       "text": "find an actual human here to talk instead of the wild animals.\" With a lot of wounds on her body, she slowly moved towards …"
+      },
+      {
+       "stim_id": "s55e88c7fa55",
+       "text": "discover the mystery of these woods.\" As she drew closer, Nate noticed her eyes, an uncommon shade of silvery blue that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sba52d87887c",
+   "repeat": false,
+   "window": "Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "preceding": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent.",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "trials": [
+    {
+     "trial_id": "sba52d87887c-m",
+     "role": "main",
+     "target_id": "sba52d87887c",
+     "options": [
+      {
+       "stim_id": "sfca5294cb86",
+       "text": "way that this was not actually happening. Marc had just imagined it, and decided that he was not going to …"
+      },
+      {
+       "stim_id": "s000b328f096",
+       "text": "taste of bird pee, which was quite unusual. John laughed so hard he nearly fell off a nearby acacia tree …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1d8ee0f55e7",
+   "repeat": false,
+   "window": "She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon.",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s1d8ee0f55e7-m",
+     "role": "main",
+     "target_id": "s1d8ee0f55e7",
+     "options": [
+      {
+       "stim_id": "sfba4b7fad84",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "s55f28053024",
+       "text": "seemed to glow faintly in the afternoon sun. The balloon drifted lower, descending toward the empty field beside the library. Without thinking, the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s98ea5532bfe",
+   "repeat": false,
+   "window": "Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "preceding": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice.",
+   "full": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice. Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "trials": [
+    {
+     "trial_id": "s98ea5532bfe-m",
+     "role": "main",
+     "target_id": "s98ea5532bfe",
+     "options": [
+      {
+       "stim_id": "s0f55d188061",
+       "text": "Disappointed but not discouraged, she climbed further up, and saw two tiny tits tattling on about some forest gossip. She asked, \"Pretty birds, will you be my …"
+      },
+      {
+       "stim_id": "s983638199b6",
+       "text": "The owl's frantic fluttering slowed, and it perched on a nearby branch, watching Lila with cautious eyes. To her surprise, a low, rumbling voice spoke …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s97a19633022",
+   "repeat": true,
+   "window": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "preceding": "",
+   "full": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "trials": [
+    {
+     "trial_id": "s97a19633022-m",
+     "role": "main",
+     "target_id": "s97a19633022",
+     "options": [
+      {
+       "stim_id": "s1e9cc0ba879",
+       "text": "valgkort laid out on the table. Sooooo many options. What would his mother say? Argh, it is of no use. The dilemma was even still thundering in his …"
+      },
+      {
+       "stim_id": "s36c689984a0",
+       "text": "eyes wandered to the old wooden chest in the corner, adorned with intricate carvings of Nordic patterns, a family heirloom that had been passed down …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": false,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "secc9c86b776",
+       "text": "snow would fall. The anticipation of their next adventure filled the car, a silent promise of more laughter and thrills to come. As they pulled into their driveway, the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saba49c6d13b",
+   "repeat": false,
+   "window": "Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark.",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "trials": [
+    {
+     "trial_id": "saba49c6d13b-m",
+     "role": "main",
+     "target_id": "saba49c6d13b",
+     "options": [
+      {
+       "stim_id": "s1ba7d8ad0a5",
+       "text": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship …"
+      },
+      {
+       "stim_id": "s747f940f43c",
+       "text": "But as the light swept across the water again, she saw that the shape was too low, too sleek, and it seemed to be moving with a purpose …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1b448439032",
+   "repeat": false,
+   "window": "I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "preceding": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus.",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "trials": [
+    {
+     "trial_id": "s1b448439032-m",
+     "role": "main",
+     "target_id": "s1b448439032",
+     "options": [
+      {
+       "stim_id": "s1de1c5b2fc5",
+       "text": "breathtakingly beautiful, a kaleidoscope of colors and lights that seemed to stretch on forever, and as we soared higher, the sound of sleigh bells and Santa …"
+      },
+      {
+       "stim_id": "sf0e233b29be",
+       "text": "as if the whole world was wrapped in a twinkling, shimmering blanket of holiday cheer. The reindeer flew smoothly through the starry sky, and Santa turned to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d89c6647bf",
+   "repeat": true,
+   "window": "The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "preceding": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened.",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "trials": [
+    {
+     "trial_id": "s4d89c6647bf-m",
+     "role": "main",
+     "target_id": "s4d89c6647bf",
+     "options": [
+      {
+       "stim_id": "s0fa3bb52c70",
+       "text": "chains of grief that had bound him since his apprentice's departure. This was no ordinary anger—this was the ancient fury of the mountain folk, the kind that forge …"
+      },
+      {
+       "stim_id": "s95b8224b0c9",
+       "text": "chains of betrayal. His fingers traced the engravings on a small, hidden chest beneath the rubble of his desk—the last gift from his apprentice. Inside, he found …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

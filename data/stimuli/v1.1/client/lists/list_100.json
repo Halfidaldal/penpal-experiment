@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 100,
+ "repeat_block_ids": [
+  "s9786607f78e",
+  "s5b660cf4e16"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sd56f9de239c",
+   "repeat": false,
+   "window": "The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. …",
+   "preceding": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future.",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. …",
+   "trials": [
+    {
+     "trial_id": "sd56f9de239c-m",
+     "role": "main",
+     "target_id": "sd56f9de239c",
+     "options": [
+      {
+       "stim_id": "s9dad7f81b0e",
+       "text": "Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The …"
+      },
+      {
+       "stim_id": "s8a34c65ba6c",
+       "text": "His profile, which featured a photo of him with a forced smile and a badly lit background, was constantly swiped left, and his attempts at charming the female ducks with his …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9d925343b10",
+   "repeat": false,
+   "window": "Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "preceding": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes.",
+   "full": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "trials": [
+    {
+     "trial_id": "s9d925343b10-m",
+     "role": "main",
+     "target_id": "s9d925343b10",
+     "options": [
+      {
+       "stim_id": "s38f10a8bbed",
+       "text": "Bloodlusted, he jumped the mother pig trying to rip her apart to pieces. Unbeknownst to him, dad pig …"
+      },
+      {
+       "stim_id": "s005cc26dc0b",
+       "text": "But then, a flicker of realization crossed his eyes. He stopped, tears mingling with the rain, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9786607f78e",
+   "repeat": true,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "sb21e3b9921f",
+       "text": "his new owner, someone who would take him on long walks, play fetch with him, and shower him with affection without …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f50e058b2c",
+   "repeat": false,
+   "window": "Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "preceding": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening.",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "trials": [
+    {
+     "trial_id": "s3f50e058b2c-m",
+     "role": "main",
+     "target_id": "s3f50e058b2c",
+     "options": [
+      {
+       "stim_id": "s5bfb7db982a",
+       "text": "map thus became the starting point of their next adventure. Only now they needed to decide how they were going …"
+      },
+      {
+       "stim_id": "s6037b09677c",
+       "text": "island was surrounded by a series of cryptic symbols and markings that seemed to dance across the parchment, as if …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1d8ee0f55e7",
+   "repeat": false,
+   "window": "She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon.",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s1d8ee0f55e7-m",
+     "role": "main",
+     "target_id": "s1d8ee0f55e7",
+     "options": [
+      {
+       "stim_id": "sfba4b7fad84",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "s36723c87d99",
+       "text": "she couldn't quite make out from her distance. The girl's curiosity piqued, she started to push her bike cautiously forward, her eyes never leaving …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s857771d247e",
+   "repeat": false,
+   "window": "Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "preceding": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness.",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness. Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "trials": [
+    {
+     "trial_id": "s857771d247e-m",
+     "role": "main",
+     "target_id": "s857771d247e",
+     "options": [
+      {
+       "stim_id": "s9cd7d6d3a56",
+       "text": "thinner and colder, until she finally reached a small hut. However, nobody was home. She tried to knock on the door and bang on the windows, but after a while, she …"
+      },
+      {
+       "stim_id": "s328cdc1f9e9",
+       "text": "warmer, and wisps of smoke curled between the rocks like phantom fingers beckoning her forward. When she finally reached Penelope's dwelling—a cottage built from …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s39a0f1f0a59",
+   "repeat": false,
+   "window": "Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "preceding": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field.",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "trials": [
+    {
+     "trial_id": "s39a0f1f0a59-m",
+     "role": "main",
+     "target_id": "s39a0f1f0a59",
+     "options": [
+      {
+       "stim_id": "s4105a9cae2f",
+       "text": "evolution that sets them apart from their kin. Yet Marcus had discovered something that troubled him during his years of ornithological research—a pattern that didn't fit the text …"
+      },
+      {
+       "stim_id": "s7670045860e",
+       "text": "their evolution, adapting to unique environments and challenges. Marcus pondered this as he walked through the field, the crunch of dried grass under his boots a rhythmic counterpoint …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5b660cf4e16",
+   "repeat": true,
+   "window": "It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "preceding": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first.",
+   "full": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first. It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "trials": [
+    {
+     "trial_id": "s5b660cf4e16-m",
+     "role": "main",
+     "target_id": "s5b660cf4e16",
+     "options": [
+      {
+       "stim_id": "scd552ce4cd3",
+       "text": "routes. Joe started noticing odd detours, sending him through busy highways or leading him to dead ends. Frustrated yet trusting, he followed Glitch's instructions. During …"
+      },
+      {
+       "stim_id": "s122801e0eda",
+       "text": "routes and training regimens. What began as minor inconveniences soon turned into full-blown detours and misguided workouts. Joe started to notice that his times were slipping …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65758ddd659",
+   "repeat": false,
+   "window": "As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "preceding": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives.",
+   "full": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "trials": [
+    {
+     "trial_id": "s65758ddd659-m",
+     "role": "main",
+     "target_id": "s65758ddd659",
+     "options": [
+      {
+       "stim_id": "sdcabedf53f3",
+       "text": "news that her father wasn't feeling well. The phone call left Dana with a heavy heart and a tangled web of emotions. She paced her small apartment, the city lights flick …"
+      },
+      {
+       "stim_id": "s35a278f23c4",
+       "text": "news that made everything more complicated. Her father had been diagnosed with early-stage Parkinson's. Her mother's voice had trembled on the phone, trying to stay …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": false,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "sd112f591704",
+       "text": "Determined, she pushed aside her fears and continued on. The old part of town was a labyrinth of forgotten buildings and overgrown pathways. As she approached the ancient library …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

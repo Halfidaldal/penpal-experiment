@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 100,
+ "repeat_block_ids": [
+  "s065cd0930d1",
+  "s45a470df302"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sffd31eeec24",
+   "repeat": false,
+   "window": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life. One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was …",
+   "preceding": "",
+   "full": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life. One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was …",
+   "trials": [
+    {
+     "trial_id": "sffd31eeec24-m",
+     "role": "main",
+     "target_id": "sffd31eeec24",
+     "options": [
+      {
+       "stim_id": "sf655626df0b",
+       "text": "anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only …"
+      },
+      {
+       "stim_id": "sc0ab5a6809a",
+       "text": "having a hard time getting over him and the memories they had shared back in their hometown. She had thought that moving abroad would help her move on, but the news of his …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8c157317124",
+   "repeat": false,
+   "window": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he …",
+   "preceding": "",
+   "full": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he …",
+   "trials": [
+    {
+     "trial_id": "s8c157317124-m",
+     "role": "main",
+     "target_id": "s8c157317124",
+     "options": [
+      {
+       "stim_id": "s2bd4a5f49b2",
+       "text": "jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly …"
+      },
+      {
+       "stim_id": "sb7e069837bc",
+       "text": "waded into the water without a second thought. The river was cold and swift, pulling at his small legs with greedy …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s065cd0930d1",
+   "repeat": true,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "trials": [
+    {
+     "trial_id": "s065cd0930d1-m",
+     "role": "main",
+     "target_id": "s065cd0930d1",
+     "options": [
+      {
+       "stim_id": "sb99c7f57476",
+       "text": "and discovered that it was a pill bug, rolled up tight. The ladybug told their friends that they had to save the poor creature. The rabbit and frog jumped into the …"
+      },
+      {
+       "stim_id": "sc6bfa83d881",
+       "text": "and landed on its rim. It was woven from willow, dark with river water, and it rocked gently in the current as though something inside were turning over in its sleep …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfd735b9201b",
+   "repeat": false,
+   "window": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "preceding": "",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "trials": [
+    {
+     "trial_id": "sfd735b9201b-m",
+     "role": "main",
+     "target_id": "sfd735b9201b",
+     "options": [
+      {
+       "stim_id": "s181c8b681c4",
+       "text": "you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the …"
+      },
+      {
+       "stim_id": "sb68aa663015",
+       "text": "you,\" the gull said, hopping closer on the wet cobblestones. \"Everyone else in this town gets to pretend they're clean. You at least wear your mess honestly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf6a3257a384",
+   "repeat": false,
+   "window": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "preceding": "",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "trials": [
+    {
+     "trial_id": "sf6a3257a384-m",
+     "role": "main",
+     "target_id": "sf6a3257a384",
+     "options": [
+      {
+       "stim_id": "s9373315ae0d",
+       "text": "in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I …"
+      },
+      {
+       "stim_id": "sc574052c08a",
+       "text": "rainy Tuesday afternoon, while Josh was balanced on the rolling ladder restocking the adventure shelf, I found …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb31fc713ff1",
+   "repeat": false,
+   "window": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …",
+   "preceding": "",
+   "full": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …",
+   "trials": [
+    {
+     "trial_id": "sb31fc713ff1-m",
+     "role": "main",
+     "target_id": "sb31fc713ff1",
+     "options": [
+      {
+       "stim_id": "sac696e7a288",
+       "text": "he had not given up on his dream of creating something for himself. \"I was wondering which, um, type of, um..\" She …"
+      },
+      {
+       "stim_id": "s0a4bb1f7d01",
+       "text": "there was something about Lila's hesitant smile that caught his attention, a spark that hinted at a depth he couldn't …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45a470df302",
+   "repeat": true,
+   "window": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "preceding": "",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "trials": [
+    {
+     "trial_id": "s45a470df302-m",
+     "role": "main",
+     "target_id": "s45a470df302",
+     "options": [
+      {
+       "stim_id": "s7737466f78f",
+       "text": "to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it …"
+      },
+      {
+       "stim_id": "sd111778f8e9",
+       "text": "to those who could hear it speak. But the tree spoke only in the language of rustling leaves, and no one in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf87c1bc35ce",
+   "repeat": false,
+   "window": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "preceding": "",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "trials": [
+    {
+     "trial_id": "sf87c1bc35ce-m",
+     "role": "main",
+     "target_id": "sf87c1bc35ce",
+     "options": [
+      {
+       "stim_id": "s7063463ba1b",
+       "text": "Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …"
+      },
+      {
+       "stim_id": "s4f48e836f2e",
+       "text": "but the soldiers in their shining armor,\" he warned, his voice echoing off the stone buildings. Mira's father was among those accused, and one fateful night …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd2e35a72ddb",
+   "repeat": false,
+   "window": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for …",
+   "preceding": "",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for …",
+   "trials": [
+    {
+     "trial_id": "sd2e35a72ddb-m",
+     "role": "main",
+     "target_id": "sd2e35a72ddb",
+     "options": [
+      {
+       "stim_id": "sa9a3792be6f",
+       "text": "survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …"
+      },
+      {
+       "stim_id": "sca3a584fa58",
+       "text": "existence itself. A bird removed from the sky does not merely lose a mode of transport—it loses the medium through which its body was designed to mean anything. The hollow bones …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scbb6907b8d6",
+   "repeat": false,
+   "window": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized …",
+   "preceding": "",
+   "full": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized …",
+   "trials": [
+    {
+     "trial_id": "scbb6907b8d6-m",
+     "role": "main",
+     "target_id": "scbb6907b8d6",
+     "options": [
+      {
+       "stim_id": "s59197bd8dff",
+       "text": "cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around …"
+      },
+      {
+       "stim_id": "s72cfbab217f",
+       "text": "cat. The Script was a laminated pitch, forty pages long, which Gohda recited door to door until his victims agreed to anything just to make him leave. By the first …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

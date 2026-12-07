@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 20,
+ "repeat_block_ids": [
+  "s74adaf91828",
+  "s45a470df302"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfc1197bb7dc",
+   "repeat": false,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "trials": [
+    {
+     "trial_id": "sfc1197bb7dc-m",
+     "role": "main",
+     "target_id": "sfc1197bb7dc",
+     "options": [
+      {
+       "stim_id": "sd09ed072a63",
+       "text": "how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he …"
+      },
+      {
+       "stim_id": "sdb555863c8f",
+       "text": "whether to feel afraid or elated. His knotted rope trembled in his hand, as if it too could sense that the numbers in his notebook had stopped meaning …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s715cbc98506",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "s715cbc98506-m",
+     "role": "main",
+     "target_id": "s715cbc98506",
+     "options": [
+      {
+       "stim_id": "sa1ec27fa2f3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "s0e55e4e71a6",
+       "text": "that seemed to lean in, as if listening to Cat's every thought. The air was thick with the scent of damp earth and decaying …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74adaf91828",
+   "repeat": true,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "trials": [
+    {
+     "trial_id": "s74adaf91828-m",
+     "role": "main",
+     "target_id": "s74adaf91828",
+     "options": [
+      {
+       "stim_id": "s0925b4cfa46",
+       "text": "pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms …"
+      },
+      {
+       "stim_id": "sd33b0c610c5",
+       "text": "pass through the Ring of Caps unless you can answer one question.\" Bob blinked, though the world blinked back at him …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se810dd94b95",
+   "repeat": false,
+   "window": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "preceding": "",
+   "full": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "trials": [
+    {
+     "trial_id": "se810dd94b95-m",
+     "role": "main",
+     "target_id": "se810dd94b95",
+     "options": [
+      {
+       "stim_id": "s08f8a772983",
+       "text": "then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up …"
+      },
+      {
+       "stim_id": "sea9a343655c",
+       "text": "when I woke up again, the udder was still there, and to my surprise, it was producing a steady stream of milk. I was shocked, confused, and a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45a470df302",
+   "repeat": true,
+   "window": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "preceding": "",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "trials": [
+    {
+     "trial_id": "s45a470df302-m",
+     "role": "main",
+     "target_id": "s45a470df302",
+     "options": [
+      {
+       "stim_id": "s7737466f78f",
+       "text": "to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it …"
+      },
+      {
+       "stim_id": "sd111778f8e9",
+       "text": "to those who could hear it speak. But the tree spoke only in the language of rustling leaves, and no one in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "sd99ae5ecb8d",
+       "text": "curiosity and a longing for adventure, decided it was time to uncover the truth. Armed with only a flickering lantern and her trusty notebook …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb31fc713ff1",
+   "repeat": false,
+   "window": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …",
+   "preceding": "",
+   "full": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …",
+   "trials": [
+    {
+     "trial_id": "sb31fc713ff1-m",
+     "role": "main",
+     "target_id": "sb31fc713ff1",
+     "options": [
+      {
+       "stim_id": "sac696e7a288",
+       "text": "he had not given up on his dream of creating something for himself. \"I was wondering which, um, type of, um..\" She …"
+      },
+      {
+       "stim_id": "s65f8457a1cc",
+       "text": "something about the way Lila held her paint-stained fingers — half-hidden in her sleeves, as if apologizing for the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s0eb3962ef6c",
+       "text": "forgotten forum thread, buried deep beneath years of newer posts. A retired nurse had written about a rare mountain herb …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s53dee5e1330",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …",
+   "trials": [
+    {
+     "trial_id": "s53dee5e1330-m",
+     "role": "main",
+     "target_id": "s53dee5e1330",
+     "options": [
+      {
+       "stim_id": "s6c8fe29b743",
+       "text": "glass was old, fogged at the edges, and tonight it seemed to catch the fading light strangely—holding it a moment too long, as if reluctant …"
+      },
+      {
+       "stim_id": "s2adc4d73e92",
+       "text": "flame took on the first match, blooming gold behind the great lens, and Magnus gave the mechanism its customary shove. Gears muttered awake …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd617f504340",
+   "repeat": false,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …",
+   "trials": [
+    {
+     "trial_id": "sd617f504340-m",
+     "role": "main",
+     "target_id": "sd617f504340",
+     "options": [
+      {
+       "stim_id": "s785ac548a5c",
+       "text": "this quest for what felt like an eternity, meeting many girls along the way, but none of them seemed quite right. He had almost given up hope when he heard about a …"
+      },
+      {
+       "stim_id": "s7babf480f63",
+       "text": "this quest for longer than anyone could remember, and the creatures had grown weary of watching him search. The fairy queen herself had scoured every kingdom from …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

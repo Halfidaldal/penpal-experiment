@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 27,
+ "repeat_block_ids": [
+  "s8249ccf511d",
+  "se77dd4bbbdb"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s9786607f78e",
+   "repeat": false,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "s651920b669f",
+       "text": "a new family who would appreciate and pamper him. At the retirement home, Pluto's gentle demeanor and playful spirit …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb2257ec7dd9",
+   "repeat": false,
+   "window": "However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "preceding": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon.",
+   "full": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "trials": [
+    {
+     "trial_id": "sb2257ec7dd9-m",
+     "role": "main",
+     "target_id": "sb2257ec7dd9",
+     "options": [
+      {
+       "stim_id": "sd4276319a70",
+       "text": "fast as ever. Outside the music was everywhere and it took over his body. Suddenly, he was dancing around the room and up the walls and his dream of dancing to …"
+      },
+      {
+       "stim_id": "s7b31654d6af",
+       "text": "the music grew louder in his ears. Following the sound, he found a group of street performers gathered in the schoolyard, captivating a small crowd with their …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45bca1de81e",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s45bca1de81e-m",
+     "role": "main",
+     "target_id": "s45bca1de81e",
+     "options": [
+      {
+       "stim_id": "sc20ae408f1f",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s0873693cc1a",
+       "text": "them. It was a small, glass bottle with a rolled-up piece of paper inside. Curious and a bit cautious, the rabbit used a stick …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s857771d247e",
+   "repeat": false,
+   "window": "Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "preceding": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness.",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness. Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "trials": [
+    {
+     "trial_id": "s857771d247e-m",
+     "role": "main",
+     "target_id": "s857771d247e",
+     "options": [
+      {
+       "stim_id": "s9cd7d6d3a56",
+       "text": "thinner and colder, until she finally reached a small hut. However, nobody was home. She tried to knock on the door and bang on the windows, but after a while, she …"
+      },
+      {
+       "stim_id": "s50e80f92ae1",
+       "text": "thick with magic, a shimmering mist swirling around her. Ember, the dragon, descended gracefully, flames flickering gently at the edges of his wings. Penelope stood …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8249ccf511d",
+   "repeat": true,
+   "window": "She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "preceding": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine.",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine. She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "trials": [
+    {
+     "trial_id": "s8249ccf511d-m",
+     "role": "main",
+     "target_id": "s8249ccf511d",
+     "options": [
+      {
+       "stim_id": "saf9add62917",
+       "text": "am fine, but thanks.\" The man looked amused at Mara, and then went inside again. Mara was relieved. But moments after he …"
+      },
+      {
+       "stim_id": "sb45d7de4ae9",
+       "text": "guess I could use a hand,\" she replied, managing a smile. The young man quickly retrieved a ladder from the side of the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7fb260774c6",
+   "repeat": false,
+   "window": "A thing Mia still struggled to talk about, even though five years had passed. The orb sat on a small velvet cushion beside her bunk, catching light in ways that defied physics—sometimes swirling sometimes glistening with more than twenty colours at once, truly a magnificent thing that orb. Pretty unreal actually, but Mia knew better than most that the line between illusion and reality was thinner than audiences believed. Tonight's performance in Prague would be special. …",
+   "preceding": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had were precious beyond measure—her grandmother's silk scarves that shimmered with impossible colors, a deck of cards so worn the edges felt like velvet, and most importantly the glass orb she got when her mother died from cancer.",
+   "full": "Mia the magnificent magician was born and raised in a circustruck in Amsterdam. The circus travels all over the world and Mia has therefore got to know a lot of different kind of people. Some more friendly than others. She has also learned a lot of culture and traditions of the different kind of people The canvas walls of her family's caravan still smelled faintly of greasepaint and sawdust, even after all these years. Mia ha d to have this smell in her nostrils to feel truly at home. She didn't have much growing up, but the things she had were precious beyond measure—her grandmother's silk scarves that shimmered with impossible colors, a deck of cards so worn the edges felt like velvet, and most importantly the glass orb she got when her mother died from cancer. A thing Mia still struggled to talk about, even though five years had passed. The orb sat on a small velvet cushion beside her bunk, catching light in ways that defied physics—sometimes swirling sometimes glistening with more than twenty colours at once, truly a magnificent thing that orb. Pretty unreal actually, but Mia knew better than most that the line between illusion and reality was thinner than audiences believed. Tonight's performance in Prague would be special. …",
+   "trials": [
+    {
+     "trial_id": "s7fb260774c6-m",
+     "role": "main",
+     "target_id": "s7fb260774c6",
+     "options": [
+      {
+       "stim_id": "s2ebf7736cc6",
+       "text": "Five newcomers had joined the troupe since last performance, and all of the audience were excited to get to know …"
+      },
+      {
+       "stim_id": "sc7a1d83f78d",
+       "text": "Mia had planned something truly spectacular, a trick that would leave the audience gasping and whispering about …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb95498d7cc3",
+   "repeat": false,
+   "window": "In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne.",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sb95498d7cc3-m",
+     "role": "main",
+     "target_id": "sb95498d7cc3",
+     "options": [
+      {
+       "stim_id": "sab899551989",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "s7b6920ae1d0",
+       "text": "has allowed humans to build sprawling cities, harness the power of the wind and sun, and even reach for the stars,\" Elara continued, her eyes shining with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": false,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "sc22a676f4f8",
+       "text": "snow would fall. Frida felt a thrill of anticipation, her heart warmed by the thought of the adventures to come. As they pulled into their driveway, the sky began to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s191ac3ddde7",
+   "repeat": false,
+   "window": "The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "trials": [
+    {
+     "trial_id": "s191ac3ddde7-m",
+     "role": "main",
+     "target_id": "s191ac3ddde7",
+     "options": [
+      {
+       "stim_id": "s6f9179a0531",
+       "text": "the old man's belongings. The thieves, realizing they were outmatched, began to back away. The leader of the thugs sneered and snarled, \"This isn't over …"
+      },
+      {
+       "stim_id": "s4544d2ab860",
+       "text": "the old man's wealth before the thieves could escape with it. The three attackers hesitated, calculating their odds against armed adventurers. One thief …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se77dd4bbbdb",
+   "repeat": true,
+   "window": "One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "trials": [
+    {
+     "trial_id": "se77dd4bbbdb-m",
+     "role": "main",
+     "target_id": "se77dd4bbbdb",
+     "options": [
+      {
+       "stim_id": "s2b61dbbf381",
+       "text": "local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus …"
+      },
+      {
+       "stim_id": "se1cb1b9728b",
+       "text": "race for a local council position, driven by a desire to make meaningful changes in his community. His platform focused on environmental reforms, inspired by his harrowing encounter with the sea …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

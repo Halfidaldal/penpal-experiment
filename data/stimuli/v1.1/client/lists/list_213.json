@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 213,
+ "repeat_block_ids": [
+  "sb0ceb46fa4d",
+  "s4d89c6647bf"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s561a932eb36",
+   "repeat": false,
+   "window": "Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "trials": [
+    {
+     "trial_id": "s561a932eb36-m",
+     "role": "main",
+     "target_id": "s561a932eb36",
+     "options": [
+      {
+       "stim_id": "se42e428d11e",
+       "text": "herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making …"
+      },
+      {
+       "stim_id": "s58d9ed75edf",
+       "text": "herself. As if fate had heard her wish, she stumbled upon an old, vintage camera lying half-hidden in the grass near …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1838f80f379",
+   "repeat": false,
+   "window": "The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air.",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "s1838f80f379-m",
+     "role": "main",
+     "target_id": "s1838f80f379",
+     "options": [
+      {
+       "stim_id": "sb0462ee4b08",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s69c7176b5b2",
+       "text": "that she hadn't felt in a long time. They began to chat, and Sofie found herself sharing stories and laughter with Magnus, the morning …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb827c79fa38",
+   "repeat": false,
+   "window": "A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "trials": [
+    {
+     "trial_id": "sb827c79fa38-m",
+     "role": "main",
+     "target_id": "sb827c79fa38",
+     "options": [
+      {
+       "stim_id": "sa87479816a2",
+       "text": "insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the …"
+      },
+      {
+       "stim_id": "s9b9713c5187",
+       "text": "reassured the mouse, suggesting they could perhaps talk to the foxes. \"They might let us pass if we explain our journey,\" the lobster said. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s666925485fa",
+   "repeat": false,
+   "window": "I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "trials": [
+    {
+     "trial_id": "s666925485fa-m",
+     "role": "main",
+     "target_id": "s666925485fa",
+     "options": [
+      {
+       "stim_id": "s68d74857105",
+       "text": "together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …"
+      },
+      {
+       "stim_id": "s9fdee449a93",
+       "text": "often joined me on imaginary quests during recess. Together, we would wield sticks as swords and pretend the playground was a vast kingdom in need of heroes. As we …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb0ceb46fa4d",
+   "repeat": true,
+   "window": "As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "preceding": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder.",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "trials": [
+    {
+     "trial_id": "sb0ceb46fa4d-m",
+     "role": "main",
+     "target_id": "sb0ceb46fa4d",
+     "options": [
+      {
+       "stim_id": "sead830f4498",
+       "text": "at the end of the brush, being lathered against the walls. His secret. His secret only. But problems arose the first day …"
+      },
+      {
+       "stim_id": "sba649079665",
+       "text": "on his fingertips, the way light would filter through canvas and cast shadows that told their own stories - these sensations …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1d8ee0f55e7",
+   "repeat": false,
+   "window": "She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "preceding": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon.",
+   "full": "A young girl, riding her bike down the main street, when she suddenly spots something very surprising on the horizon. She gets off of her bike, to fully take in the sight before her. The object, which had initially appeared as a mere speck, was now growing larger and more defined. It was an old-fashioned hot air balloon She gaped, as she had never seen one in real life. However, as the air balloon moved closer, she saw something just as strange in the basket an old trunk, adorned with intricate carvings and a large, rusted lock, sitting prominently in the center of the basket, surrounded by various strange and colorful items that …",
+   "trials": [
+    {
+     "trial_id": "s1d8ee0f55e7-m",
+     "role": "main",
+     "target_id": "s1d8ee0f55e7",
+     "options": [
+      {
+       "stim_id": "sfba4b7fad84",
+       "text": "glittered in the sunlight. Atop the trunk sat a very peculiar creature. Not quite human, but not like any other animal she had ever seen, dressed …"
+      },
+      {
+       "stim_id": "s70cc4945a8a",
+       "text": "she couldn't quite make out from her distance. Her curiosity piqued, she started walking closer to where the balloon was about to land, her heart …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": false,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "s72e1c184700",
+       "text": "and as the sun began to reach its peak, Theo would sit on the porch of his cabin, watching the forest come alive. The rustling of leaves, the chirping …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d89c6647bf",
+   "repeat": true,
+   "window": "The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "preceding": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened.",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "trials": [
+    {
+     "trial_id": "s4d89c6647bf-m",
+     "role": "main",
+     "target_id": "s4d89c6647bf",
+     "options": [
+      {
+       "stim_id": "s0fa3bb52c70",
+       "text": "chains of grief that had bound him since his apprentice's departure. This was no ordinary anger—this was the ancient fury of the mountain folk, the kind that forge …"
+      },
+      {
+       "stim_id": "scc5752755a8",
+       "text": "shackles of his own restraint, and the fury that had been simmering beneath the surface for so long now burst forth like a tempest, shaking the very foundations of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se77dd4bbbdb",
+   "repeat": false,
+   "window": "One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "preceding": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn.",
+   "full": "A young man called Magnus, who lives in Aarhus. He has a good reputation among his friends and he is widely considered a very good chap. He currently holds the title of prime minister in the local chess club, a position he earned through years of dedication and skill. Magnus's life, however, was about to take an unexpected turn. One evening he was so drunk after a night out with his friends that he accidentally fell into the sea, into a freezing world with savage waves. He was rescued in his own presidential yacht by a group of passing sailors. They pulled him aboard, drenched and shivering, and offered him warm blankets and a cup of strong, steaming tea. It was here that his career as a professional politician began. He gave up chess and got into politics, as he had an ambitious outlook. With no funding whatsoever, he is first in the …",
+   "trials": [
+    {
+     "trial_id": "se77dd4bbbdb-m",
+     "role": "main",
+     "target_id": "se77dd4bbbdb",
+     "options": [
+      {
+       "stim_id": "s2b61dbbf381",
+       "text": "local elections, surprising everyone with his charisma and grassroots approach. His speeches, filled with passion and a vision for a better community, resonate deeply with the people of Aarhus …"
+      },
+      {
+       "stim_id": "s7b543d9ad91",
+       "text": "polls for the upcoming municipal election. His near-death experience in the harbor had transformed him. Magnus spoke with a raw authenticity that resonated with voters—he talked about …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sed0c68d3b0e",
+   "repeat": false,
+   "window": "She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "trials": [
+    {
+     "trial_id": "sed0c68d3b0e-m",
+     "role": "main",
+     "target_id": "sed0c68d3b0e",
+     "options": [
+      {
+       "stim_id": "s65360f310e8",
+       "text": "themselves from the vessel. They moved with deliberate grace, as if the fog itself parted to allow their passage. Magdalena's hand froze on the lamp …"
+      },
+      {
+       "stim_id": "s37d19cb46cd",
+       "text": "a small, wooden chest from the vessel's hull, the figure's movements slow and deliberate as if trying not to disturb the misty veil that shrouded the …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

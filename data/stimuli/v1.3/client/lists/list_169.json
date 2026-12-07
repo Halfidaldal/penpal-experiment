@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 169,
+ "repeat_block_ids": [
+  "s9316ed2a42f",
+  "s6be2068b890"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s0eb713147f3",
+   "repeat": false,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end …",
+   "trials": [
+    {
+     "trial_id": "s0eb713147f3-m",
+     "role": "main",
+     "target_id": "s0eb713147f3",
+     "options": [
+      {
+       "stim_id": "sba25d9c6e4c",
+       "text": "of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …"
+      },
+      {
+       "stim_id": "s60eb32002de",
+       "text": "of the island, he found that his rope had run out long before the shoreline did. So he went home, begged a second coil …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9316ed2a42f",
+   "repeat": true,
+   "window": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "preceding": "",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "trials": [
+    {
+     "trial_id": "s9316ed2a42f-m",
+     "role": "main",
+     "target_id": "s9316ed2a42f",
+     "options": [
+      {
+       "stim_id": "s9c2ec174603",
+       "text": "is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …"
+      },
+      {
+       "stim_id": "s70d5d19ef30",
+       "text": "was the norm in this peculiar household, where the cat/dog, named Whiskers/Paw, would spend its days …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9d5050516cc",
+   "repeat": false,
+   "window": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "preceding": "",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink …",
+   "trials": [
+    {
+     "trial_id": "s9d5050516cc-m",
+     "role": "main",
+     "target_id": "s9d5050516cc",
+     "options": [
+      {
+       "stim_id": "sa477b92000f",
+       "text": "sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …"
+      },
+      {
+       "stim_id": "s214b64108cf",
+       "text": "dawn with trembling petals, each one glowing as if it had stolen a secret from the sunrise. The maiden stepped carefully …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sccde0946745",
+   "repeat": false,
+   "window": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "preceding": "",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "trials": [
+    {
+     "trial_id": "sccde0946745-m",
+     "role": "main",
+     "target_id": "sccde0946745",
+     "options": [
+      {
+       "stim_id": "sc1286a48ac1",
+       "text": "having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was …"
+      },
+      {
+       "stim_id": "s2e9d2f1784e",
+       "text": "a house that floated. In his dream it was no ordinary house, but a small round hut of woven reeds, rocking gently on the pond like a cradle, with a little …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac9a0010f8e",
+   "repeat": false,
+   "window": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "preceding": "",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "trials": [
+    {
+     "trial_id": "sac9a0010f8e-m",
+     "role": "main",
+     "target_id": "sac9a0010f8e",
+     "options": [
+      {
+       "stim_id": "s6c96c9e3357",
+       "text": "hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi …"
+      },
+      {
+       "stim_id": "sbafc735bee3",
+       "text": "crime. Nobody in Eldergrove could say what the sorcerer had done, only that the corgi never went hungry, never got …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5bd970256a5",
+   "repeat": false,
+   "window": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne …",
+   "preceding": "",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne …",
+   "trials": [
+    {
+     "trial_id": "s5bd970256a5-m",
+     "role": "main",
+     "target_id": "s5bd970256a5",
+     "options": [
+      {
+       "stim_id": "s55fd5967dc6",
+       "text": "said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …"
+      },
+      {
+       "stim_id": "sf41a6c3172e",
+       "text": "'s words, decided to show him her latest invention, a small drone designed to monitor and preserve the forest ecosystem, and Thorne was …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s7b747037afa",
+       "text": "forgotten journal article about an old treatment, a tincture made from a mountain herb that only bloomed for a few days …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6be2068b890",
+   "repeat": true,
+   "window": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "preceding": "",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "trials": [
+    {
+     "trial_id": "s6be2068b890-m",
+     "role": "main",
+     "target_id": "s6be2068b890",
+     "options": [
+      {
+       "stim_id": "s630677e0773",
+       "text": "d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on …"
+      },
+      {
+       "stim_id": "s20901d9165e",
+       "text": "d, though no single bird could have seen the whole shape they made. He stood at the edge of his father's farm with a broken kite in one hand …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s66e13eaf984",
+   "repeat": false,
+   "window": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life …",
+   "preceding": "",
+   "full": "Love. Deep love. It began when opposites meet. \"Hi..\", \"What can I help you with\". \"I have some.. Issues, I need help sorting out,\" she replied hesitantly. Her name was Lila, a painter who found it easier to express herself through colors rather than words. The man was hesitant, as he had things to do. A lady sitting at another table glared, irritated. He was a creative mind and entrepreneur at heart, but life …",
+   "trials": [
+    {
+     "trial_id": "s66e13eaf984-m",
+     "role": "main",
+     "target_id": "s66e13eaf984",
+     "options": [
+      {
+       "stim_id": "s7c325984bbd",
+       "text": "had settled him into a routine of predictability. His name was Ethan, and as a graphic designer, he often found himself mediating between creative whims and client demands. Yet …"
+      },
+      {
+       "stim_id": "s055527bf150",
+       "text": "had a way of pressing his dreams into the small corners of his day. His name was Daniel, and the little repair shop he ran on Alder Street kept him busy from sunrise until …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s261986e72c3",
+   "repeat": false,
+   "window": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "preceding": "",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "trials": [
+    {
+     "trial_id": "s261986e72c3-m",
+     "role": "main",
+     "target_id": "s261986e72c3",
+     "options": [
+      {
+       "stim_id": "s2a65643aed3",
+       "text": "the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila …"
+      },
+      {
+       "stim_id": "s7e45d6314c3",
+       "text": "the delicate petals, and as soon as she did, the flower began to glow even brighter, filling the air around her with a soft, ethereal light and a sweet …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

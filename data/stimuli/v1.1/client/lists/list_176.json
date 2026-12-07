@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 176,
+ "repeat_block_ids": [
+  "s45bca1de81e",
+  "sed0c68d3b0e"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sba52d87887c",
+   "repeat": false,
+   "window": "Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "preceding": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent.",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "trials": [
+    {
+     "trial_id": "sba52d87887c-m",
+     "role": "main",
+     "target_id": "sba52d87887c",
+     "options": [
+      {
+       "stim_id": "sfca5294cb86",
+       "text": "way that this was not actually happening. Marc had just imagined it, and decided that he was not going to …"
+      },
+      {
+       "stim_id": "s8f400534ab3",
+       "text": "taste, which made Marc feel quite embarrassed. John laughed so hard he nearly fell off the elephant's back …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45bca1de81e",
+   "repeat": true,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s45bca1de81e-m",
+     "role": "main",
+     "target_id": "s45bca1de81e",
+     "options": [
+      {
+       "stim_id": "sc20ae408f1f",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s632878cf7eb",
+       "text": "them. It was an old, weathered map, its edges frayed and dotted with stains. The rabbit picked it up, curious, and the friends …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4cd42fd384e",
+   "repeat": false,
+   "window": "It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "preceding": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love.",
+   "full": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love. It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "trials": [
+    {
+     "trial_id": "s4cd42fd384e-m",
+     "role": "main",
+     "target_id": "s4cd42fd384e",
+     "options": [
+      {
+       "stim_id": "s08f9d1d46b7",
+       "text": "coffee cup. I stood close to him as he took a seat in the café, while I waited for my drink. That was the first time we met eyes …"
+      },
+      {
+       "stim_id": "sbbed455fb64",
+       "text": "paper cup he cradled in both hands. He turned, and our eyes met for just a second—long enough for me to feel something shift in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s645636e6328",
+   "repeat": false,
+   "window": "Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "preceding": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something.",
+   "full": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something. Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "trials": [
+    {
+     "trial_id": "s645636e6328-m",
+     "role": "main",
+     "target_id": "s645636e6328",
+     "options": [
+      {
+       "stim_id": "sa27b6be2623",
+       "text": "seemed to change in character. Just the slightest. Enough to feel it without being able to point out quite what had changed. But something had …"
+      },
+      {
+       "stim_id": "s7066399fc71",
+       "text": "intensified, closer now, like a whisper reaching into the room itself. Curiosity battled with fear, urging the listener to find the source and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0e429609a16",
+   "repeat": false,
+   "window": "She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "preceding": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters.",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "trials": [
+    {
+     "trial_id": "s0e429609a16-m",
+     "role": "main",
+     "target_id": "s0e429609a16",
+     "options": [
+      {
+       "stim_id": "s1daa369f070",
+       "text": "and kept moving closer and closer. It was not until the ominous giant suddenly stopped. Something was wrong and she …"
+      },
+      {
+       "stim_id": "s1f0fe5216b4",
+       "text": "its black sails billowing in a wind that Maris couldn't feel, even though she stood at the edge of the lantern room …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5a5bce54803",
+   "repeat": false,
+   "window": "They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "preceding": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom.",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "trials": [
+    {
+     "trial_id": "s5a5bce54803-m",
+     "role": "main",
+     "target_id": "s5a5bce54803",
+     "options": [
+      {
+       "stim_id": "s26d8f0d6b98",
+       "text": "their unity and to represent the light and hope that were so inherent to the kingdom's community. People admired the two princesses and held …"
+      },
+      {
+       "stim_id": "sb8c78cd17e0",
+       "text": "the ancient magic that flowed through their royal bloodline. It was whispered in the castle halls that every hundred years, two sisters born …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4667ca93794",
+   "repeat": false,
+   "window": "But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "preceding": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages.",
+   "full": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "trials": [
+    {
+     "trial_id": "s4667ca93794-m",
+     "role": "main",
+     "target_id": "s4667ca93794",
+     "options": [
+      {
+       "stim_id": "s4ebd0fb6b5d",
+       "text": "regret his decision for a moment. The city's vibrant atmosphere and the warmth of its people quickly made him feel at home. Every day, he would visit cafes, parks …"
+      },
+      {
+       "stim_id": "sdcd6bbf0dc9",
+       "text": "regret his decision, for the city's charming canals, vibrant markets, and friendly locals soon won him over, and he found himself struck by the melodic sound of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s39a0f1f0a59",
+   "repeat": false,
+   "window": "Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "preceding": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field.",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "trials": [
+    {
+     "trial_id": "s39a0f1f0a59-m",
+     "role": "main",
+     "target_id": "s39a0f1f0a59",
+     "options": [
+      {
+       "stim_id": "s4105a9cae2f",
+       "text": "evolution that sets them apart from their kin. Yet Marcus had discovered something that troubled him during his years of ornithological research—a pattern that didn't fit the text …"
+      },
+      {
+       "stim_id": "s7670045860e",
+       "text": "their evolution, adapting to unique environments and challenges. Marcus pondered this as he walked through the field, the crunch of dried grass under his boots a rhythmic counterpoint …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sed0c68d3b0e",
+   "repeat": true,
+   "window": "She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "trials": [
+    {
+     "trial_id": "sed0c68d3b0e-m",
+     "role": "main",
+     "target_id": "sed0c68d3b0e",
+     "options": [
+      {
+       "stim_id": "s65360f310e8",
+       "text": "themselves from the vessel. They moved with deliberate grace, as if the fog itself parted to allow their passage. Magdalena's hand froze on the lamp …"
+      },
+      {
+       "stim_id": "sc18ce94166e",
+       "text": "itself from the vessel, its movements slow and deliberate as it stepped onto the rocky beach. Magdalena's heart, long accustomed to the rhythmic pulse …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5b660cf4e16",
+   "repeat": false,
+   "window": "It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "preceding": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first.",
+   "full": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first. It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "trials": [
+    {
+     "trial_id": "s5b660cf4e16-m",
+     "role": "main",
+     "target_id": "s5b660cf4e16",
+     "options": [
+      {
+       "stim_id": "scd552ce4cd3",
+       "text": "routes. Joe started noticing odd detours, sending him through busy highways or leading him to dead ends. Frustrated yet trusting, he followed Glitch's instructions. During …"
+      },
+      {
+       "stim_id": "sd5323beb8c5",
+       "text": "routes and workouts. What started as minor annoyances—like suggesting an extra mile or two on a short run—soon turned into outright sabotage. Glitch began to lead Joe …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

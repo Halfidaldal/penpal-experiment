@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 11,
+ "repeat_block_ids": [
+  "s8249ccf511d",
+  "sc3ec7113717"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s4bb2fe6cf41",
+   "repeat": false,
+   "window": "However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "preceding": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to.",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "trials": [
+    {
+     "trial_id": "s4bb2fe6cf41-m",
+     "role": "main",
+     "target_id": "s4bb2fe6cf41",
+     "options": [
+      {
+       "stim_id": "sd8136369768",
+       "text": "go straight back home, but realized that he didn't know what way to go. He tried to use his nose, but the many smells of the city …"
+      },
+      {
+       "stim_id": "s790e6a90420",
+       "text": "go home now. His adventure had turned scary, and suddenly the cozy house with his soft bed seemed like the best place in the world …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s709a9374390",
+   "repeat": false,
+   "window": "But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "preceding": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life.",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "trials": [
+    {
+     "trial_id": "s709a9374390-m",
+     "role": "main",
+     "target_id": "s709a9374390",
+     "options": [
+      {
+       "stim_id": "sf424ae91f05",
+       "text": "kill the poor with the insane amounts of unchecked money that they have and finally begin the final human techno dark age. They will buy …"
+      },
+      {
+       "stim_id": "sdcb0b8d02fe",
+       "text": "fund initiatives and charities directly, ensuring the money goes where it's needed most, bypassing bureaucratic inefficiencies. This way …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb2257ec7dd9",
+   "repeat": false,
+   "window": "However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "preceding": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon.",
+   "full": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday he was once again forced back into the classroom of the gruesome teacher. He tried his best to sit still but the rhythm in his body would not be contained. It seemed like music was playing outside, and the urge to dance became stronger and stronger. He asked to go to the bathroom, and ran out of the classroom as …",
+   "trials": [
+    {
+     "trial_id": "sb2257ec7dd9-m",
+     "role": "main",
+     "target_id": "sb2257ec7dd9",
+     "options": [
+      {
+       "stim_id": "sd4276319a70",
+       "text": "fast as ever. Outside the music was everywhere and it took over his body. Suddenly, he was dancing around the room and up the walls and his dream of dancing to …"
+      },
+      {
+       "stim_id": "sb03273d7fc1",
+       "text": "fast as his legs could carry him. Following the sound of music, Flipflop discovered a group of street dancers performing in the schoolyard. Their moves were …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s666925485fa",
+   "repeat": false,
+   "window": "I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "trials": [
+    {
+     "trial_id": "s666925485fa-m",
+     "role": "main",
+     "target_id": "s666925485fa",
+     "options": [
+      {
+       "stim_id": "s68d74857105",
+       "text": "together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …"
+      },
+      {
+       "stim_id": "sbb21ffb26db",
+       "text": "adventures. We would spend hours by the creek behind his house, inventing elaborate games where we were explorers discovering new lands or knights defending kingdoms …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8249ccf511d",
+   "repeat": true,
+   "window": "She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "preceding": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine.",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine. She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "trials": [
+    {
+     "trial_id": "s8249ccf511d-m",
+     "role": "main",
+     "target_id": "s8249ccf511d",
+     "options": [
+      {
+       "stim_id": "saf9add62917",
+       "text": "am fine, but thanks.\" The man looked amused at Mara, and then went inside again. Mara was relieved. But moments after he …"
+      },
+      {
+       "stim_id": "s2612836a623",
+       "text": "seem to have taken an unexpected detour,\" she replied with a wry smile. With cautious movements, she maneuvered herself …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f50e058b2c",
+   "repeat": false,
+   "window": "Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "preceding": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening.",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "trials": [
+    {
+     "trial_id": "s3f50e058b2c-m",
+     "role": "main",
+     "target_id": "s3f50e058b2c",
+     "options": [
+      {
+       "stim_id": "s5bfb7db982a",
+       "text": "map thus became the starting point of their next adventure. Only now they needed to decide how they were going …"
+      },
+      {
+       "stim_id": "s46d4731cc3c",
+       "text": "island was marked with a strange symbol—a spiral intertwined with what looked like three stars. Mia traced her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a332b3eb5",
+   "repeat": false,
+   "window": "Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "preceding": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny.",
+   "full": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny. Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "trials": [
+    {
+     "trial_id": "se1a332b3eb5-m",
+     "role": "main",
+     "target_id": "se1a332b3eb5",
+     "options": [
+      {
+       "stim_id": "sa221aab9298",
+       "text": "and decided to join forces with Silly Billy, using her quick wit and his carefree nature to devise a plan to outsmart Gohda and bring prosperity back to the …"
+      },
+      {
+       "stim_id": "s137213d350f",
+       "text": "because she tried to explain the concept of a mortgage to Silly Billy, using a cat toy as a metaphor, which only resulted in Billy getting more confused and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc3ec7113717",
+   "repeat": true,
+   "window": "She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "trials": [
+    {
+     "trial_id": "sc3ec7113717-m",
+     "role": "main",
+     "target_id": "sc3ec7113717",
+     "options": [
+      {
+       "stim_id": "s0832e5eaf46",
+       "text": "massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …"
+      },
+      {
+       "stim_id": "seacd1aa0e78",
+       "text": "massive body somehow compressing, morphing into a form that could fit through the narrow doorway of the lighthouse. As she stood upright on unsteady legs, the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s39a0f1f0a59",
+   "repeat": false,
+   "window": "Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "preceding": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field.",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on land with such commitment that their wings became vestigial whispers of what once was. The penguin trades air for ocean depths. The ostrich, speed across savanna. these birds are what bats are to mammals: while fundamentally the same general type of creature, they have made a drastic change in the progress of …",
+   "trials": [
+    {
+     "trial_id": "s39a0f1f0a59-m",
+     "role": "main",
+     "target_id": "s39a0f1f0a59",
+     "options": [
+      {
+       "stim_id": "s4105a9cae2f",
+       "text": "evolution that sets them apart from their kin. Yet Marcus had discovered something that troubled him during his years of ornithological research—a pattern that didn't fit the text …"
+      },
+      {
+       "stim_id": "s7a8ff5def9e",
+       "text": "their evolution, redefining what it means to thrive within their niches. Marcus pondered this as he wandered the woods, contemplating how a change of environment could lead to such …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": false,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "s76d35be9810",
+       "text": "as he tended to his small vegetable garden, nurturing the young sprouts that promised a future harvest. In the afternoons, Theo would often explore deeper …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

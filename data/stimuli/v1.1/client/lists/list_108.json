@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 108,
+ "repeat_block_ids": [
+  "sb1f05e4f364",
+  "sed0c68d3b0e"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sb1f05e4f364",
+   "repeat": true,
+   "window": "Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "preceding": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard.",
+   "full": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard. Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "trials": [
+    {
+     "trial_id": "sb1f05e4f364-m",
+     "role": "main",
+     "target_id": "sb1f05e4f364",
+     "options": [
+      {
+       "stim_id": "s637e4bc046f",
+       "text": "bathwater of the blessed prophetess is a rite reserved only for the epic Mallards of the sanctuary. And you thought you could control the magic? What powers were you hoping to …"
+      },
+      {
+       "stim_id": "s9a018c52067",
+       "text": "Royal Pond without permission,\" Alfred continued. \"Such audacity shall not go unpunished.\" The accused duck lifted his eyes, defiance glinting despite his worn appearance …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4bb2fe6cf41",
+   "repeat": false,
+   "window": "However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "preceding": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to.",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "trials": [
+    {
+     "trial_id": "s4bb2fe6cf41-m",
+     "role": "main",
+     "target_id": "s4bb2fe6cf41",
+     "options": [
+      {
+       "stim_id": "sd8136369768",
+       "text": "go straight back home, but realized that he didn't know what way to go. He tried to use his nose, but the many smells of the city …"
+      },
+      {
+       "stim_id": "sf4dbd6eceea",
+       "text": "find a place to hide. His tiny heart raced as he darted into a nearby alley, where he found a hidden nook behind a stack of old …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "see5541a4b3c",
+   "repeat": false,
+   "window": "Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "A girl with a dream, many moons ago, a young maiden lived in a tower.",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "see5541a4b3c-m",
+     "role": "main",
+     "target_id": "see5541a4b3c",
+     "options": [
+      {
+       "stim_id": "sb46cd8c594d",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "se1e8cd98f3a",
+       "text": "cottage, smoke was rising from the chimney, and the sound of someone humming a gentle tune could be heard coming …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5a5bce54803",
+   "repeat": false,
+   "window": "They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "preceding": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom.",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "trials": [
+    {
+     "trial_id": "s5a5bce54803-m",
+     "role": "main",
+     "target_id": "s5a5bce54803",
+     "options": [
+      {
+       "stim_id": "s26d8f0d6b98",
+       "text": "their unity and to represent the light and hope that were so inherent to the kingdom's community. People admired the two princesses and held …"
+      },
+      {
+       "stim_id": "sc8fc8a029bf",
+       "text": "their royal lineage. Despite their differences, they were inseparable, sharing a bond that was unbreakable. One day, a mysterious old woman …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc149409d585",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "trials": [
+    {
+     "trial_id": "sc149409d585-m",
+     "role": "main",
+     "target_id": "sc149409d585",
+     "options": [
+      {
+       "stim_id": "s61711e09fda",
+       "text": "required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …"
+      },
+      {
+       "stim_id": "s0bfa1afd463",
+       "text": "held the village together in ways beyond mere structure. The mathematicians scoffed at superstition, yet even they noticed peculiar …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f50e058b2c",
+   "repeat": false,
+   "window": "Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "preceding": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening.",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "trials": [
+    {
+     "trial_id": "s3f50e058b2c-m",
+     "role": "main",
+     "target_id": "s3f50e058b2c",
+     "options": [
+      {
+       "stim_id": "s5bfb7db982a",
+       "text": "map thus became the starting point of their next adventure. Only now they needed to decide how they were going …"
+      },
+      {
+       "stim_id": "s27c339cd111",
+       "text": "island was surrounded by intricate symbols and mysterious writings that seemed to dance across the parchment in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb95498d7cc3",
+   "repeat": false,
+   "window": "In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne.",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sb95498d7cc3-m",
+     "role": "main",
+     "target_id": "sb95498d7cc3",
+     "options": [
+      {
+       "stim_id": "sab899551989",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "s39eb7812ff0",
+       "text": "we've achieved!\" She gestured towards her latest invention, a device that could control weather patterns. Thorne chuckled softly, his branches rustling like …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sed0c68d3b0e",
+   "repeat": true,
+   "window": "She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "trials": [
+    {
+     "trial_id": "sed0c68d3b0e-m",
+     "role": "main",
+     "target_id": "sed0c68d3b0e",
+     "options": [
+      {
+       "stim_id": "s65360f310e8",
+       "text": "themselves from the vessel. They moved with deliberate grace, as if the fog itself parted to allow their passage. Magdalena's hand froze on the lamp …"
+      },
+      {
+       "stim_id": "s090f78d599c",
+       "text": "itself from the mist, its presence both captivating and unsettling. The figure moved with a slow, deliberate pace, as if drawn to the lighthouse by …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s191ac3ddde7",
+   "repeat": false,
+   "window": "The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …",
+   "trials": [
+    {
+     "trial_id": "s191ac3ddde7-m",
+     "role": "main",
+     "target_id": "s191ac3ddde7",
+     "options": [
+      {
+       "stim_id": "s6f9179a0531",
+       "text": "the old man's belongings. The thieves, realizing they were outmatched, began to back away. The leader of the thugs sneered and snarled, \"This isn't over …"
+      },
+      {
+       "stim_id": "s7f89c2b657a",
+       "text": "the old man's property, and now stood protectively over him, a barrier between the would-be thieves and their potential victim. The thieves, realizing …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb53f5364e3a",
+   "repeat": false,
+   "window": "Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "trials": [
+    {
+     "trial_id": "sb53f5364e3a-m",
+     "role": "main",
+     "target_id": "sb53f5364e3a",
+     "options": [
+      {
+       "stim_id": "s93872a3fb52",
+       "text": "from the harsh realities of growing up. As the years passed, the farm struggled, and the town began to shrink as more and more people moved away in search of better opportunities …"
+      },
+      {
+       "stim_id": "s3d229491503",
+       "text": "from the harsh realities that crept into our town. The war my grandfather had died in seemed distant in those books, but now whispers of another conflict traveled through the …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

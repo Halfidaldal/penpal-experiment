@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 156,
+ "repeat_block_ids": [
+  "s852f6503540",
+  "s49980e290cb"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s1074496c6bd",
+   "repeat": false,
+   "window": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was …",
+   "preceding": "",
+   "full": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was …",
+   "trials": [
+    {
+     "trial_id": "s1074496c6bd-m",
+     "role": "main",
+     "target_id": "s1074496c6bd",
+     "options": [
+      {
+       "stim_id": "scf54086d118",
+       "text": "used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected …"
+      },
+      {
+       "stim_id": "sfe019d2812e",
+       "text": "determined not to let her stench ruin another perfectly good introduction. Every time she saw a bird gag on a branch or a rabbit faint dramatically into a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s065cd0930d1",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …",
+   "trials": [
+    {
+     "trial_id": "s065cd0930d1-m",
+     "role": "main",
+     "target_id": "s065cd0930d1",
+     "options": [
+      {
+       "stim_id": "sb99c7f57476",
+       "text": "and discovered that it was a pill bug, rolled up tight. The ladybug told their friends that they had to save the poor creature. The rabbit and frog jumped into the …"
+      },
+      {
+       "stim_id": "sc6bfa83d881",
+       "text": "and landed on its rim. It was woven from willow, dark with river water, and it rocked gently in the current as though something inside were turning over in its sleep …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6e587cc9830",
+   "repeat": false,
+   "window": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive …",
+   "preceding": "",
+   "full": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive …",
+   "trials": [
+    {
+     "trial_id": "s6e587cc9830-m",
+     "role": "main",
+     "target_id": "s6e587cc9830",
+     "options": [
+      {
+       "stim_id": "s77a291b4a49",
+       "text": "preparations. He researched every little detail of the process to optimize his knitting speed. His peers looked at his dedication and thought \"there's no way I'm gonna …"
+      },
+      {
+       "stim_id": "s4547307ad0c",
+       "text": "research on the history of knitting, from its origins in ancient civilizations to its modern-day applications in fashion and art. With a newfound appreciation for the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s852f6503540",
+   "repeat": true,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "trials": [
+    {
+     "trial_id": "s852f6503540-m",
+     "role": "main",
+     "target_id": "s852f6503540",
+     "options": [
+      {
+       "stim_id": "se4241e85497",
+       "text": "one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …"
+      },
+      {
+       "stim_id": "s56c7182b4cd",
+       "text": "but she didn't want to disturb Mrs Jenkins, who was still recovering from a bad flu, so she decided to venture out to the local shops, wrapping her scarf tightly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13cd202b519",
+   "repeat": false,
+   "window": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "preceding": "",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "trials": [
+    {
+     "trial_id": "s13cd202b519-m",
+     "role": "main",
+     "target_id": "s13cd202b519",
+     "options": [
+      {
+       "stim_id": "s304121bb44a",
+       "text": "majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …"
+      },
+      {
+       "stim_id": "s88b7933d334",
+       "text": "oldest of them was Mara Venn, keeper of the lighthouse and collector of all things broken by the sea. Every morning, before the fishermen pulled their boats …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s49980e290cb",
+   "repeat": true,
+   "window": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "preceding": "",
+   "full": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "trials": [
+    {
+     "trial_id": "s49980e290cb-m",
+     "role": "main",
+     "target_id": "s49980e290cb",
+     "options": [
+      {
+       "stim_id": "s4a92e51e7af",
+       "text": "the measures to improve his life, and the lives of those around him. After years of seeking, eventually Thaddeus found the secret to greatness …"
+      },
+      {
+       "stim_id": "s71e08650eec",
+       "text": "what lay beyond the borders of his little town, beyond the fields where the same crows gathered every morning, beyond the gray factory chimneys …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6fee72f51cc",
+   "repeat": false,
+   "window": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "preceding": "",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams as deep. Born in a small coastal village, Eliana spent her childhood gazing at water. Growing up, she dreamed of travelling across to visit the land beyond, full of new people. A land with big mountains and majestic forests, where the air was crisp and the skies were clear. Her village, though quaint and charming, felt too small to contain her spirit. Every evening, as …",
+   "trials": [
+    {
+     "trial_id": "s6fee72f51cc-m",
+     "role": "main",
+     "target_id": "s6fee72f51cc",
+     "options": [
+      {
+       "stim_id": "sca3839237d1",
+       "text": "she worked in the tavern, she looked longingly at the windows facing the ocean. Then one day a mysterious man entered the …"
+      },
+      {
+       "stim_id": "s2c28551b5a8",
+       "text": "the sun dipped into the sea, casting a warm orange glow over the village, Eliana would feel an insatiable longing to break …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s480483001df",
+   "repeat": false,
+   "window": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "preceding": "",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "trials": [
+    {
+     "trial_id": "s480483001df-m",
+     "role": "main",
+     "target_id": "s480483001df",
+     "options": [
+      {
+       "stim_id": "scf2655d0f90",
+       "text": "and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did …"
+      },
+      {
+       "stim_id": "s8bb16c2f1bf",
+       "text": "dotted with rusting hulks of ships, their masts like skeletal fingers reaching for the sky. Maris felt a shiver run …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7ec419dfb97",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "trials": [
+    {
+     "trial_id": "s7ec419dfb97-m",
+     "role": "main",
+     "target_id": "s7ec419dfb97",
+     "options": [
+      {
+       "stim_id": "s4613909c9eb",
+       "text": "but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and …"
+      },
+      {
+       "stim_id": "s8e45e1dbc19",
+       "text": "but only three of the forty soldiers returned, and none of them ever spoke a word about what they had seen. One went mad, another took holy orders, and the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7fa35bbf24f",
+   "repeat": false,
+   "window": "Landscape, there lived a poor farmer with three adventurous daughters who hated their small and limited life in the village. Each daughter possessed a unique dream. Ella, the eldest, yearned to explore distant lands across the sea. Maren, the middle child, hoped to uncover the secrets of the dark forests, which lay beyond the southern mountain and were rumoured to still be the domain of the old gods and spirits. …",
+   "preceding": "",
+   "full": "Landscape, there lived a poor farmer with three adventurous daughters who hated their small and limited life in the village. Each daughter possessed a unique dream. Ella, the eldest, yearned to explore distant lands across the sea. Maren, the middle child, hoped to uncover the secrets of the dark forests, which lay beyond the southern mountain and were rumoured to still be the domain of the old gods and spirits. …",
+   "trials": [
+    {
+     "trial_id": "s7fa35bbf24f-m",
+     "role": "main",
+     "target_id": "s7fa35bbf24f",
+     "options": [
+      {
+       "stim_id": "s52beedafd4f",
+       "text": "Meanwhile, Liora, the youngest, had a heart set on unraveling the mysteries of the stars, believing they held keys to untold wisdom and power. One day …"
+      },
+      {
+       "stim_id": "sbefa5fe79f1",
+       "text": "And Lise, the youngest, wanted neither sea nor forest but something no one in the village could name—a life where every morning held a question worth …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

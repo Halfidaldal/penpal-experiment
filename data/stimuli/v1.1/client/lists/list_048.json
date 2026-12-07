@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 48,
+ "repeat_block_ids": [
+  "s9786607f78e",
+  "s1b448439032"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sba52d87887c",
+   "repeat": false,
+   "window": "Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "preceding": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent.",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "trials": [
+    {
+     "trial_id": "sba52d87887c-m",
+     "role": "main",
+     "target_id": "sba52d87887c",
+     "options": [
+      {
+       "stim_id": "sfca5294cb86",
+       "text": "way that this was not actually happening. Marc had just imagined it, and decided that he was not going to …"
+      },
+      {
+       "stim_id": "s573277a89f6",
+       "text": "sweet taste of the water Marc had found. John and Marc watched in awe as the elephant gently nudged them …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9786607f78e",
+   "repeat": true,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "s2f8e8aa5619",
+       "text": "a new family who could fill the void left by Mary. His days at the retirement home were filled with kind words and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s197444868b0",
+   "repeat": false,
+   "window": "The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "preceding": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food.",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …",
+   "trials": [
+    {
+     "trial_id": "s197444868b0-m",
+     "role": "main",
+     "target_id": "s197444868b0",
+     "options": [
+      {
+       "stim_id": "s56d8813cae9",
+       "text": "dinner together, and one day they met Julia Roberts. She was filming Eat Pray Love. She got inspired by the beautiful friendship of the hamster and dog/cat, and …"
+      },
+      {
+       "stim_id": "s75dfc07948b",
+       "text": "disagreements about interior decorating. The hamster wanted more wheels—spinning wheels, water wheels, wheels within wheels. The dog preferred cushions, at least …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s161c5f98d77",
+   "repeat": false,
+   "window": "The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within …",
+   "trials": [
+    {
+     "trial_id": "s161c5f98d77-m",
+     "role": "main",
+     "target_id": "s161c5f98d77",
+     "options": [
+      {
+       "stim_id": "s1ff0d0694a0",
+       "text": "she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …"
+      },
+      {
+       "stim_id": "s5c395d526e9",
+       "text": "its damp, gray folds, Magdalena thought she heard the faint sound of a voice, a low, melancholic whisper that seemed to come …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8f6fd7705ee",
+   "repeat": false,
+   "window": "When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "trials": [
+    {
+     "trial_id": "s8f6fd7705ee-m",
+     "role": "main",
+     "target_id": "s8f6fd7705ee",
+     "options": [
+      {
+       "stim_id": "s8f7d4988e0d",
+       "text": "it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …"
+      },
+      {
+       "stim_id": "s4154a080bff",
+       "text": "the rope a gentle tug, testing its strength. To her surprise, the boat began to drift away from the shore, carrying her with it. The water was calm and peaceful …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f1e3ca18f7",
+   "repeat": false,
+   "window": "Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "preceding": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr.",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "trials": [
+    {
+     "trial_id": "s3f1e3ca18f7-m",
+     "role": "main",
+     "target_id": "s3f1e3ca18f7",
+     "options": [
+      {
+       "stim_id": "s6a03fc59a27",
+       "text": "down the thief Mr. Big Dingleberry. Finn the detective knew that Mr. Big was known as the best thief on this side of the …"
+      },
+      {
+       "stim_id": "s576d47b066a",
+       "text": "down Mr. Big Dingleberry and retrieve the sacred treats before sunset. Finn sniffed the air, picking up the faint scent …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1b448439032",
+   "repeat": true,
+   "window": "I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "preceding": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus.",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "trials": [
+    {
+     "trial_id": "s1b448439032-m",
+     "role": "main",
+     "target_id": "s1b448439032",
+     "options": [
+      {
+       "stim_id": "s1de1c5b2fc5",
+       "text": "breathtakingly beautiful, a kaleidoscope of colors and lights that seemed to stretch on forever, and as we soared higher, the sound of sleigh bells and Santa …"
+      },
+      {
+       "stim_id": "s1ecd7fa4117",
+       "text": "breathtaking—thousands of tiny golden specks scattered across the darkness like fallen stars. The sleigh glided smoothly through the clouds, and the cold wind …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65758ddd659",
+   "repeat": false,
+   "window": "As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "preceding": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives.",
+   "full": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "trials": [
+    {
+     "trial_id": "s65758ddd659-m",
+     "role": "main",
+     "target_id": "s65758ddd659",
+     "options": [
+      {
+       "stim_id": "sdcabedf53f3",
+       "text": "news that her father wasn't feeling well. The phone call left Dana with a heavy heart and a tangled web of emotions. She paced her small apartment, the city lights flick …"
+      },
+      {
+       "stim_id": "s91676687e9a",
+       "text": "news that her dad was unwell. Her heart tugged in different directions—career ambitions on one side, family obligations on the other. The thought of leaving when they …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a571296aa",
+   "repeat": false,
+   "window": "Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "preceding": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him.",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him. Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "trials": [
+    {
+     "trial_id": "se1a571296aa-m",
+     "role": "main",
+     "target_id": "se1a571296aa",
+     "options": [
+      {
+       "stim_id": "sbd3e33ecc06",
+       "text": "must find a way to reach Giant Town. He spoke to his trusted friend, Benny the Beet, who was known for his witty ideas and adventurous spirit. Clarence asked …"
+      },
+      {
+       "stim_id": "s492a12b3633",
+       "text": "had to see this festival for himself, to experience a place where his height was not a hindrance but a benefit. With newfound determination, Clarence approached …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4667ca93794",
+   "repeat": false,
+   "window": "But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "preceding": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages.",
+   "full": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "trials": [
+    {
+     "trial_id": "s4667ca93794-m",
+     "role": "main",
+     "target_id": "s4667ca93794",
+     "options": [
+      {
+       "stim_id": "s4ebd0fb6b5d",
+       "text": "regret his decision for a moment. The city's vibrant atmosphere and the warmth of its people quickly made him feel at home. Every day, he would visit cafes, parks …"
+      },
+      {
+       "stim_id": "sd0365db31f6",
+       "text": "regret his choice. The city was a vibrant tapestry of languages, with people speaking Dutch, English, and a myriad of other tongues. Gustav's long neck allowed him …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

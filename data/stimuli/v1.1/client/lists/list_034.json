@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 34,
+ "repeat_block_ids": [
+  "s2e35786091a",
+  "sf4ece359f85"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s1838f80f379",
+   "repeat": false,
+   "window": "The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air.",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "s1838f80f379-m",
+     "role": "main",
+     "target_id": "s1838f80f379",
+     "options": [
+      {
+       "stim_id": "sb0462ee4b08",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s4e15a199b38",
+       "text": "that she had never felt before, a spark that ignited a deep connection, as if the entire universe had conspired to bring them together in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc10d9b51162",
+   "repeat": false,
+   "window": "The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "preceding": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him.",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "trials": [
+    {
+     "trial_id": "sc10d9b51162-m",
+     "role": "main",
+     "target_id": "sc10d9b51162",
+     "options": [
+      {
+       "stim_id": "s46045e040f2",
+       "text": "crook comb, was for once an advantage. He went on multiple dates, but the duckling thought he was too pretty for the \"ugly creatures\" as he …"
+      },
+      {
+       "stim_id": "sab9435f944a",
+       "text": "crooked beak, he was the epitome of uniqueness, and the rats couldn't get enough of him. They would often gather around, listening in awe as …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2e35786091a",
+   "repeat": true,
+   "window": "The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "trials": [
+    {
+     "trial_id": "s2e35786091a-m",
+     "role": "main",
+     "target_id": "s2e35786091a",
+     "options": [
+      {
+       "stim_id": "s41006cb2071",
+       "text": "the meal in some nearby bushes, and slowly the foxes began to pick up the scent from the meal. They both left the passage, and the mouse and the …"
+      },
+      {
+       "stim_id": "s5203a458452",
+       "text": "behind a large boulder and carefully unwrapped the aromatic meal. The lobster tossed small portions of bread and cheese toward the left side of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f1e3ca18f7",
+   "repeat": false,
+   "window": "Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "preceding": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr.",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "trials": [
+    {
+     "trial_id": "s3f1e3ca18f7-m",
+     "role": "main",
+     "target_id": "s3f1e3ca18f7",
+     "options": [
+      {
+       "stim_id": "s6a03fc59a27",
+       "text": "down the thief Mr. Big Dingleberry. Finn the detective knew that Mr. Big was known as the best thief on this side of the …"
+      },
+      {
+       "stim_id": "s693f4be1d0a",
+       "text": "down the culprit. Finn, with his keen senses and sharp instincts, followed the sweet scent lingering in the air. He knew …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s58098a52ee6",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that stars weren't what everyone thought they were. Magnus had tended the Thornwick Light for thirty-seven years but never had he seen stars the way he saw them that night. The night started as any other. He went to light the lamp at dusk, climbing the worn spiral stairs with the familiar creak of iron beneath his boots. The Atlantic stretched endless and dark beyond the rocks, and he trimme …",
+   "trials": [
+    {
+     "trial_id": "s58098a52ee6-m",
+     "role": "main",
+     "target_id": "s58098a52ee6",
+     "options": [
+      {
+       "stim_id": "s16157e2a222",
+       "text": "d his beard looking in the little chipped mirror that he always used to get ready for the ritual. The …"
+      },
+      {
+       "stim_id": "s138b5633d9d",
+       "text": "d the wick, making sure the lens had that pristine shine he always maintained. But as he gazed out to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb0ceb46fa4d",
+   "repeat": false,
+   "window": "As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "preceding": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder.",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into the depths of his own mind, where the memories of his childhood passions and creative pursuits awaited him like old friends. The smell of freshly sharpened pencils, the feel of paint …",
+   "trials": [
+    {
+     "trial_id": "sb0ceb46fa4d-m",
+     "role": "main",
+     "target_id": "sb0ceb46fa4d",
+     "options": [
+      {
+       "stim_id": "sead830f4498",
+       "text": "at the end of the brush, being lathered against the walls. His secret. His secret only. But problems arose the first day …"
+      },
+      {
+       "stim_id": "s8a80c7d2052",
+       "text": "on canvas, the soft hum of a bustling art studio - all these sensations brought him back to his roots. It was during one …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": true,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "s0e1b96270a5",
+       "text": "vanished into the depths of the forest, leaving Mia bewildered and curious. She knew she had to uncover the mystery behind this strange encounter. Gathering her courage, she …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a571296aa",
+   "repeat": false,
+   "window": "Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "preceding": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him.",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him. Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "trials": [
+    {
+     "trial_id": "se1a571296aa-m",
+     "role": "main",
+     "target_id": "se1a571296aa",
+     "options": [
+      {
+       "stim_id": "sbd3e33ecc06",
+       "text": "must find a way to reach Giant Town. He spoke to his trusted friend, Benny the Beet, who was known for his witty ideas and adventurous spirit. Clarence asked …"
+      },
+      {
+       "stim_id": "s044bf294c8a",
+       "text": "would no longer let his height hold him back. With a newfound determination, he approached his parents and shared his dream of visiting Giant Town. His parents …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": false,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "sf1ead97f78c",
+       "text": "She pressed forward, the lantern casting long shadows against crumbling brick walls. The seventh accident had happened just hours ago—another building collapsed, another family …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96cc60a937d",
+   "repeat": false,
+   "window": "From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "preceding": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests.",
+   "full": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "trials": [
+    {
+     "trial_id": "s96cc60a937d-m",
+     "role": "main",
+     "target_id": "s96cc60a937d",
+     "options": [
+      {
+       "stim_id": "s7dd8e7c5125",
+       "text": "the village, whispers often labeling her as such. But Elara's heart was resilient, her spirit unbroken. With each fall, she learned to adapt, finding other ways …"
+      },
+      {
+       "stim_id": "s3078782c075",
+       "text": "the village. Yet, Elara never lost her spirit. She would spend hours practicing, determined to overcome her fear and prove herself. Her resolve only grew stronger …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

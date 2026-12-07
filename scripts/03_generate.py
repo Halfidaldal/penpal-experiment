@@ -22,10 +22,10 @@ from reception_pipeline.generation import build_requests, import_reusable, run, 
 cfg, args = cli_config(__doc__, lambda ap: (
     ap.add_argument("--mode", choices=["dry-run", "mock", "run", "status"], default="dry-run"),
     ap.add_argument("--limit", type=int, help="only the first N targets"),
-    ap.add_argument("--from-version", default="v1", help="interim version holding targets.parquet"),
-    ap.add_argument("--reuse-from", help="earlier samples_raw JSONL; identical requests are imported, not re-paid"),
+    ap.add_argument("--from-version", help="interim version holding targets.parquet (defaults to --version)"),
+    ap.add_argument("--reuse-from", nargs="+", help="earlier samples_raw JSONL(s); identical requests are imported, not re-paid"),
 ))
-src = interim_dir({**cfg, "version": args.from_version})
+src = interim_dir({**cfg, "version": args.from_version or cfg["version"]})
 out = interim_dir(cfg)
 if args.mode == "run" and cfg["version"] == "dev":
     sys.exit("refusing to spend on a dev version")
@@ -50,10 +50,11 @@ print(f"{len(reqs)} requests -> {out / 'requests.jsonl'}")
 print(pd.Series([(r.target_type, r.model_id, r.transport) for r in reqs]).value_counts().to_string())
 
 if args.reuse_from:
-    n = import_reusable(Path(args.reuse_from), reqs, out / "samples_raw.jsonl")
-    print(f"reused {n} samples from {args.reuse_from}")
+    for rp in args.reuse_from:
+        n = import_reusable(Path(rp), reqs, out / "samples_raw.jsonl", cfg=cfg)
+        print(f"reused {n} samples from {rp}")
 if args.mode == "dry-run":
     sys.exit(0)
-load_dotenv(ROOT / ".env")
+load_dotenv(ROOT / ".env", override=True)
 stats = run(reqs, cfg, out / "samples_raw.jsonl", mock=args.mode == "mock")
 print(json.dumps(stats, indent=1))

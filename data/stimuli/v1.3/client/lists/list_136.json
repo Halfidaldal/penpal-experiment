@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 136,
+ "repeat_block_ids": [
+  "s6bf9b3c732c",
+  "s190ff323b95"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s8c71dd49df3",
+   "repeat": false,
+   "window": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax …",
+   "preceding": "",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax …",
+   "trials": [
+    {
+     "trial_id": "s8c71dd49df3-m",
+     "role": "main",
+     "target_id": "s8c71dd49df3",
+     "options": [
+      {
+       "stim_id": "sc5d0b9fb144",
+       "text": "fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …"
+      },
+      {
+       "stim_id": "s0cef3a22e35",
+       "text": "evasion becomes a mental exercise, a delicate balancing act between the desire for wealth and the fear of being …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74adaf91828",
+   "repeat": false,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …",
+   "trials": [
+    {
+     "trial_id": "s74adaf91828-m",
+     "role": "main",
+     "target_id": "s74adaf91828",
+     "options": [
+      {
+       "stim_id": "s0925b4cfa46",
+       "text": "pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms …"
+      },
+      {
+       "stim_id": "s43a0a25ed7c",
+       "text": "pass unless you answer my riddle!\" Bob, whose head was still swimming with colors and patterns from the mushrooms he'd …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6bf9b3c732c",
+   "repeat": true,
+   "window": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "preceding": "",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "trials": [
+    {
+     "trial_id": "s6bf9b3c732c-m",
+     "role": "main",
+     "target_id": "s6bf9b3c732c",
+     "options": [
+      {
+       "stim_id": "sd2f6da2a07d",
+       "text": "their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …"
+      },
+      {
+       "stim_id": "s7101ed488ed",
+       "text": "the first great obstacle of the journey: a wide, rushing stream that cut across the foothills, far louder and swifter than the gentle river the mouse knew back in the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s19c2a7eaf0b",
+   "repeat": false,
+   "window": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" …",
+   "preceding": "",
+   "full": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" …",
+   "trials": [
+    {
+     "trial_id": "s19c2a7eaf0b-m",
+     "role": "main",
+     "target_id": "s19c2a7eaf0b",
+     "options": [
+      {
+       "stim_id": "sda6a8e5f68b",
+       "text": "Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him …"
+      },
+      {
+       "stim_id": "s619ad5e730c",
+       "text": "Ian yelped, more from surprise than pain, and the beer in his other hand sloshed over his knuckles. For a second …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf87c1bc35ce",
+   "repeat": false,
+   "window": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "preceding": "",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one …",
+   "trials": [
+    {
+     "trial_id": "sf87c1bc35ce-m",
+     "role": "main",
+     "target_id": "sf87c1bc35ce",
+     "options": [
+      {
+       "stim_id": "s7063463ba1b",
+       "text": "Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …"
+      },
+      {
+       "stim_id": "s03f476d0055",
+       "text": "but the soldiers in their gleaming armor,\" he warned, his voice echoing off the stone buildings. Mira's father was among those accused, and one fateful night …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s190ff323b95",
+   "repeat": true,
+   "window": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "preceding": "",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "trials": [
+    {
+     "trial_id": "s190ff323b95-m",
+     "role": "main",
+     "target_id": "s190ff323b95",
+     "options": [
+      {
+       "stim_id": "s09d2f4da360",
+       "text": "and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me …"
+      },
+      {
+       "stim_id": "s9c9017979eb",
+       "text": "transporting me to far-off lands and igniting a fire within me that burned brighter with each passing night. As I grew older, the longing to experience …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65846ad0369",
+   "repeat": false,
+   "window": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "preceding": "",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "trials": [
+    {
+     "trial_id": "s65846ad0369-m",
+     "role": "main",
+     "target_id": "s65846ad0369",
+     "options": [
+      {
+       "stim_id": "s2522258aef4",
+       "text": "but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp …"
+      },
+      {
+       "stim_id": "s176782f2acf",
+       "text": "Laura and Emily teased her about it sometimes, but they always ended up crowding around the journal whenever Mia found something new. One golden …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "sd99ae5ecb8d",
+       "text": "curiosity and a longing for adventure, decided it was time to uncover the truth. Armed with only a flickering lantern and her trusty notebook …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cdd37e465a",
+   "repeat": false,
+   "window": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "preceding": "",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to …",
+   "trials": [
+    {
+     "trial_id": "s6cdd37e465a-m",
+     "role": "main",
+     "target_id": "s6cdd37e465a",
+     "options": [
+      {
+       "stim_id": "sb51d38371d7",
+       "text": "sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l …"
+      },
+      {
+       "stim_id": "s1b5da057da4",
+       "text": "something colder and far more dangerous. He bent down and picked up the small brass gear lying among the ruined papers. It was no larger …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd31c998d95f",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …",
+   "trials": [
+    {
+     "trial_id": "sd31c998d95f-m",
+     "role": "main",
+     "target_id": "sd31c998d95f",
+     "options": [
+      {
+       "stim_id": "sd1b5386b1a2",
+       "text": "not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes …"
+      },
+      {
+       "stim_id": "s90f4d3c97c7",
+       "text": "not hit the rocks below. Instead, she fell through silence itself—a thick, velvet quiet that swallowed even the sound of her own heartbeat. Her hands reached …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

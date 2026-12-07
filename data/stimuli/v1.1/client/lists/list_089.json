@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 89,
+ "repeat_block_ids": [
+  "s34a445e2b36",
+  "s6a73992f970"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s61912c04787",
+   "repeat": false,
+   "window": "What was that? In the distance? Could it really be a creature undeterred by the foul, foul air that had filled the surroundings? Paul went closer to the palm tree. When she finally made it over there, there was nothing to be seen. Oh well, time for a rest. She sat down for a while thinking about the flash of light she had seen. She had really hoped it could be a friend, but alas! It turned out to be yet another disappointment to …",
+   "preceding": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected.",
+   "full": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected. What was that? In the distance? Could it really be a creature undeterred by the foul, foul air that had filled the surroundings? Paul went closer to the palm tree. When she finally made it over there, there was nothing to be seen. Oh well, time for a rest. She sat down for a while thinking about the flash of light she had seen. She had really hoped it could be a friend, but alas! It turned out to be yet another disappointment to …",
+   "trials": [
+    {
+     "trial_id": "s61912c04787-m",
+     "role": "main",
+     "target_id": "s61912c04787",
+     "options": [
+      {
+       "stim_id": "s471f122b00d",
+       "text": "add to the pile. She packed up her towel and started turning around, because she had to be home before sunset. As she turned, another flash of light caught her eye, this …"
+      },
+      {
+       "stim_id": "s253b28aa553",
+       "text": "her already discouraging day. Just then, a little crab skittered by, its shell shimmering with the colors of the rainbow. Paul watched as it paused and turned towards …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd8851457a25",
+   "repeat": false,
+   "window": "This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "preceding": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.'",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "trials": [
+    {
+     "trial_id": "sd8851457a25-m",
+     "role": "main",
+     "target_id": "sd8851457a25",
+     "options": [
+      {
+       "stim_id": "s42ec599a331",
+       "text": "\"oh fuck\" flew through his head. He wanted to run away but his paws were stuck in the piss-pool. He started panicking when a miracle happened …"
+      },
+      {
+       "stim_id": "sff448bb7bf1",
+       "text": "like a river. The dog, still on his back and laughing, was suddenly swept away by the wave of puke. It carried him down the street, past …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s88aad43eec3",
+   "repeat": false,
+   "window": "And \"planes can't fly that high,\" a clever man once said. But she didn't believe it. If a dog could be sent to the moon and survive on the way back and she could survive all the rollercoasters in six different continents all over the globe, she could damn well survive a trip to outer space. After all, she wasn't just any old lady. She was a grandma who survived raising 10 grandchildren and dealt with multiple ex-lovers, who weren't as spicy in bed …",
+   "preceding": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those melons to fake her pets' smashed heads to get the insurance money that was set to make her a billionaire. She always dreamed of getting on a big private jet and flying to outer space with all her friends: she had none.",
+   "full": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those melons to fake her pets' smashed heads to get the insurance money that was set to make her a billionaire. She always dreamed of getting on a big private jet and flying to outer space with all her friends: she had none. And \"planes can't fly that high,\" a clever man once said. But she didn't believe it. If a dog could be sent to the moon and survive on the way back and she could survive all the rollercoasters in six different continents all over the globe, she could damn well survive a trip to outer space. After all, she wasn't just any old lady. She was a grandma who survived raising 10 grandchildren and dealt with multiple ex-lovers, who weren't as spicy in bed …",
+   "trials": [
+    {
+     "trial_id": "s88aad43eec3-m",
+     "role": "main",
+     "target_id": "s88aad43eec3",
+     "options": [
+      {
+       "stim_id": "s69f18f3591a",
+       "text": "as Mike Tyson on cocaine. \"Mike Tyson on cocaine is the best sexual partner a woman can experience,\" her niece had always said to …"
+      },
+      {
+       "stim_id": "s1209cfbbefb",
+       "text": "as they claim. By the time she got back from the supermarket, the sight of the fallen piano had already attracted quite a crowd …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s34a445e2b36",
+   "repeat": true,
+   "window": "After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall.",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s34a445e2b36-m",
+     "role": "main",
+     "target_id": "s34a445e2b36",
+     "options": [
+      {
+       "stim_id": "s8027bb07312",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "s7d5f9a0d360",
+       "text": "he had found near the research station. His best friend, Lila, always watched nervously from a distance, offering encouragement and the occasional helpful …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0e429609a16",
+   "repeat": false,
+   "window": "She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "preceding": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters.",
+   "full": "A lighthouse keeper who forgot how to sleep. Maris had lived on the rocky island for seven years, tending the beacon that guided ships through the rocky waters. She loved her job and often stayed long after her shift ended, to just take in the endless rhythm of the waves. But three months ago, something changed. The night she saw the ship with black sails, the one that didn't appear on any of her indicators or sonar equipment. It looked out of this world, with the size of a large house and the shimmer of old glass catching moonlight. She'd rubbed her eyes, certain it was exhaustion playing tricks, but when she looked again, the vessel had moved closer …",
+   "trials": [
+    {
+     "trial_id": "s0e429609a16-m",
+     "role": "main",
+     "target_id": "s0e429609a16",
+     "options": [
+      {
+       "stim_id": "s1daa369f070",
+       "text": "and kept moving closer and closer. It was not until the ominous giant suddenly stopped. Something was wrong and she …"
+      },
+      {
+       "stim_id": "scd2cd66ecf4",
+       "text": "to the shore, almost as if it were beckoning her. Maris stepped outside, the cool sea breeze snapping her back to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "s0e011e1c2ff",
+       "text": "an incantation that made the air shimmer with frost. The three thieves hesitated, clearly outmatched now, and began backing away slowly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sed0c68d3b0e",
+   "repeat": false,
+   "window": "She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …",
+   "trials": [
+    {
+     "trial_id": "sed0c68d3b0e-m",
+     "role": "main",
+     "target_id": "sed0c68d3b0e",
+     "options": [
+      {
+       "stim_id": "s65360f310e8",
+       "text": "themselves from the vessel. They moved with deliberate grace, as if the fog itself parted to allow their passage. Magdalena's hand froze on the lamp …"
+      },
+      {
+       "stim_id": "s1cf156c6528",
+       "text": "themselves from the small vessel. Magdalena's heart quickened as she watched the figure approach. For so long, she had been content with her solitude …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saba49c6d13b",
+   "repeat": false,
+   "window": "Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark.",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "trials": [
+    {
+     "trial_id": "saba49c6d13b-m",
+     "role": "main",
+     "target_id": "saba49c6d13b",
+     "options": [
+      {
+       "stim_id": "s1ba7d8ad0a5",
+       "text": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship …"
+      },
+      {
+       "stim_id": "s15911602438",
+       "text": "Or perhaps something more mysterious? As the beam spun around once more, Maren stepped closer to the window, her heart pounding in her chest …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s82243009928",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through …",
+   "trials": [
+    {
+     "trial_id": "s82243009928-m",
+     "role": "main",
+     "target_id": "s82243009928",
+     "options": [
+      {
+       "stim_id": "sed6322aee45",
+       "text": "the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …"
+      },
+      {
+       "stim_id": "s1211943d1d7",
+       "text": "our entire visit. My son shuffled awkwardly from room to room, offering vague excuses about feeling under the weather. I could sense there was more to the story …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6a73992f970",
+   "repeat": true,
+   "window": "The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "preceding": "A young girl named Sophia, who lived in a small village nestled between two great mountains.",
+   "full": "A young girl named Sophia, who lived in a small village nestled between two great mountains. The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "trials": [
+    {
+     "trial_id": "s6a73992f970-m",
+     "role": "main",
+     "target_id": "s6a73992f970",
+     "options": [
+      {
+       "stim_id": "s62aeb13a792",
+       "text": "with a strange, far-off look in their eyes, as if they had seen something that no human was meant to see. They would speak in hushed tones of the wonders …"
+      },
+      {
+       "stim_id": "s9c297c36046",
+       "text": "wandering at the village edge days later, their eyes glazed and distant, speaking in riddles about silver lights and voices that echoed through endless …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

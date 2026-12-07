@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 228,
+ "repeat_block_ids": [
+  "s6d4a1746262",
+  "s1be13b0a8e3"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s715cbc98506",
+   "repeat": false,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "s715cbc98506-m",
+     "role": "main",
+     "target_id": "s715cbc98506",
+     "options": [
+      {
+       "stim_id": "sa1ec27fa2f3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "s2f3585a192b",
+       "text": "that bent toward the tracks as if they were listening. Cat shook soot from his whiskers and padded into the tall grass …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a8eb579bc8",
+   "repeat": false,
+   "window": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "s8a8eb579bc8-m",
+     "role": "main",
+     "target_id": "s8a8eb579bc8",
+     "options": [
+      {
+       "stim_id": "sffea279b345",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s720242cc337",
+       "text": "up her nights, but she did not refuse to listen. One evening, after the royal physician delivered his grim warnings for …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se810dd94b95",
+   "repeat": false,
+   "window": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "preceding": "",
+   "full": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and …",
+   "trials": [
+    {
+     "trial_id": "se810dd94b95-m",
+     "role": "main",
+     "target_id": "se810dd94b95",
+     "options": [
+      {
+       "stim_id": "s08f8a772983",
+       "text": "then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up …"
+      },
+      {
+       "stim_id": "sd311d731be4",
+       "text": "woke up to find that the udder was still there, heavier than before, and apparently trying to start a life of its own. It gave a small, indignant …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6d4a1746262",
+   "repeat": true,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …",
+   "trials": [
+    {
+     "trial_id": "s6d4a1746262-m",
+     "role": "main",
+     "target_id": "s6d4a1746262",
+     "options": [
+      {
+       "stim_id": "s416278b6991",
+       "text": "everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock …"
+      },
+      {
+       "stim_id": "sfe6faf9e5a4",
+       "text": "anyone who tried to be kind to her. Maggie stood in the narrow kitchen, cereal box in one hand and milk carton in the other, glaring …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": true,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "s0e438af601e",
+       "text": "curiosity and a restless heart, had spent months listening to the old-timers at the general store trade their stories. One evening, as the mist …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfe38fd397ae",
+   "repeat": false,
+   "window": "A lighthouse keeper who stopped believing in the sea. Her name was Maren, and she had tended the beacon at Crow's Point Hun mente, at havet ikke havde noget godt at bringe med sig, eftersom at hun havde mistet hele sin familie for twenty years now. She believed the sea brought nothing good, having lost her entire family to its depths—her father and two brothers taken by a storm when she was just …",
+   "preceding": "",
+   "full": "A lighthouse keeper who stopped believing in the sea. Her name was Maren, and she had tended the beacon at Crow's Point Hun mente, at havet ikke havde noget godt at bringe med sig, eftersom at hun havde mistet hele sin familie for twenty years now. She believed the sea brought nothing good, having lost her entire family to its depths—her father and two brothers taken by a storm when she was just …",
+   "trials": [
+    {
+     "trial_id": "sfe38fd397ae-m",
+     "role": "main",
+     "target_id": "sfe38fd397ae",
+     "options": [
+      {
+       "stim_id": "se266b160704",
+       "text": "10 år gammel. Hendes mor havde været så ulykkelig, at hun havde kastet sig ud fra en klippe og ned i havet. Dette havde …"
+      },
+      {
+       "stim_id": "s3a1e4f72622",
+       "text": "a teenager, their boat never found, only the wreckage washing up on the shore, a constant reminder of the sea's unforgiving …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d0f779fe85",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "trials": [
+    {
+     "trial_id": "s4d0f779fe85-m",
+     "role": "main",
+     "target_id": "s4d0f779fe85",
+     "options": [
+      {
+       "stim_id": "sec5800f90fc",
+       "text": "unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area …"
+      },
+      {
+       "stim_id": "s435bd38a4dc",
+       "text": "explained lights that flickered between the pines at dusk. Sophia, however, had never been one to heed whispers. She had grown up listening to her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8a135f2ab9f",
+   "repeat": false,
+   "window": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "preceding": "",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a …",
+   "trials": [
+    {
+     "trial_id": "s8a135f2ab9f-m",
+     "role": "main",
+     "target_id": "s8a135f2ab9f",
+     "options": [
+      {
+       "stim_id": "s9fc4669eb88",
+       "text": "revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section …"
+      },
+      {
+       "stim_id": "s5421e968e88",
+       "text": "reference to a plant called the silverleaf, said to grow only in the hollows of Mount Aeryn, three valleys past the last …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s48f8aec0dae",
+   "repeat": false,
+   "window": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn …",
+   "preceding": "",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn …",
+   "trials": [
+    {
+     "trial_id": "s48f8aec0dae-m",
+     "role": "main",
+     "target_id": "s48f8aec0dae",
+     "options": [
+      {
+       "stim_id": "sf712a947ea2",
+       "text": "movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on …"
+      },
+      {
+       "stim_id": "s4e81f982f44",
+       "text": "mowers, who gathered each dawn around the Queen's golden shed to worship the sacred crumbs. And now every last one was gone. Mr. Big, of course, had …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8b44a66bd52",
+   "repeat": false,
+   "window": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed …",
+   "preceding": "",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed …",
+   "trials": [
+    {
+     "trial_id": "s8b44a66bd52-m",
+     "role": "main",
+     "target_id": "s8b44a66bd52",
+     "options": [
+      {
+       "stim_id": "s3968bc019bd",
+       "text": "from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …"
+      },
+      {
+       "stim_id": "sa0010210505",
+       "text": "from an alley two streets over, sharp and cut short, as though a hand had been clamped over the mouth that made it. The four of them froze. Brannic, the broad-shou …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

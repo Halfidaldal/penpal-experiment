@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 209,
+ "repeat_block_ids": [
+  "s161c5f98d77",
+  "scb872e1bbbe"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2e35786091a",
+   "repeat": false,
+   "window": "The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "trials": [
+    {
+     "trial_id": "s2e35786091a-m",
+     "role": "main",
+     "target_id": "s2e35786091a",
+     "options": [
+      {
+       "stim_id": "s41006cb2071",
+       "text": "the meal in some nearby bushes, and slowly the foxes began to pick up the scent from the meal. They both left the passage, and the mouse and the …"
+      },
+      {
+       "stim_id": "s408f4a0cb87",
+       "text": "behind a nearby bush and the lobster scurried out with a piece of the meal, tossing it in the opposite direction and shouting loudly to attract …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s82156c7fe9d",
+   "repeat": false,
+   "window": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "preceding": "",
+   "full": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "trials": [
+    {
+     "trial_id": "s82156c7fe9d-m",
+     "role": "main",
+     "target_id": "s82156c7fe9d",
+     "options": [
+      {
+       "stim_id": "sf468a1943eb",
+       "text": "find an actual human here to talk instead of the wild animals.\" With a lot of wounds on her body, she slowly moved towards …"
+      },
+      {
+       "stim_id": "sb04e8533074",
+       "text": "finally have someone to talk to after all these lonely months.\" The figure moved with an odd grace, seeming to glide rather …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45bca1de81e",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s45bca1de81e-m",
+     "role": "main",
+     "target_id": "s45bca1de81e",
+     "options": [
+      {
+       "stim_id": "sc20ae408f1f",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s23efbed4bbc",
+       "text": "them, carried by the gentle current of the river. As it drew closer, they saw that it was a small, intricately carved wooden box …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s79352b7d900",
+   "repeat": false,
+   "window": "No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\".",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\". No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "trials": [
+    {
+     "trial_id": "s79352b7d900-m",
+     "role": "main",
+     "target_id": "s79352b7d900",
+     "options": [
+      {
+       "stim_id": "sd250ed3c680",
+       "text": "and moved through the dark parts of the village. She was not to be seen, as this in fact was …"
+      },
+      {
+       "stim_id": "sd5dfb62614b",
+       "text": "into the cool night, her heart beating with a mix of fear and excitement. The path was faint …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f1e3ca18f7",
+   "repeat": false,
+   "window": "Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "preceding": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr.",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "trials": [
+    {
+     "trial_id": "s3f1e3ca18f7-m",
+     "role": "main",
+     "target_id": "s3f1e3ca18f7",
+     "options": [
+      {
+       "stim_id": "s6a03fc59a27",
+       "text": "down the thief Mr. Big Dingleberry. Finn the detective knew that Mr. Big was known as the best thief on this side of the …"
+      },
+      {
+       "stim_id": "s576d47b066a",
+       "text": "down Mr. Big Dingleberry and retrieve the sacred treats before sunset. Finn sniffed the air, picking up the faint scent …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s161c5f98d77",
+   "repeat": true,
+   "window": "The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within …",
+   "preceding": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence.",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, how its broken beams of light shattered the water into millions of pieces and the comforting silence that followed each rotation—three seconds of darkness between every sweep. But on this particular night, something was different. The fog rolled in thicker than usual, and within …",
+   "trials": [
+    {
+     "trial_id": "s161c5f98d77-m",
+     "role": "main",
+     "target_id": "s161c5f98d77",
+     "options": [
+      {
+       "stim_id": "s1ff0d0694a0",
+       "text": "she could make out the faint outline of a skiff carefully bobbing near the shore, a single, tall figure carefully extricating …"
+      },
+      {
+       "stim_id": "s5c395d526e9",
+       "text": "its damp, gray folds, Magdalena thought she heard the faint sound of a voice, a low, melancholic whisper that seemed to come …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb53f5364e3a",
+   "repeat": false,
+   "window": "Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "trials": [
+    {
+     "trial_id": "sb53f5364e3a-m",
+     "role": "main",
+     "target_id": "sb53f5364e3a",
+     "options": [
+      {
+       "stim_id": "s93872a3fb52",
+       "text": "from the harsh realities of growing up. As the years passed, the farm struggled, and the town began to shrink as more and more people moved away in search of better opportunities …"
+      },
+      {
+       "stim_id": "sd5829f8f807",
+       "text": "from the realities of our small town lives. As we grew older, responsibilities began to encroach upon our imaginations. Our time was increasingly eaten up by chores and expectations …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb872e1bbbe",
+   "repeat": true,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …",
+   "trials": [
+    {
+     "trial_id": "scb872e1bbbe-m",
+     "role": "main",
+     "target_id": "scb872e1bbbe",
+     "options": [
+      {
+       "stim_id": "s6c114606e16",
+       "text": "led to a complex dance of pedestrians, each trying to navigate the bridges while respecting the ancient tradition, and it was not uncommon to see a group of people awkwardly waiting at …"
+      },
+      {
+       "stim_id": "sa18b826ce13",
+       "text": "often led to moments of uncertainty, where villagers would pause mid-stride, exchanging nods and murmured apologies as they carefully maneuvered past one another. Some believed this …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d89c6647bf",
+   "repeat": false,
+   "window": "The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "preceding": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened.",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "trials": [
+    {
+     "trial_id": "s4d89c6647bf-m",
+     "role": "main",
+     "target_id": "s4d89c6647bf",
+     "options": [
+      {
+       "stim_id": "s0fa3bb52c70",
+       "text": "chains of grief that had bound him since his apprentice's departure. This was no ordinary anger—this was the ancient fury of the mountain folk, the kind that forge …"
+      },
+      {
+       "stim_id": "s2c7cc572174",
+       "text": "chains of betrayal, but at a cost. Determined to confront the truth, he decided to seek out answers from the one person who might understand the depth of his turmoil—a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": false,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "s885048cfaec",
+       "text": "vanished without a trace. Confused and intrigued, Mia decided to investigate further, determined to uncover the mystery behind the strange encounter. She shared her experience …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 118,
+ "repeat_block_ids": [
+  "s6bf9b3c732c",
+  "sec3180300e7"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s6e587cc9830",
+   "repeat": false,
+   "window": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive …",
+   "preceding": "",
+   "full": "Once upon a time there was a crazy cool dude named Carl. Carl was the best at everything he did, a true champion of the people. One time, Carl decided he wanted to engage in a new hobby. A hobby that would change rhythm of his day. And even - of his life! \"Wow,\" he thought, \"I'm going to be the greatest speed-knitter this world has ever seen,\" and on he went, knitting crazy pieces of art in his free time. He went on to pursue this new hobby of his for a job. But for that to be realistic to any degree, he had to get started. For step one, he made extensive …",
+   "trials": [
+    {
+     "trial_id": "s6e587cc9830-m",
+     "role": "main",
+     "target_id": "s6e587cc9830",
+     "options": [
+      {
+       "stim_id": "s77a291b4a49",
+       "text": "preparations. He researched every little detail of the process to optimize his knitting speed. His peers looked at his dedication and thought \"there's no way I'm gonna …"
+      },
+      {
+       "stim_id": "s941d4542699",
+       "text": "lists of every yarn shop within a hundred miles, ranking them by wool quality, color selection, and the grumpiness of their owners. Step two was a business plan, which …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6bf9b3c732c",
+   "repeat": true,
+   "window": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "preceding": "",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "trials": [
+    {
+     "trial_id": "s6bf9b3c732c-m",
+     "role": "main",
+     "target_id": "s6bf9b3c732c",
+     "options": [
+      {
+       "stim_id": "sd2f6da2a07d",
+       "text": "their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …"
+      },
+      {
+       "stim_id": "sdb515dbc451",
+       "text": "a wide, rushing stream that cut straight across their path. It wasn't the gentle river the mouse knew from home. This water roared over the stones, white with foam, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda513b1200e",
+   "repeat": false,
+   "window": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "preceding": "",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "trials": [
+    {
+     "trial_id": "sda513b1200e-m",
+     "role": "main",
+     "target_id": "sda513b1200e",
+     "options": [
+      {
+       "stim_id": "s89f163e2324",
+       "text": "which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be …"
+      },
+      {
+       "stim_id": "s489a397c290",
+       "text": "a little pocket of anemone where the biggest decision of the day is which tentacle to hide behind. Eddie was exactly this kind of fish. He …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s296d2688eeb",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …",
+   "trials": [
+    {
+     "trial_id": "s296d2688eeb-m",
+     "role": "main",
+     "target_id": "s296d2688eeb",
+     "options": [
+      {
+       "stim_id": "s94ec1a97519",
+       "text": "though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …"
+      },
+      {
+       "stim_id": "s84111bb8f12",
+       "text": "through her final winter, when her knees ached and the hallway to the dining room felt a mile long. Every morning Pluto waited by her chair, tail …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1a03294532e",
+   "repeat": false,
+   "window": "Elena, a young woman who lived in a small village nestled at the foot of the vast, misty mountains. Elena was known for her curiosity and her deep love for humans. One day an unknown man came to the village. Elena's mom told her that she was not allowed to neither speak nor go near him, warning that strangers often brought trouble. Despite her curiosity, Elena heeded her mother's advice, but the man's presence lingered in her thoughts. …",
+   "preceding": "",
+   "full": "Elena, a young woman who lived in a small village nestled at the foot of the vast, misty mountains. Elena was known for her curiosity and her deep love for humans. One day an unknown man came to the village. Elena's mom told her that she was not allowed to neither speak nor go near him, warning that strangers often brought trouble. Despite her curiosity, Elena heeded her mother's advice, but the man's presence lingered in her thoughts. …",
+   "trials": [
+    {
+     "trial_id": "s1a03294532e-m",
+     "role": "main",
+     "target_id": "s1a03294532e",
+     "options": [
+      {
+       "stim_id": "sfe09b8467ef",
+       "text": "She couldn't keep her distance. An afternoon when her mother was taking a nap, Elena looked out the window. To her surprise the man was standing right …"
+      },
+      {
+       "stim_id": "s525dbe4958e",
+       "text": "He wore a long gray coat despite the warm spring air, and his hair was silver though his face was not old. Wherever he went, the village dogs fell …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6be2068b890",
+   "repeat": false,
+   "window": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "preceding": "",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "trials": [
+    {
+     "trial_id": "s6be2068b890-m",
+     "role": "main",
+     "target_id": "s6be2068b890",
+     "options": [
+      {
+       "stim_id": "s630677e0773",
+       "text": "d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on …"
+      },
+      {
+       "stim_id": "sa318132b2cb",
+       "text": "d, a dance of darkness against the fading light. As the last wisps of sunlight vanished, the birds settled into the trees, their silence a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0fd48ce7fc8",
+   "repeat": false,
+   "window": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "preceding": "",
+   "full": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "trials": [
+    {
+     "trial_id": "s0fd48ce7fc8-m",
+     "role": "main",
+     "target_id": "s0fd48ce7fc8",
+     "options": [
+      {
+       "stim_id": "sb67805d7631",
+       "text": "small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time …"
+      },
+      {
+       "stim_id": "sa94471b8083",
+       "text": "tiny stall tucked between a mural of winged whales and a doorway that seemed to breathe warm air. The sign above it was hand-painted in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sec3180300e7",
+   "repeat": true,
+   "window": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "preceding": "",
+   "full": "Two childhood friends, Lily and Max, who grew up in a small town nestled between rolling hills and a vast, shimmering lake. They spent their summers exploring forbidden caves where there had been deeply disturbing problems with children in the past. They weren't afraid, they thought, because they had each other. The caves were dark and filled with the echoes of whispers, but Lily and Max always found their way through the twisting passages, their flashlights cutting through …",
+   "trials": [
+    {
+     "trial_id": "sec3180300e7-m",
+     "role": "main",
+     "target_id": "sec3180300e7",
+     "options": [
+      {
+       "stim_id": "sad56e85fc49",
+       "text": "the musty air. They slipped on some mud as the passage sloped downward. And when they came to a stop they were in a very different world, even a different time …"
+      },
+      {
+       "stim_id": "s41232e964d1",
+       "text": "the gloom like thin silver blades. On the last day of that summer, in a chamber neither of them had seen before, Lily's light caught something that shouldn't …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7444fd57f79",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village nestled between two great mountains. The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village nestled between two great mountains. The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "trials": [
+    {
+     "trial_id": "s7444fd57f79-m",
+     "role": "main",
+     "target_id": "s7444fd57f79",
+     "options": [
+      {
+       "stim_id": "se4f03bb8a5d",
+       "text": "with a strange, far-off look in their eyes, as if they had seen something that no human was meant to see. They would speak in hushed tones of the wonders …"
+      },
+      {
+       "stim_id": "sfa7b21db9ba",
+       "text": "days later wandering near the tree line, pale and silent, clutching strange stones that glimmered like captured moonlight. When asked what they had seen …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfb82b8e55fb",
+   "repeat": false,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …",
+   "trials": [
+    {
+     "trial_id": "sfb82b8e55fb-m",
+     "role": "main",
+     "target_id": "sfb82b8e55fb",
+     "options": [
+      {
+       "stim_id": "sd50fcd69d0d",
+       "text": "disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie …"
+      },
+      {
+       "stim_id": "s18b0098b54c",
+       "text": "had passed away, a sense of emptiness had settled over her, and the mysterious lights had become an all-consuming obsession. As she reached the cave entrance, a chill …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

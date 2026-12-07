@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 7,
+ "repeat_block_ids": [
+  "sc64d1059496",
+  "s6be2068b890"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sc64d1059496",
+   "repeat": true,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "trials": [
+    {
+     "trial_id": "sc64d1059496-m",
+     "role": "main",
+     "target_id": "sc64d1059496",
+     "options": [
+      {
+       "stim_id": "s76d4ee17101",
+       "text": "could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …"
+      },
+      {
+       "stim_id": "sa20119ac630",
+       "text": "could get, even when it came in small, unpredictable doses. On the quiet afternoons when Mary wanted her solitude, Pluto learned to lie …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s167af1a5ec0",
+   "repeat": false,
+   "window": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, …",
+   "preceding": "",
+   "full": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, …",
+   "trials": [
+    {
+     "trial_id": "s167af1a5ec0-m",
+     "role": "main",
+     "target_id": "s167af1a5ec0",
+     "options": [
+      {
+       "stim_id": "s432ed06083c",
+       "text": "the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from …"
+      },
+      {
+       "stim_id": "s5a600d07130",
+       "text": "many struggled to recall the correct pronunciation of certain symbols while in the midst of performing push-ups, their breathing and physical exertion making it difficult to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbc24c965d9a",
+   "repeat": false,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "trials": [
+    {
+     "trial_id": "sbc24c965d9a-m",
+     "role": "main",
+     "target_id": "sbc24c965d9a",
+     "options": [
+      {
+       "stim_id": "s8aa1ac28a91",
+       "text": "he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …"
+      },
+      {
+       "stim_id": "s4e6f0257bb2",
+       "text": "he saw two enormous boots planted in the moss before him. \"Pardon me,\" said a deep, rumbly voice. Bob …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s43df848da24",
+       "text": "them, carried by the gentle current. As it drew closer, they saw that it was a small, intricately carved wooden box, partially …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se4500edec5b",
+   "repeat": false,
+   "window": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "preceding": "",
+   "full": "Michael. Michael is not only a father - he is also a son, a cousin, a brother, a friend, and a husband. But more so, he was a man consumed by his own sense of purpose, driven by a passion that had been simmering within him for years. He had a vision, a dream that he had pushed to the side all these years, as he was climbing the corporate ladder. As he was caring for his children, and cooking for his wife, the familiar rhythms of family life had become a comforting distraction from the gentle nagging of his own ambitions. But on quiet nights, when the house was still and the …",
+   "trials": [
+    {
+     "trial_id": "se4500edec5b-m",
+     "role": "main",
+     "target_id": "se4500edec5b",
+     "options": [
+      {
+       "stim_id": "s58fb7ea1586",
+       "text": "neighbors had turned off the lights—Michael returned to this dreamy state. He isolated himself from outer stimuli, and disappeared into …"
+      },
+      {
+       "stim_id": "sf170a09ccf7",
+       "text": "dishes were drying in the rack, Michael would slip down to the basement and pull a dusty canvas from behind the water heater. It was a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6be2068b890",
+   "repeat": true,
+   "window": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "preceding": "",
+   "full": "While not all birds fly, it is a known fact that most do. And while any bird may lose the ability to fly, most don't. But the distinguishing factor is the intent of flight, for any one bird does not fly without purpose. While mainly a necessity for the bird, humans have long envied and awed the ability to soar through the air. While often thought of as an act of freedom, the sky is what the water is to a fish. It is not an addition to, but a prerequisite for survival itself. Marcus understood this as he watched the starlings wheel above the autumn field. Their murmuration shifted like liquid thought—thousands of bodies moving as one min …",
+   "trials": [
+    {
+     "trial_id": "s6be2068b890-m",
+     "role": "main",
+     "target_id": "s6be2068b890",
+     "options": [
+      {
+       "stim_id": "s630677e0773",
+       "text": "d. But so is not the case for any one bird. Flightless birds, as they are called, have taken to new ways of survival, be that in water or on …"
+      },
+      {
+       "stim_id": "sd83273d3f96",
+       "text": "d, folding and unfolding against the bruised October sky. He had come to this field every evening since the funeral, though he could not have …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se68e01b2ad9",
+   "repeat": false,
+   "window": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "preceding": "",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to …",
+   "trials": [
+    {
+     "trial_id": "se68e01b2ad9-m",
+     "role": "main",
+     "target_id": "se68e01b2ad9",
+     "options": [
+      {
+       "stim_id": "s24fecb317cf",
+       "text": "destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups …"
+      },
+      {
+       "stim_id": "s2b2ffbffe30",
+       "text": "erase from history had not yet risen to power in Julius's present, but the first signs were everywhere: slogans painted on factory walls, uniforms …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3b76d36a595",
+   "repeat": false,
+   "window": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …",
+   "preceding": "",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …",
+   "trials": [
+    {
+     "trial_id": "s3b76d36a595-m",
+     "role": "main",
+     "target_id": "s3b76d36a595",
+     "options": [
+      {
+       "stim_id": "s6d0bb34b6a7",
+       "text": "he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in …"
+      },
+      {
+       "stim_id": "s3f9fd3f4033",
+       "text": "he stood on his tiptoes. But Clarence didn't mind the teasing too much, because being tall had its advantages. From up above the parsley canopy he could see clear …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3ab09f75012",
+   "repeat": false,
+   "window": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs impossible to miss. Usually the water was calm, only a handful of ships passing by. This was not usual. Even the lights were glimmering …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs impossible to miss. Usually the water was calm, only a handful of ships passing by. This was not usual. Even the lights were glimmering …",
+   "trials": [
+    {
+     "trial_id": "s3ab09f75012-m",
+     "role": "main",
+     "target_id": "s3ab09f75012",
+     "options": [
+      {
+       "stim_id": "s48215d98b1e",
+       "text": "strangely—pulsing in rhythms that didn't match the waves. Mara pressed her face against the cold glass of the lighthouse gallery, her breath fo …"
+      },
+      {
+       "stim_id": "sd8a588be433",
+       "text": "wrong. Mara narrowed her eyes and leaned out over the iron rail. The cruiser's bulbs did not shine steadily; they pulsed in slow, uneven breaths …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4c1a71988bc",
+   "repeat": false,
+   "window": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "preceding": "",
+   "full": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "trials": [
+    {
+     "trial_id": "s4c1a71988bc-m",
+     "role": "main",
+     "target_id": "s4c1a71988bc",
+     "options": [
+      {
+       "stim_id": "s9cc75fb1dd7",
+       "text": "narrow, winding streets of Ravenswood, where the smell of salt and fish filled the air, and the sound of gulls crying overhead was a constant reminder of the sea …"
+      },
+      {
+       "stim_id": "s1e660235cad",
+       "text": "beaten path between their cottage and the fish market, where Ava worked gutting mackerel alongside the other children of Ravenswood. \"The caves take what they're …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

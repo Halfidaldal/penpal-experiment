@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 92,
+ "repeat_block_ids": [
+  "s02058a9e46f",
+  "s0abc606550b"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s02058a9e46f",
+   "repeat": true,
+   "window": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much …",
+   "preceding": "",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much …",
+   "trials": [
+    {
+     "trial_id": "s02058a9e46f-m",
+     "role": "main",
+     "target_id": "s02058a9e46f",
+     "options": [
+      {
+       "stim_id": "saf0d9b4e832",
+       "text": "of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …"
+      },
+      {
+       "stim_id": "s00c9135a4af",
+       "text": "for slowing down, but that afternoon seemed to insist on it. The ice cream store outside the office had been there longer than anyone could remember, its striped aw …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbd9f0bafb53",
+   "repeat": false,
+   "window": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "preceding": "",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "trials": [
+    {
+     "trial_id": "sbd9f0bafb53-m",
+     "role": "main",
+     "target_id": "sbd9f0bafb53",
+     "options": [
+      {
+       "stim_id": "se9e148a1de6",
+       "text": "loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared …"
+      },
+      {
+       "stim_id": "secdac5336a4",
+       "text": "crossed his path, he noticed a small gray kitten sitting in the gutter, soaked by the morning rain. Every other person had stepped around the creature …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc7190233f4",
+   "repeat": false,
+   "window": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "preceding": "",
+   "full": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "trials": [
+    {
+     "trial_id": "sfc7190233f4-m",
+     "role": "main",
+     "target_id": "sfc7190233f4",
+     "options": [
+      {
+       "stim_id": "s612a4ed3854",
+       "text": "poison. He figured out that he could use this kind of poison for other purposes. For good and for bad …"
+      },
+      {
+       "stim_id": "s28cd85a2be9",
+       "text": "traces of an experimental growth compound — something the lab technician, a nervous young woman named Dr …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc64d1059496",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "trials": [
+    {
+     "trial_id": "sc64d1059496-m",
+     "role": "main",
+     "target_id": "sc64d1059496",
+     "options": [
+      {
+       "stim_id": "s76d4ee17101",
+       "text": "could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …"
+      },
+      {
+       "stim_id": "sf2780dd4496",
+       "text": "could get and held onto it, even on the quiet days when she shooed him off the bed and he curled up on the rug instead. Now the rug …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0abc606550b",
+   "repeat": true,
+   "window": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "preceding": "",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "trials": [
+    {
+     "trial_id": "s0abc606550b-m",
+     "role": "main",
+     "target_id": "s0abc606550b",
+     "options": [
+      {
+       "stim_id": "sced6da8492f",
+       "text": "how its broken beams of light shattered the water into millions of pieces and the comforting silence …"
+      },
+      {
+       "stim_id": "s6a50d749cb9",
+       "text": "every nuance in the lamp's gentle hum, and the way the Fresnel prisms refracted the light into a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45a470df302",
+   "repeat": false,
+   "window": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "preceding": "",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes …",
+   "trials": [
+    {
+     "trial_id": "s45a470df302-m",
+     "role": "main",
+     "target_id": "s45a470df302",
+     "options": [
+      {
+       "stim_id": "s7737466f78f",
+       "text": "to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it …"
+      },
+      {
+       "stim_id": "sad9b4966e9b",
+       "text": "to those brave enough to ask beneath its branches at midnight. But the villagers also knew that the tree never gave …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s69ad85a46cf",
+   "repeat": false,
+   "window": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "preceding": "",
+   "full": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "trials": [
+    {
+     "trial_id": "s69ad85a46cf-m",
+     "role": "main",
+     "target_id": "s69ad85a46cf",
+     "options": [
+      {
+       "stim_id": "s341654f3477",
+       "text": "valgkort laid out on the table. Sooooo many options. What would his mother say? Argh, it is of no use. The dilemma was even still thundering in his …"
+      },
+      {
+       "stim_id": "s7ecb35d62a4",
+       "text": "eyes wandered to the old, worn-out copy of \"Den Store Danske\" on his bookshelf, and he thought maybe he should just read up on the current political …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac9a0010f8e",
+   "repeat": false,
+   "window": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "preceding": "",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "trials": [
+    {
+     "trial_id": "sac9a0010f8e-m",
+     "role": "main",
+     "target_id": "sac9a0010f8e",
+     "options": [
+      {
+       "stim_id": "s6c96c9e3357",
+       "text": "hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi …"
+      },
+      {
+       "stim_id": "s60f5f2f9b22",
+       "text": "crime against the forest itself. The elders whispered that he had tried to bind the ancient trees to his will, forcing …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s261986e72c3",
+   "repeat": false,
+   "window": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "preceding": "",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch …",
+   "trials": [
+    {
+     "trial_id": "s261986e72c3-m",
+     "role": "main",
+     "target_id": "s261986e72c3",
+     "options": [
+      {
+       "stim_id": "s2a65643aed3",
+       "text": "the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila …"
+      },
+      {
+       "stim_id": "se0dd1247b2b",
+       "text": "the delicate petals, and as soon as she did, the flower began to glow even brighter, emitting a soft hum that resonated deep within her fairy soul, and suddenly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sead1f5dfc2d",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "sead1f5dfc2d-m",
+     "role": "main",
+     "target_id": "sead1f5dfc2d",
+     "options": [
+      {
+       "stim_id": "s446833d7c3c",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "s236a51c4a8d",
+       "text": "climb onto the witch's cloak and whisper a deal into her ear. The witch, startled by the tiny voice, nearly dropped her basket. Annie proposed …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

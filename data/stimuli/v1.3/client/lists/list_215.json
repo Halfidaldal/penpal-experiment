@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 215,
+ "repeat_block_ids": [
+  "sfc1197bb7dc",
+  "s8593ee336f7"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfc1197bb7dc",
+   "repeat": true,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "trials": [
+    {
+     "trial_id": "sfc1197bb7dc-m",
+     "role": "main",
+     "target_id": "sfc1197bb7dc",
+     "options": [
+      {
+       "stim_id": "sd09ed072a63",
+       "text": "how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he …"
+      },
+      {
+       "stim_id": "s3dc8e6741a0",
+       "text": "whether to be thrilled or terrified as he stepped into the shimmering mist that swirled around the edge of this new realm, the air thick with an …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfd735b9201b",
+   "repeat": false,
+   "window": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "preceding": "",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits …",
+   "trials": [
+    {
+     "trial_id": "sfd735b9201b-m",
+     "role": "main",
+     "target_id": "sfd735b9201b",
+     "options": [
+      {
+       "stim_id": "s181c8b681c4",
+       "text": "you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the …"
+      },
+      {
+       "stim_id": "s2a1aeb7e39c",
+       "text": "you,\" she said, landing on the rim of a overflowing trash can and picking at something that had once been a sandwich. \"Yellow's your colour. Really brings out …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbc24c965d9a",
+   "repeat": false,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "trials": [
+    {
+     "trial_id": "sbc24c965d9a-m",
+     "role": "main",
+     "target_id": "sbc24c965d9a",
+     "options": [
+      {
+       "stim_id": "s8aa1ac28a91",
+       "text": "he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …"
+      },
+      {
+       "stim_id": "sfe06199574a",
+       "text": "he saw a pair of enormous muddy boots planted in the moss before him. Above the boots rose striped …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbd9f0bafb53",
+   "repeat": false,
+   "window": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "preceding": "",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "trials": [
+    {
+     "trial_id": "sbd9f0bafb53-m",
+     "role": "main",
+     "target_id": "sbd9f0bafb53",
+     "options": [
+      {
+       "stim_id": "se9e148a1de6",
+       "text": "loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared …"
+      },
+      {
+       "stim_id": "sf2299043d41",
+       "text": "crossed his path, he spotted a tiny bird with a broken wing hopping helplessly beside the fountain in the square. Every other creature in Maiopy, from …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se416700f1aa",
+   "repeat": false,
+   "window": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "preceding": "",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she …",
+   "trials": [
+    {
+     "trial_id": "se416700f1aa-m",
+     "role": "main",
+     "target_id": "se416700f1aa",
+     "options": [
+      {
+       "stim_id": "s40c05b6b174",
+       "text": "slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did …"
+      },
+      {
+       "stim_id": "sd1822b7ebd2",
+       "text": "first noticed it, a slight shimmer in the distance that wasn't quite a ship, nor a reflection, but something that …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8593ee336f7",
+   "repeat": true,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "trials": [
+    {
+     "trial_id": "s8593ee336f7-m",
+     "role": "main",
+     "target_id": "s8593ee336f7",
+     "options": [
+      {
+       "stim_id": "s157c75eabc7",
+       "text": "a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …"
+      },
+      {
+       "stim_id": "s188350b0410",
+       "text": "a quest to find a magical artifact that could bring eternal spring to the kingdom, ending the harsh winters that plagued their village each year. Sophia would sit …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8b31080e209",
+   "repeat": false,
+   "window": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s8b31080e209-m",
+     "role": "main",
+     "target_id": "s8b31080e209",
+     "options": [
+      {
+       "stim_id": "sf6bb7d69dec",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "sed822d3ca83",
+       "text": "that had blown in from some faraway tourist ship. He called it the Sky-Waddler, and although Halfdan insisted it looked more like a laundry accident …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d0f779fe85",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un …",
+   "trials": [
+    {
+     "trial_id": "s4d0f779fe85-m",
+     "role": "main",
+     "target_id": "s4d0f779fe85",
+     "options": [
+      {
+       "stim_id": "sec5800f90fc",
+       "text": "unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area …"
+      },
+      {
+       "stim_id": "s607a66c0418",
+       "text": "seen lights flickering among the rocks after sunset. Sophia had heard every tale, of course. Old Mara at the bakery swore she had once seen a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s041bb6440c9",
+   "repeat": false,
+   "window": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes …",
+   "preceding": "",
+   "full": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes …",
+   "trials": [
+    {
+     "trial_id": "s041bb6440c9-m",
+     "role": "main",
+     "target_id": "s041bb6440c9",
+     "options": [
+      {
+       "stim_id": "s14682e721f2",
+       "text": "whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest. As …"
+      },
+      {
+       "stim_id": "s207e0e09587",
+       "text": "unease among the villagers, who are torn between their reverence for the boy's supposed heritage and their fear of the dark magic that once ravaged their land. As …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s562a8766946",
+   "repeat": false,
+   "window": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen …",
+   "preceding": "",
+   "full": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen …",
+   "trials": [
+    {
+     "trial_id": "s562a8766946-m",
+     "role": "main",
+     "target_id": "s562a8766946",
+     "options": [
+      {
+       "stim_id": "s013ad188085",
+       "text": "from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae …"
+      },
+      {
+       "stim_id": "sdf77988c932",
+       "text": "from the trees, her feet barely making a sound as if she were gliding rather than walking. The rustling of leaves and snapping of twigs were the only …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

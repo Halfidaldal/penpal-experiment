@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 221,
+ "repeat_block_ids": [
+  "s28556dde0ac",
+  "s74112eab795"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s19c2a7eaf0b",
+   "repeat": false,
+   "window": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" …",
+   "preceding": "",
+   "full": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" …",
+   "trials": [
+    {
+     "trial_id": "s19c2a7eaf0b-m",
+     "role": "main",
+     "target_id": "s19c2a7eaf0b",
+     "options": [
+      {
+       "stim_id": "sda6a8e5f68b",
+       "text": "Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him …"
+      },
+      {
+       "stim_id": "sb3031c92b16",
+       "text": "Ian yelped, more from surprise than pain, and held his beer out at arm's length as if it were the real casualty …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc097760551",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "sda952fafb04",
+       "text": "that she hadn't felt in years. It was a warmth that began in her chest and spread outward until even her fingertips tingled. She realized …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": true,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s28b1307cff5",
+       "text": "them, turning lazily in the current. It was a wooden box, no bigger than a loaf of bread, bound with rusted iron straps and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc1197bb7dc",
+   "repeat": false,
+   "window": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "preceding": "",
+   "full": "A young boy living in a small town on a small island, who thought the world was too small for him. So, one day, he decided to actually measure the distance he would need to travel to get to another world. First, he had to find something to measure with. A ruler would probably not work. So he simply decided to use a rope, and tie knots, and count steps, and scribble numbers and drawings in a notebook. When he got to the end of his world, another plane of existence opened before his eyes. It was like a land from some legend, and he didn't know …",
+   "trials": [
+    {
+     "trial_id": "sfc1197bb7dc-m",
+     "role": "main",
+     "target_id": "sfc1197bb7dc",
+     "options": [
+      {
+       "stim_id": "sd09ed072a63",
+       "text": "how he got there. As he was a bit scared of the unknown, he decided to go back to his small town on his small island inside of his small world, but he …"
+      },
+      {
+       "stim_id": "sd8a76d4d161",
+       "text": "whether to step through or run home. The rope was still warm in his hands, and the last knot he had tied — the one he'd made at the edge of the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0fd48ce7fc8",
+   "repeat": false,
+   "window": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "preceding": "",
+   "full": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "trials": [
+    {
+     "trial_id": "s0fd48ce7fc8-m",
+     "role": "main",
+     "target_id": "s0fd48ce7fc8",
+     "options": [
+      {
+       "stim_id": "sb67805d7631",
+       "text": "small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time …"
+      },
+      {
+       "stim_id": "sa94471b8083",
+       "text": "tiny stall tucked between a mural of winged whales and a doorway that seemed to breathe warm air. The sign above it was hand-painted in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac9a0010f8e",
+   "repeat": false,
+   "window": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "preceding": "",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten …",
+   "trials": [
+    {
+     "trial_id": "sac9a0010f8e-m",
+     "role": "main",
+     "target_id": "sac9a0010f8e",
+     "options": [
+      {
+       "stim_id": "s6c96c9e3357",
+       "text": "hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi …"
+      },
+      {
+       "stim_id": "s9badb49dc05",
+       "text": "betrayal, though no one in Eldergrove could say whose. The corgi never barked, never begged for scraps, and never …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s74112eab795",
+   "repeat": true,
+   "window": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for …",
+   "preceding": "",
+   "full": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for …",
+   "trials": [
+    {
+     "trial_id": "s74112eab795-m",
+     "role": "main",
+     "target_id": "s74112eab795",
+     "options": [
+      {
+       "stim_id": "s8d957051e9f",
+       "text": "something. Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was …"
+      },
+      {
+       "stim_id": "s6a8fab88a1d",
+       "text": "the moment when the sounds would resolve into something recognizable — a name, perhaps, or a plea. I pressed my ear against the cold wall separating our apartments, and for …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se13f2d5fa16",
+   "repeat": false,
+   "window": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "preceding": "",
+   "full": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "trials": [
+    {
+     "trial_id": "se13f2d5fa16-m",
+     "role": "main",
+     "target_id": "se13f2d5fa16",
+     "options": [
+      {
+       "stim_id": "s8ad5c0be4c1",
+       "text": "biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about …"
+      },
+      {
+       "stim_id": "s273eeb00ec8",
+       "text": "nature. As Elara grew older, she began to unravel the secrets of Zephyr's advanced capabilities, discovering hidden compartments and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7ede4063c94",
+   "repeat": false,
+   "window": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, …",
+   "preceding": "",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, …",
+   "trials": [
+    {
+     "trial_id": "s7ede4063c94-m",
+     "role": "main",
+     "target_id": "s7ede4063c94",
+     "options": [
+      {
+       "stim_id": "s8e3be9bc58d",
+       "text": "but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …"
+      },
+      {
+       "stim_id": "s59918b9c622",
+       "text": "but Durgenhal didn't mind. He had scavenged what he could from the wreckage of a research station that had washed up on the east shore: a cracked ski goggle, two l …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s416349e5e76",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s416349e5e76-m",
+     "role": "main",
+     "target_id": "s416349e5e76",
+     "options": [
+      {
+       "stim_id": "se2d7d289fee",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "s7503f5eb17c",
+       "text": "that tumbled down her back like a midnight waterfall, and eyes the warm amber of autumn honey. Where Sophia moved through the palace halls with …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

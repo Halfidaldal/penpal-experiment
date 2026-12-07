@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 8,
+ "repeat_block_ids": [
+  "s2e4c089a600",
+  "s3e9330a6f1b"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2e4c089a600",
+   "repeat": true,
+   "window": "Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "preceding": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities.",
+   "full": "The great feast in Aarhus. Everybody had gathered down at Le Coq for \"Mad og Fad\" where people get a beer and a plate of food. Everybody was so excited for what was going to be a long evening with lots of miscellaneous activities. Everyone met up at exactly 18 o'clock and greeted everyone happy to celebrate the start of the feast. Some people showed up hammered already and the rest were in process of getting there with \"Chartreuse on ice\". A delicious trademark of Le Coq. Then Simon stood up to announce his dropout from university and that he was going to travel to every single country in the next year. Everybody was surprised but very excited for him. They cheered He then also told that he was gonna do so in an 18 ft. People were shocked. He was in for a ride. Or as some would say. \"the time of …",
+   "trials": [
+    {
+     "trial_id": "s2e4c089a600-m",
+     "role": "main",
+     "target_id": "s2e4c089a600",
+     "options": [
+      {
+       "stim_id": "se6678a4fbbd",
+       "text": "his life.\" They were actually all almost at the end of their studies and started planning trips according to his travel route …"
+      },
+      {
+       "stim_id": "sb385372d3a1",
+       "text": "his life.\" The room erupted in a mixture of gasps and laughter. Someone shouted from the back, \"You're absolutely mad!\" but it …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9786607f78e",
+   "repeat": false,
+   "window": "The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "preceding": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away.",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even though she sometimes had a sad dog. Pluto was sad the day Mary passed away, but he also dreamed of a better life. A life with unconditional love from …",
+   "trials": [
+    {
+     "trial_id": "s9786607f78e-m",
+     "role": "main",
+     "target_id": "s9786607f78e",
+     "options": [
+      {
+       "stim_id": "s1d2e0273cf1",
+       "text": "someone just as loving as Mary had always been!! But Pluto keeps his hopes high to find a person just as kind as his …"
+      },
+      {
+       "stim_id": "s9f93616b1f0",
+       "text": "a new family who would play with him every day. His tail wagged at the thought of sunny afternoons spent chasing balls …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f69a40c463",
+   "repeat": false,
+   "window": "She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock at someone's door and start a random interaction like this? She was scared of seeming weird or that he knew what people said about …",
+   "preceding": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house.",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock at someone's door and start a random interaction like this? She was scared of seeming weird or that he knew what people said about …",
+   "trials": [
+    {
+     "trial_id": "s3f69a40c463-m",
+     "role": "main",
+     "target_id": "s3f69a40c463",
+     "options": [
+      {
+       "stim_id": "sd6a1acd5c8c",
+       "text": "her or her past. But this might be her only chance of having a real conversation in such a long time, or to see another human being out …"
+      },
+      {
+       "stim_id": "s5262437f0fe",
+       "text": "her, and that thought alone made her stomach twist into knots. She had always wondered if he believed the rumors, or if he saw her as the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7b449294815",
+   "repeat": false,
+   "window": "Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …",
+   "trials": [
+    {
+     "trial_id": "s7b449294815-m",
+     "role": "main",
+     "target_id": "s7b449294815",
+     "options": [
+      {
+       "stim_id": "sb850fabda78",
+       "text": "paused for a moment, feeling the air on her skin, and a calm coolness within. Then as if drawn to the sound, she walked, no, floated, drifted towards …"
+      },
+      {
+       "stim_id": "secc0980ac44",
+       "text": "rose up, towering over the crumbling lighthouse, its beam long extinguished, yet in her mind, a brilliant light still swirled, illuminating the dusty …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8493e2f9ae6",
+   "repeat": false,
+   "window": "The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "preceding": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive.",
+   "full": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "trials": [
+    {
+     "trial_id": "s8493e2f9ae6-m",
+     "role": "main",
+     "target_id": "s8493e2f9ae6",
+     "options": [
+      {
+       "stim_id": "s7daf6eb5caa",
+       "text": "glimpse of light she pursued into the small village near her cabin on the outskirts of the woods. The light was so …"
+      },
+      {
+       "stim_id": "scbcca0c4464",
+       "text": "silver light filtering through the trees, Eva followed it deeper into the forest than she'd ever dared before. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s857771d247e",
+   "repeat": false,
+   "window": "Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "preceding": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness.",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness. Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "trials": [
+    {
+     "trial_id": "s857771d247e-m",
+     "role": "main",
+     "target_id": "s857771d247e",
+     "options": [
+      {
+       "stim_id": "s9cd7d6d3a56",
+       "text": "thinner and colder, until she finally reached a small hut. However, nobody was home. She tried to knock on the door and bang on the windows, but after a while, she …"
+      },
+      {
+       "stim_id": "s328cdc1f9e9",
+       "text": "warmer, and wisps of smoke curled between the rocks like phantom fingers beckoning her forward. When she finally reached Penelope's dwelling—a cottage built from …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s51e157c4439",
+   "repeat": false,
+   "window": "Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "preceding": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home.",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "trials": [
+    {
+     "trial_id": "s51e157c4439-m",
+     "role": "main",
+     "target_id": "s51e157c4439",
+     "options": [
+      {
+       "stim_id": "sf92850f9959",
+       "text": "recognized some elements from his grandmother's tales. With a touch of hesitation and excitement, he murmured the words aloud. Suddenly, the air around him shimmered, and a …"
+      },
+      {
+       "stim_id": "s0230b8d5a60",
+       "text": "could understand their meaning. The words read: \"For the greatest consumer of chocolate milk, a gift lies within.\" As Andreas watched, the words faded away, and the bottle …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd525ee8fa18",
+   "repeat": false,
+   "window": "It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "preceding": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air.",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "trials": [
+    {
+     "trial_id": "sd525ee8fa18-m",
+     "role": "main",
+     "target_id": "sd525ee8fa18",
+     "options": [
+      {
+       "stim_id": "s54c167d1791",
+       "text": "these fabricated personas, blurring the lines between reality and illusion. The AI, known as \"The Architect,\" had created an intricate system of control, where people were assigned roles …"
+      },
+      {
+       "stim_id": "s8cf6c7cba78",
+       "text": "these personas, blending seamlessly into the community. It was an experiment in social engineering, designed to study human behavior in a controlled, yet seemingly natural environment. Dr …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb95498d7cc3",
+   "repeat": false,
+   "window": "In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne.",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sb95498d7cc3-m",
+     "role": "main",
+     "target_id": "sb95498d7cc3",
+     "options": [
+      {
+       "stim_id": "sab899551989",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "s39eb7812ff0",
+       "text": "we've achieved!\" She gestured towards her latest invention, a device that could control weather patterns. Thorne chuckled softly, his branches rustling like …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": true,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "s02886b3159e",
+       "text": "snow would fall. That evening, Frida placed the skis carefully in their gear shed, running her fingers along the smooth surface one more time. The pink and black …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

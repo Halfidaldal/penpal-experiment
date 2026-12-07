@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 72,
+ "repeat_block_ids": [
+  "see5541a4b3c",
+  "sf4ece359f85"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s561a932eb36",
+   "repeat": false,
+   "window": "Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "trials": [
+    {
+     "trial_id": "s561a932eb36-m",
+     "role": "main",
+     "target_id": "s561a932eb36",
+     "options": [
+      {
+       "stim_id": "se42e428d11e",
+       "text": "herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making …"
+      },
+      {
+       "stim_id": "sd849690e816",
+       "text": "herself. Then she remembered—tucked in her jacket pocket was her grandfather's old Leica camera, the one he'd carried …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "see5541a4b3c",
+   "repeat": true,
+   "window": "Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "A girl with a dream, many moons ago, a young maiden lived in a tower.",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "see5541a4b3c-m",
+     "role": "main",
+     "target_id": "see5541a4b3c",
+     "options": [
+      {
+       "stim_id": "sb46cd8c594d",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "s8d8e91bbae1",
+       "text": "cottage, hidden behind a veil of foliage, smoke was rising from the chimney, and the sound of soft music filled …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2e35786091a",
+   "repeat": false,
+   "window": "The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the meal that the mouse had brought along. The mouse reluctantly agreed, although with the condition that the lobster would have to find and make dinner for them later. They hid …",
+   "trials": [
+    {
+     "trial_id": "s2e35786091a-m",
+     "role": "main",
+     "target_id": "s2e35786091a",
+     "options": [
+      {
+       "stim_id": "s41006cb2071",
+       "text": "the meal in some nearby bushes, and slowly the foxes began to pick up the scent from the meal. They both left the passage, and the mouse and the …"
+      },
+      {
+       "stim_id": "sa07ff67586b",
+       "text": "behind a large rock and carefully tossed pieces of the meal in opposite directions. The foxes' ears perked up immediately, and they began sniffing …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf2f3d92d313",
+   "repeat": false,
+   "window": "She dreamt that Zephyr was forever lost in the labyrinthine depths of the Whispering Woods. The trees seemed to close in, their branches twisting into impenetrable barriers. Determined to ensure her dream wasn't real, she ran out to the stable and found her cherished familiar sound asleep. She cuddled him all night, like she used to until the morning, and both woke up to the soft glow of dawn filtering through the trees. Relieved, Elara whispered to Zephyr about her dream, and he nuzzled her reassuringly. Feeling …",
+   "preceding": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about being so different from the other children. While some admired Zephyr's unique abilities, others were jealous or fearful. Despite these mixed reactions, Elara cherished her bond with Ze phyr. One night Elara woke up panicked after sleeping through an awful nightmare.",
+   "full": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about being so different from the other children. While some admired Zephyr's unique abilities, others were jealous or fearful. Despite these mixed reactions, Elara cherished her bond with Ze phyr. One night Elara woke up panicked after sleeping through an awful nightmare. She dreamt that Zephyr was forever lost in the labyrinthine depths of the Whispering Woods. The trees seemed to close in, their branches twisting into impenetrable barriers. Determined to ensure her dream wasn't real, she ran out to the stable and found her cherished familiar sound asleep. She cuddled him all night, like she used to until the morning, and both woke up to the soft glow of dawn filtering through the trees. Relieved, Elara whispered to Zephyr about her dream, and he nuzzled her reassuringly. Feeling …",
+   "trials": [
+    {
+     "trial_id": "sf2f3d92d313-m",
+     "role": "main",
+     "target_id": "sf2f3d92d313",
+     "options": [
+      {
+       "stim_id": "s42082520fb6",
+       "text": "warmer inside, she asked him if he ever dreams. Zephyr looked her way and seemed pensive... After a pause, he leaned towards her, but no words came! She asked again …"
+      },
+      {
+       "stim_id": "s04a3f90dc6d",
+       "text": "closer to her companion than ever, Elara decided this would be the perfect day for a grand adventure deeper into the Whispering Woods than they'd ever ventured …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8f6fd7705ee",
+   "repeat": false,
+   "window": "When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "trials": [
+    {
+     "trial_id": "s8f6fd7705ee-m",
+     "role": "main",
+     "target_id": "s8f6fd7705ee",
+     "options": [
+      {
+       "stim_id": "s8f7d4988e0d",
+       "text": "it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …"
+      },
+      {
+       "stim_id": "s4b76030c1b6",
+       "text": "it a try. As she carefully stepped into the boat, the water rippled gently, reflecting the golden rays of the setting sun. She grabbed the oars and began to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc149409d585",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "trials": [
+    {
+     "trial_id": "sc149409d585-m",
+     "role": "main",
+     "target_id": "sc149409d585",
+     "options": [
+      {
+       "stim_id": "s61711e09fda",
+       "text": "required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …"
+      },
+      {
+       "stim_id": "scb34e4f50b4",
+       "text": "revealed itself only during the full moon, when shadows cast by the cathedrals aligned with carved symbols on the bridge railings. The …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65758ddd659",
+   "repeat": false,
+   "window": "As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "preceding": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives.",
+   "full": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "trials": [
+    {
+     "trial_id": "s65758ddd659-m",
+     "role": "main",
+     "target_id": "s65758ddd659",
+     "options": [
+      {
+       "stim_id": "sdcabedf53f3",
+       "text": "news that her father wasn't feeling well. The phone call left Dana with a heavy heart and a tangled web of emotions. She paced her small apartment, the city lights flick …"
+      },
+      {
+       "stim_id": "sb59630624b1",
+       "text": "news that her father wasn't well. The pull between staying near her family and pursuing her dreams abroad weighed heavily on her heart. Dana decided to take a walk to clear …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": false,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "sc22a676f4f8",
+       "text": "snow would fall. Frida felt a thrill of anticipation, her heart warmed by the thought of the adventures to come. As they pulled into their driveway, the sky began to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf4ece359f85",
+   "repeat": true,
+   "window": "Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "preceding": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp teeth, and for a moment, Mia was frozen in fear, unsure of what to do, but as she looked deeper into the creature's eyes, she saw something unexpected she saw a person, trapped in the creature's eyes, but when she blinked the creature and along with it the person had …",
+   "trials": [
+    {
+     "trial_id": "sf4ece359f85-m",
+     "role": "main",
+     "target_id": "sf4ece359f85",
+     "options": [
+      {
+       "stim_id": "s7a5dc12a426",
+       "text": "vanished, leaving Mia wondering if she had imagined the whole encounter, but as she stood there, trying to process what had just happened, she heard a faint whisper in her ear …"
+      },
+      {
+       "stim_id": "sf12ad2eecc6",
+       "text": "vanished without a trace. Shaken but determined, Mia decided to uncover the mystery behind the strange encounter. She gathered Laura and Emily, and together, they planned to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s51e157c4439",
+   "repeat": false,
+   "window": "Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "preceding": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home.",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "trials": [
+    {
+     "trial_id": "s51e157c4439-m",
+     "role": "main",
+     "target_id": "s51e157c4439",
+     "options": [
+      {
+       "stim_id": "sf92850f9959",
+       "text": "recognized some elements from his grandmother's tales. With a touch of hesitation and excitement, he murmured the words aloud. Suddenly, the air around him shimmered, and a …"
+      },
+      {
+       "stim_id": "s198a46d8cdb",
+       "text": "could decipher the message. He concentrated deeply, and to his astonishment, the words began to translate themselves in his mind. The message read: \"For the one who cr …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

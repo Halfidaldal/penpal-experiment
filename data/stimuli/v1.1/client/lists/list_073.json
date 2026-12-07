@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 73,
+ "repeat_block_ids": [
+  "s4430aa56c50",
+  "sb95498d7cc3"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s0f85c9924ed",
+   "repeat": false,
+   "window": "Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty\". Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "preceding": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\"",
+   "full": "Two people, who randomly met each other at university. And yes, it was random - because as it turned out, they didn't study the same subject, but one of them, Ian, was strolling through the university park with a beer in his hand. It was summer and the new semester had just begun. Clara, who walked through the park occupied with her thoughts, suddenly bumped into Ian and spilled her hot coffee all over him. \"Sorry!\" Ian replied \"it's alright\" and began to move on, now with a stained white shirt when the guy with Clara held him back and asked him \"hey - it was not on purpose, you don't have to be so rude about it.\" Ian looked surprised at him and Clara tried to neutralize the situation, but the guy wouldn't stop glaring. So Ian decided to use some quick thinking. \"Sorry I'm shy, and you are really pretty\". Clara blushed, dragged her friend away from the situation, wondering what had just happened. But something was in the air - and she could not figure …",
+   "trials": [
+    {
+     "trial_id": "s0f85c9924ed-m",
+     "role": "main",
+     "target_id": "s0f85c9924ed",
+     "options": [
+      {
+       "stim_id": "sf6ef3b87bbb",
+       "text": "out whether Ian had meant her or her friend Brian. Hopefully time would tell, after all the year had just …"
+      },
+      {
+       "stim_id": "s66df4db7baa",
+       "text": "out what it was, but she couldn't shake off the feeling that her life had just intersected with someone in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s800947d3098",
+   "repeat": false,
+   "window": "It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "preceding": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups.",
+   "full": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups. It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "trials": [
+    {
+     "trial_id": "s800947d3098-m",
+     "role": "main",
+     "target_id": "s800947d3098",
+     "options": [
+      {
+       "stim_id": "s33383c4b1c5",
+       "text": "rest kept at it and gave it their all. At 20 only two students remained. The rest of the students stood around …"
+      },
+      {
+       "stim_id": "s387d209f16e",
+       "text": "biology students surprisingly leading the pack. Their lab work must have built more upper body strength than anyone …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd8851457a25",
+   "repeat": false,
+   "window": "This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "preceding": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.'",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "trials": [
+    {
+     "trial_id": "sd8851457a25-m",
+     "role": "main",
+     "target_id": "sd8851457a25",
+     "options": [
+      {
+       "stim_id": "s42ec599a331",
+       "text": "\"oh fuck\" flew through his head. He wanted to run away but his paws were stuck in the piss-pool. He started panicking when a miracle happened …"
+      },
+      {
+       "stim_id": "sb0b05da82e5",
+       "text": "and he quickly had to scramble to the side to avoid getting covered in the seagull's vomit. As he managed to dodge the worst of it, he let out …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4430aa56c50",
+   "repeat": true,
+   "window": "She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "preceding": "Once upon a time, there was a girl named Mia.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "trials": [
+    {
+     "trial_id": "s4430aa56c50-m",
+     "role": "main",
+     "target_id": "s4430aa56c50",
+     "options": [
+      {
+       "stim_id": "s2d4eda0b372",
+       "text": "but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp …"
+      },
+      {
+       "stim_id": "s1ecc14daf40",
+       "text": "that inhabited the woods. One sunny afternoon, as the three friends were exploring a particularly thick part of the forest, they stumbled upon a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sca086c9dae1",
+   "repeat": false,
+   "window": "She was sure that the creatures were honestly good and just wanted attention and connection with the human world. One night, Sophia decided to follow the whispering sounds into the woods, and as she walked deeper into the darkness, the whispers grew louder and suddenly she saw a small gathering of the creatures. They were whispering to each other and hadn't seen Sophia, they were all tiny, mischievous beings with delicate wings and leaves for hair, their eyes twinkling like fireflies as they conversed in hushed tones, completely absorbed …",
+   "preceding": "A young girl named Sophia, who lived in a small, secluded village surrounded by dense woods and winding rivers. She had always been fascinated by the whispers of an ancient magic that always were whispering about the woods and the rivers. Sophia was sure that we humans are not alone in this world, and that there were creatures lurking just beyond the edge of the village, watching and waiting. The villagers had always been tight-lipped about the strange whispering. But Sophia wasn't afraid.",
+   "full": "A young girl named Sophia, who lived in a small, secluded village surrounded by dense woods and winding rivers. She had always been fascinated by the whispers of an ancient magic that always were whispering about the woods and the rivers. Sophia was sure that we humans are not alone in this world, and that there were creatures lurking just beyond the edge of the village, watching and waiting. The villagers had always been tight-lipped about the strange whispering. But Sophia wasn't afraid. She was sure that the creatures were honestly good and just wanted attention and connection with the human world. One night, Sophia decided to follow the whispering sounds into the woods, and as she walked deeper into the darkness, the whispers grew louder and suddenly she saw a small gathering of the creatures. They were whispering to each other and hadn't seen Sophia, they were all tiny, mischievous beings with delicate wings and leaves for hair, their eyes twinkling like fireflies as they conversed in hushed tones, completely absorbed …",
+   "trials": [
+    {
+     "trial_id": "sca086c9dae1-m",
+     "role": "main",
+     "target_id": "sca086c9dae1",
+     "options": [
+      {
+       "stim_id": "s850eda6a55c",
+       "text": "in each other's company, and they giggled too. And they had small cute fingers, six on each hand, one hand green and the …"
+      },
+      {
+       "stim_id": "s6d56e1c6a9b",
+       "text": "in their own world. Sophia stayed hidden behind a thick bush, her heart pounding with excitement and curiosity. She could …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf15f5585134",
+   "repeat": false,
+   "window": "She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "preceding": "There once was a young woman who had trust issues.",
+   "full": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "trials": [
+    {
+     "trial_id": "sf15f5585134-m",
+     "role": "main",
+     "target_id": "sf15f5585134",
+     "options": [
+      {
+       "stim_id": "sc0f3134c336",
+       "text": "that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close …"
+      },
+      {
+       "stim_id": "s19595519ea4",
+       "text": "a small book club gathering, that she met Alex. Unlike anyone she had met before, Alex was kind, patient, and seemed genuinely interested in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4e8bc28148e",
+   "repeat": false,
+   "window": "The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "preceding": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill.",
+   "full": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her …",
+   "trials": [
+    {
+     "trial_id": "s4e8bc28148e-m",
+     "role": "main",
+     "target_id": "s4e8bc28148e",
+     "options": [
+      {
+       "stim_id": "s30ad90edca1",
+       "text": "collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …"
+      },
+      {
+       "stim_id": "sabb10d13822",
+       "text": "last read, a tattered novel about a shipwrecked man, had kept her company for weeks. She often imagined herself in the story, stranded on a deserted …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s36318a5f8e4",
+   "repeat": false,
+   "window": "As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "preceding": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest.",
+   "full": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest. As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "trials": [
+    {
+     "trial_id": "s36318a5f8e4-m",
+     "role": "main",
+     "target_id": "s36318a5f8e4",
+     "options": [
+      {
+       "stim_id": "s65a350d85b0",
+       "text": "ancestor's mistakes or forging a new path. Torn by this revelation, Rowan must decide whether to embrace the magic within or find a separate way to protect Eldergrove from looming …"
+      },
+      {
+       "stim_id": "s4a14c9dc980",
+       "text": "past life's mistakes or breaking the curse that has haunted the land for so long. The trees speak of an ancient ritual, one that requires Rowan to confront the darkness within …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s823c5480a5d",
+   "repeat": false,
+   "window": "The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "trials": [
+    {
+     "trial_id": "s823c5480a5d-m",
+     "role": "main",
+     "target_id": "s823c5480a5d",
+     "options": [
+      {
+       "stim_id": "sc02ed03ccb0",
+       "text": "her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara …"
+      },
+      {
+       "stim_id": "s586cf75a7e9",
+       "text": "her age, with a strong jawline and piercing blue eyes that seemed to see right through her. His name was Erian, and he was always polite and courteous …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb95498d7cc3",
+   "repeat": true,
+   "window": "In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne.",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sb95498d7cc3-m",
+     "role": "main",
+     "target_id": "sb95498d7cc3",
+     "options": [
+      {
+       "stim_id": "sab899551989",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "s7b6920ae1d0",
+       "text": "has allowed humans to build sprawling cities, harness the power of the wind and sun, and even reach for the stars,\" Elara continued, her eyes shining with …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

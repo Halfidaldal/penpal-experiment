@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 74,
+ "repeat_block_ids": [
+  "s1838f80f379",
+  "s96cc60a937d"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s1838f80f379",
+   "repeat": true,
+   "window": "The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air.",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "s1838f80f379-m",
+     "role": "main",
+     "target_id": "s1838f80f379",
+     "options": [
+      {
+       "stim_id": "sb0462ee4b08",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s2b884691d8d",
+       "text": "that she had never felt before, a spark that ignited a flame of curiosity and desire. As they stood there, the world around them seemed to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sea169534556",
+   "repeat": false,
+   "window": "For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "preceding": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are.",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "trials": [
+    {
+     "trial_id": "sea169534556-m",
+     "role": "main",
+     "target_id": "sea169534556",
+     "options": [
+      {
+       "stim_id": "sf964fe91a4c",
+       "text": "it was born as a big sexy shark. The king of the ocean, getting any female shark he could dream of. On average he'd have like 6-7 of …"
+      },
+      {
+       "stim_id": "s683adfa7def",
+       "text": "had a name that started with F. Frantisek, to be precise. He was a peculiar carp who had somehow absorbed knowledge from newspapers …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2965a87fa88",
+   "repeat": false,
+   "window": "This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "preceding": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him.",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "trials": [
+    {
+     "trial_id": "s2965a87fa88-m",
+     "role": "main",
+     "target_id": "s2965a87fa88",
+     "options": [
+      {
+       "stim_id": "sae05a682140",
+       "text": "circus master would finally let him juggle his collection of hairless mice the way he had always hoped he would. He couldn't wait to see the crowd's faces …"
+      },
+      {
+       "stim_id": "s0402dca6956",
+       "text": "circus was setting up there. The closer he got, the more vibrant the atmosphere became, with the sounds of laughter and music filling the air. His heart …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "sf525b94517e",
+       "text": "ancient words, conjuring a shimmering barrier around the old man for protection. The leader of the thieves, a burly figure with a scarred face …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5a5bce54803",
+   "repeat": false,
+   "window": "They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "preceding": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom.",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "trials": [
+    {
+     "trial_id": "s5a5bce54803-m",
+     "role": "main",
+     "target_id": "s5a5bce54803",
+     "options": [
+      {
+       "stim_id": "s26d8f0d6b98",
+       "text": "their unity and to represent the light and hope that were so inherent to the kingdom's community. People admired the two princesses and held …"
+      },
+      {
+       "stim_id": "s4566ddd3a12",
+       "text": "royal lineage. The sisters were inseparable, their bond forged through countless adventures and secret midnight feasts in the castle gardens …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0405b0c8e61",
+   "repeat": false,
+   "window": "The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "preceding": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck.",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father disappeared mysteriously one year ago, Emily had felt a pull toward the unknown. He had always been fascinated by the legends. As she approached the cave, an eerie shadow blocked her way. She shivered and tried to sink as silently as possible, but with no luck. The shadow vanished in the blink of an eye, and she felt a warm breeze brush past her cheek, almost as if whispering her name. Undeterred, Emily crept forward, her heart pounding, as the cave's entrance was blocked by a rumbling sound, and then it all went dark. That was until a slight light came to sight in the distance. What could that be? \"Hello?\", her voice echoed into the darkness, trembling with both fear and hope. The light flickered gently, revealing ancient markings on the cave walls. As Emily stepped closer, she noticed …",
+   "trials": [
+    {
+     "trial_id": "s0405b0c8e61-m",
+     "role": "main",
+     "target_id": "s0405b0c8e61",
+     "options": [
+      {
+       "stim_id": "s9fb405484b7",
+       "text": "her father's old bracelet hanging on the wall. The light moved, as if it had come to life. Emily was stunned by …"
+      },
+      {
+       "stim_id": "s58591c3c87f",
+       "text": "something that made her breath catch—her father's worn leather journal lying open on a flat stone, its pages …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1b448439032",
+   "repeat": false,
+   "window": "I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "preceding": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus.",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "trials": [
+    {
+     "trial_id": "s1b448439032-m",
+     "role": "main",
+     "target_id": "s1b448439032",
+     "options": [
+      {
+       "stim_id": "s1de1c5b2fc5",
+       "text": "breathtakingly beautiful, a kaleidoscope of colors and lights that seemed to stretch on forever, and as we soared higher, the sound of sleigh bells and Santa …"
+      },
+      {
+       "stim_id": "safec889a037",
+       "text": "breathtaking, like looking down at a tapestry of diamonds scattered across dark velvet. The sleigh glided smoothly through the clouds, and Santa turned to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96cc60a937d",
+   "repeat": true,
+   "window": "From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "preceding": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests.",
+   "full": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "trials": [
+    {
+     "trial_id": "s96cc60a937d-m",
+     "role": "main",
+     "target_id": "s96cc60a937d",
+     "options": [
+      {
+       "stim_id": "s7dd8e7c5125",
+       "text": "the village, whispers often labeling her as such. But Elara's heart was resilient, her spirit unbroken. With each fall, she learned to adapt, finding other ways …"
+      },
+      {
+       "stim_id": "s04694a8d24f",
+       "text": "the village. But Elara never let the whispers and taunts deter her completely. She had a dream of proving herself, not just to the villagers, but to herself …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saba49c6d13b",
+   "repeat": false,
+   "window": "Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark.",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? …",
+   "trials": [
+    {
+     "trial_id": "saba49c6d13b-m",
+     "role": "main",
+     "target_id": "saba49c6d13b",
+     "options": [
+      {
+       "stim_id": "s1ba7d8ad0a5",
+       "text": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship …"
+      },
+      {
+       "stim_id": "sfdb9460a180",
+       "text": "But as the light swept across the water again, she realized it was too small, too irregularly shaped to be a boat. It seemed to be something …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb53f5364e3a",
+   "repeat": false,
+   "window": "Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "trials": [
+    {
+     "trial_id": "sb53f5364e3a-m",
+     "role": "main",
+     "target_id": "sb53f5364e3a",
+     "options": [
+      {
+       "stim_id": "s93872a3fb52",
+       "text": "from the harsh realities of growing up. As the years passed, the farm struggled, and the town began to shrink as more and more people moved away in search of better opportunities …"
+      },
+      {
+       "stim_id": "sb89c4a8503f",
+       "text": "from the harsh realities of our small town, where poverty and hardship were a constant presence. As we grew older, the gap between our fantasies and the bleakness of our surroundings …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

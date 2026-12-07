@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 157,
+ "repeat_block_ids": [
+  "s79352b7d900",
+  "s383e105fbe6"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s04a4cb42a2b",
+   "repeat": false,
+   "window": "One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "preceding": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life.",
+   "full": "There was a girl who always tried to chase her dreams but there were a lot of difficulties around her way. But somehow she managed and chased her abroad dreams but now the dream was about to crash once again. She was in London, the city she had been dreaming about for her whole life. One day she received a letter from her ex-boyfriend that he is also coming to London to visit her. But now she is going into depression because she was anticipating this to happen. She left India to escape her ex-boyfriend and live out the dreams that he would not allow her, but now her worst nightmare would come true. The only way to escape from his ex to show him who she has become now - a strong independent girl who is not afraid of him and doesn't need …",
+   "trials": [
+    {
+     "trial_id": "s04a4cb42a2b-m",
+     "role": "main",
+     "target_id": "s04a4cb42a2b",
+     "options": [
+      {
+       "stim_id": "s79b2b80251a",
+       "text": "his \"support\" all the time. Their relationship had been toxic in many ways, and he would always make her feel like she really needed him – which she didn't. But he manipulated her …"
+      },
+      {
+       "stim_id": "s529101b6f98",
+       "text": "his validation anymore. She decided to focus on her new life, embracing her studies and her passion for art. She spent hours in the cozy corner café, sketching scenes from …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4bb2fe6cf41",
+   "repeat": false,
+   "window": "However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "preceding": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to.",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "trials": [
+    {
+     "trial_id": "s4bb2fe6cf41-m",
+     "role": "main",
+     "target_id": "s4bb2fe6cf41",
+     "options": [
+      {
+       "stim_id": "sd8136369768",
+       "text": "go straight back home, but realized that he didn't know what way to go. He tried to use his nose, but the many smells of the city …"
+      },
+      {
+       "stim_id": "s790e6a90420",
+       "text": "go home now. His adventure had turned scary, and suddenly the cozy house with his soft bed seemed like the best place in the world …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc10d9b51162",
+   "repeat": false,
+   "window": "The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "preceding": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him.",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "trials": [
+    {
+     "trial_id": "sc10d9b51162-m",
+     "role": "main",
+     "target_id": "sc10d9b51162",
+     "options": [
+      {
+       "stim_id": "s46045e040f2",
+       "text": "crook comb, was for once an advantage. He went on multiple dates, but the duckling thought he was too pretty for the \"ugly creatures\" as he …"
+      },
+      {
+       "stim_id": "s8ad91ecc845",
+       "text": "quacking voice that sounded more like a squeak, the little duckling was the epitome of uniqueness among the rats, who found his awkward …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s79352b7d900",
+   "repeat": true,
+   "window": "No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\".",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and \"bright darkness\". No one had dared venture as long as they did ever since, but Sophia was intrigued with the area, and saw this day as she stood before the stone monument, she felt an inexplicable pull to explore the very depths of the restricted area, to unravel the secrets that lay hidden within the \"bright darkness\" and the \"echoing silence\". She left as the moon arrived, just after the housemaid had blown out the last of the evening candles, casting the village in an inky blackness that seemed to pulse with an otherworldly energy. With a deep breath, Sophia slipped out …",
+   "trials": [
+    {
+     "trial_id": "s79352b7d900-m",
+     "role": "main",
+     "target_id": "s79352b7d900",
+     "options": [
+      {
+       "stim_id": "sd250ed3c680",
+       "text": "and moved through the dark parts of the village. She was not to be seen, as this in fact was …"
+      },
+      {
+       "stim_id": "s817f2985061",
+       "text": "of her room, careful not to make a sound. The cool, night air brushed past her as she made her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f0b54bb933",
+   "repeat": false,
+   "window": "David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "preceding": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself.",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "trials": [
+    {
+     "trial_id": "s3f0b54bb933-m",
+     "role": "main",
+     "target_id": "s3f0b54bb933",
+     "options": [
+      {
+       "stim_id": "s4d313813a9f",
+       "text": "working, hope finally becomes tangible. David is so close to finding a cure for his grandmother. But the system …"
+      },
+      {
+       "stim_id": "s53acbf7e29c",
+       "text": "to analyze the vast amounts of medical data, it starts to identify patterns and connections that had gone unnoticed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f50e058b2c",
+   "repeat": false,
+   "window": "Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "preceding": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening.",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …",
+   "trials": [
+    {
+     "trial_id": "s3f50e058b2c-m",
+     "role": "main",
+     "target_id": "s3f50e058b2c",
+     "options": [
+      {
+       "stim_id": "s5bfb7db982a",
+       "text": "map thus became the starting point of their next adventure. Only now they needed to decide how they were going …"
+      },
+      {
+       "stim_id": "s46d4731cc3c",
+       "text": "island was marked with a strange symbol—a spiral intertwined with what looked like three stars. Mia traced her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d89c6647bf",
+   "repeat": false,
+   "window": "The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "preceding": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened.",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "trials": [
+    {
+     "trial_id": "s4d89c6647bf-m",
+     "role": "main",
+     "target_id": "s4d89c6647bf",
+     "options": [
+      {
+       "stim_id": "s0fa3bb52c70",
+       "text": "chains of grief that had bound him since his apprentice's departure. This was no ordinary anger—this was the ancient fury of the mountain folk, the kind that forge …"
+      },
+      {
+       "stim_id": "s45952dea6af",
+       "text": "chains of his apprentice's betrayal. With a roar that shook the very foundations of his workshop, Tormund vowed to find the one who had wronged him and make them …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc3ec7113717",
+   "repeat": false,
+   "window": "She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her …",
+   "trials": [
+    {
+     "trial_id": "sc3ec7113717-m",
+     "role": "main",
+     "target_id": "sc3ec7113717",
+     "options": [
+      {
+       "stim_id": "s0832e5eaf46",
+       "text": "massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …"
+      },
+      {
+       "stim_id": "s14558f3fe02",
+       "text": "massive body contorting in ways she never thought possible, her flippers morphing into limbs that trembled with each step. The music seemed to be transforming …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": true,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "sb4f058711c4",
+       "text": "as he tended to his small vegetable garden, making sure the tender shoots were safe from curious wildlife. In the afternoon, Theo would explore deeper into …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda7583444be",
+   "repeat": false,
+   "window": "The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "preceding": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty.",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "trials": [
+    {
+     "trial_id": "sda7583444be-m",
+     "role": "main",
+     "target_id": "sda7583444be",
+     "options": [
+      {
+       "stim_id": "s9da8a7e7de3",
+       "text": "With a renewed sense of purpose, Julius began to assemble the components of his Time Machine. He scavenged parts from abandoned factories, raided libraries for forbidden knowledge, and conducted …"
+      },
+      {
+       "stim_id": "s7c326043f45",
+       "text": "With unwavering determination, Julius dedicated every waking moment to his research, pouring all his energy into the construction of the Time Machine. He spent countless hours gathering rare …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

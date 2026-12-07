@@ -78,9 +78,14 @@ def enforce(original: str, corrected: str, cfg: Dict) -> Dict[str, object]:
             notes.append("restored_capital_start")
 
     # 2. No terminal punctuation added where there was none.
-    if o and o[-1] not in TERMINAL and c and c[-1] in TERMINAL:
-        c = c.rstrip(TERMINAL).rstrip()
-        notes.append("removed_added_terminal_punct")
+    quotes = "\"'”’"
+    if o and o[-1] not in TERMINAL and c:
+        if o[-1] not in quotes and re.search(r"[.!?…,;:]+\s*[\"'”’]*$", c):
+            c = re.sub(r"[.!?…,;:]+\s*[\"'”’]*$", "", c).rstrip()
+            notes.append("removed_added_terminal_punct")
+        elif c[-1] in TERMINAL:
+            c = c.rstrip(TERMINAL).rstrip()
+            notes.append("removed_added_terminal_punct")
 
     # 3. Reject rewrites.
     sim = _similarity(o, c)
@@ -114,34 +119,77 @@ class Corrector:
         return passage
 
 
+def _fallback_emnlp(raw: str, emnlp: str, gcfg: Dict) -> str:
+    """Apply case and terminal-punctuation preservation to the EMNLP fallback text."""
+    res = enforce(raw, emnlp, {**gcfg, "min_similarity": 0.0, "max_word_delta": 999})
+    return str(res["text"]) if res["text"] is not None else " ".join(str(emnlp).split())
+
+
 def correct_human_turns(turns: pd.DataFrame, cfg: Dict, checkpoint: Path, workers: int = 8,
                         corrector: Optional[Corrector] = None) -> pd.DataFrame:
     """
     Correct every human turn (in story order, context = the corrected story so
-    far). Resumable: results are appended to `checkpoint` as JSONL.
+    far). Resumable: results are stored in `checkpoint` as JSONL.
+    Matches existing checkpoint records by (story_id, norm_raw) so turn-index
+    reordering in HH stories never misaligns text_display.
     Returns one row per human turn with original, LLM output and final text.
     """
     gcfg = cfg["grammar_fix"]
-    done: Dict[tuple, Dict] = {}
+    by_raw: Dict[tuple, Dict] = {}
     if checkpoint.exists():
         for line in open(checkpoint):
             try:
                 r = json.loads(line)
-                done[(r["story_id"], r["turn_index"])] = r
+                raw_norm = " ".join(str(r.get("original", "")).split())
+                by_raw[(r["story_id"], raw_norm)] = r
             except json.JSONDecodeError:
                 continue
 
-    # Context uses the previous turns' display text: EMNLP-corrected human
-    # turns and raw AI turns. Turns are corrected independently, so stories
-    # can run in parallel.
+    done: Dict[tuple, Dict] = {}
     jobs = []
+    dirty_checkpoint = False
     for sid, st in turns.sort_values(["story_id", "turn_index"]).groupby("story_id", sort=False):
         shown: List[str] = []
         for _, t in st.iterrows():
-            if t.author_type == "human" and (sid, int(t.turn_index)) not in done:
-                ctx = " ".join(" ".join(shown).split())[-gcfg["context_chars"]:]
-                jobs.append((sid, int(t.turn_index), ctx, str(t.text_raw), str(t.text_display)))
+            if t.author_type == "human":
+                idx = int(t.turn_index)
+                raw = str(t.text_raw)
+                emnlp = str(t.text_display)
+                raw_norm = " ".join(raw.split())
+                existing = by_raw.get((sid, raw_norm))
+                if existing is not None:
+                    llm_out = existing.get("llm")
+                    res = enforce(raw, llm_out, gcfg) if llm_out else {
+                        "text": None, "status": existing.get("status", "rejected_rewrite"), "notes": []
+                    }
+                    final = res["text"] if res["text"] is not None else _fallback_emnlp(raw, emnlp, gcfg)
+                    rec = {
+                        "story_id": sid,
+                        "turn_index": idx,
+                        "original": raw,
+                        "emnlp": emnlp,
+                        "llm": llm_out,
+                        "final": final,
+                        "status": res["status"],
+                        "similarity": res.get("similarity", existing.get("similarity")),
+                        "word_delta": res.get("word_delta", existing.get("word_delta")),
+                        "notes": ";".join(res.get("notes", [])),
+                    }
+                    if existing.get("turn_index") != idx or existing.get("final") != final:
+                        dirty_checkpoint = True
+                    done[(sid, idx)] = rec
+                else:
+                    ctx = " ".join(" ".join(shown).split())[-gcfg["context_chars"]:]
+                    jobs.append((sid, idx, ctx, raw, emnlp))
             shown.append(str(t.text_display))
+
+    if dirty_checkpoint and not jobs:
+        with open(checkpoint, "w") as f:
+            for rec in done.values():
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+    if not jobs:
+        return pd.DataFrame(done.values())
 
     corrector = corrector or Corrector(gcfg)
     lock = threading.Lock()
@@ -154,7 +202,7 @@ def correct_human_turns(turns: pd.DataFrame, cfg: Dict, checkpoint: Path, worker
             except Exception as e:  # noqa: BLE001  (e.g. malformed JSON after retries)
                 out = None
                 res = {"text": None, "status": "llm_error", "notes": [type(e).__name__]}
-            final = res["text"] if res["text"] is not None else " ".join(emnlp.split())
+            final = res["text"] if res["text"] is not None else _fallback_emnlp(raw, emnlp, gcfg)
             rec = {"story_id": sid, "turn_index": idx, "original": raw, "emnlp": emnlp, "llm": out,
                    "final": final, "status": res["status"], "similarity": res.get("similarity"),
                    "word_delta": res.get("word_delta"), "notes": ";".join(res.get("notes", []))}

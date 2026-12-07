@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 147,
+ "repeat_block_ids": [
+  "s98ea5532bfe",
+  "s36318a5f8e4"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "see5541a4b3c",
+   "repeat": false,
+   "window": "Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "A girl with a dream, many moons ago, a young maiden lived in a tower.",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "see5541a4b3c-m",
+     "role": "main",
+     "target_id": "see5541a4b3c",
+     "options": [
+      {
+       "stim_id": "sb46cd8c594d",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "s60fae8d0195",
+       "text": "cottage, smoke was rising from the chimney, and the sound of someone humming a gentle tune could be heard coming …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s561a932eb36",
+   "repeat": false,
+   "window": "Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to …",
+   "trials": [
+    {
+     "trial_id": "s561a932eb36-m",
+     "role": "main",
+     "target_id": "s561a932eb36",
+     "options": [
+      {
+       "stim_id": "se42e428d11e",
+       "text": "herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making …"
+      },
+      {
+       "stim_id": "s7568b761d51",
+       "text": "herself, as she stopped at a small wooden bridge that crossed over a gentle stream, its soft gurgling sounds blending …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbcab7d15de5",
+   "repeat": false,
+   "window": "Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms and the master toad told Bob to fuck off. So, fuck off, Bob did. Again walking through the endless forest, in deep and …",
+   "preceding": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something.",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not pass!\". Bob the frog was startled and didn't know what to say. Instead, he offered the master toad one of his shrooms and the master toad told Bob to fuck off. So, fuck off, Bob did. Again walking through the endless forest, in deep and …",
+   "trials": [
+    {
+     "trial_id": "sbcab7d15de5-m",
+     "role": "main",
+     "target_id": "sbcab7d15de5",
+     "options": [
+      {
+       "stim_id": "s989cf0bb34c",
+       "text": "mossy darkness. While walking he heard the sound of running water and all of a sudden he was looking at a massive waterfall. After eating all the shrooms and …"
+      },
+      {
+       "stim_id": "sde37d013045",
+       "text": "darkening thought, Bob stumbled upon a hidden clearing. In the center of the clearing stood an enormous, ancient tree, its branches twisted and gnarled with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s98ea5532bfe",
+   "repeat": true,
+   "window": "Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "preceding": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice.",
+   "full": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice. Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "trials": [
+    {
+     "trial_id": "s98ea5532bfe-m",
+     "role": "main",
+     "target_id": "s98ea5532bfe",
+     "options": [
+      {
+       "stim_id": "s0f55d188061",
+       "text": "Disappointed but not discouraged, she climbed further up, and saw two tiny tits tattling on about some forest gossip. She asked, \"Pretty birds, will you be my …"
+      },
+      {
+       "stim_id": "sf9ab83ca1e4",
+       "text": "A deep rumble vibrated through the bark beneath her fingertips, startling her. Then came a voice, warm and ancient as sunlight filtered through countless leaves …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f1e3ca18f7",
+   "repeat": false,
+   "window": "Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "preceding": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr.",
+   "full": "A young bubble dragon. That has a passionate relationship with his kitchen utensils. The young bubble dragon's name is Mr. Big Mr. Big lived in a cozy cave near the edge of the Whimsical Woods, where the air was always filled with the scent of freshly baked treats and the sound of angry lawn mowers. Mr. Big Dingleberry has STOLEN the treats from the lawn Mower QUEEN, the treats are like religion to the lawn movers, and without them, the entire rhythm of the Whimsical Woods would be thrown into chaos. The lawn movers, a quirky and temperamental bunch, relied on the power of freshly baked treats to fuel their hunger for playing Y8 ild og vand, which is only allowed to be played by the lawn mower queen's subjects. Without the treats, they were restless and irritable, and the queen was furious. She summoned her best detective, a cunning fox named Finn, to track …",
+   "trials": [
+    {
+     "trial_id": "s3f1e3ca18f7-m",
+     "role": "main",
+     "target_id": "s3f1e3ca18f7",
+     "options": [
+      {
+       "stim_id": "s6a03fc59a27",
+       "text": "down the thief Mr. Big Dingleberry. Finn the detective knew that Mr. Big was known as the best thief on this side of the …"
+      },
+      {
+       "stim_id": "s6ff66d3a10a",
+       "text": "down the missing treats. Finn, with his sharp wit and keen sense of smell, set out through the woods, following the sweet …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6364f6a8a96",
+   "repeat": false,
+   "window": "It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …",
+   "preceding": "Once, not far too many years ago, a big accident happened.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper …",
+   "trials": [
+    {
+     "trial_id": "s6364f6a8a96-m",
+     "role": "main",
+     "target_id": "s6364f6a8a96",
+     "options": [
+      {
+       "stim_id": "se89fea3fbf6",
+       "text": "in the old part of town. A part she normally was not allowed to go near, but the circumstances made …"
+      },
+      {
+       "stim_id": "sd293b7471a0",
+       "text": "into the fog-shrouded streets, her breath forming small clouds in the cold air. The old streetlamps …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s36318a5f8e4",
+   "repeat": true,
+   "window": "As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "preceding": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest.",
+   "full": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest. As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "trials": [
+    {
+     "trial_id": "s36318a5f8e4-m",
+     "role": "main",
+     "target_id": "s36318a5f8e4",
+     "options": [
+      {
+       "stim_id": "s65a350d85b0",
+       "text": "ancestor's mistakes or forging a new path. Torn by this revelation, Rowan must decide whether to embrace the magic within or find a separate way to protect Eldergrove from looming …"
+      },
+      {
+       "stim_id": "sa59a80a48a6",
+       "text": "predecessor's mistakes or breaking the curse that binds the sorcerer's essence to Eldergrove. The trees reveal that every creature transformed into wood still lives, trapped …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1b448439032",
+   "repeat": false,
+   "window": "I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "preceding": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus.",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "trials": [
+    {
+     "trial_id": "s1b448439032-m",
+     "role": "main",
+     "target_id": "s1b448439032",
+     "options": [
+      {
+       "stim_id": "s1de1c5b2fc5",
+       "text": "breathtakingly beautiful, a kaleidoscope of colors and lights that seemed to stretch on forever, and as we soared higher, the sound of sleigh bells and Santa …"
+      },
+      {
+       "stim_id": "s4c426f04ae8",
+       "text": "an enchanting sight, a patchwork of twinkling lights stretching out as far as the eye could see, each one a home filled with warmth and the promise of the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s823c5480a5d",
+   "repeat": false,
+   "window": "The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "trials": [
+    {
+     "trial_id": "s823c5480a5d-m",
+     "role": "main",
+     "target_id": "s823c5480a5d",
+     "options": [
+      {
+       "stim_id": "sc02ed03ccb0",
+       "text": "her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara …"
+      },
+      {
+       "stim_id": "s3843cec5687",
+       "text": "her age, with piercing blue eyes and hair as dark as the night sky. His name was Finn, and he was always courteous and kind to her, though she sensed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65758ddd659",
+   "repeat": false,
+   "window": "As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "preceding": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives.",
+   "full": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "trials": [
+    {
+     "trial_id": "s65758ddd659-m",
+     "role": "main",
+     "target_id": "s65758ddd659",
+     "options": [
+      {
+       "stim_id": "sdcabedf53f3",
+       "text": "news that her father wasn't feeling well. The phone call left Dana with a heavy heart and a tangled web of emotions. She paced her small apartment, the city lights flick …"
+      },
+      {
+       "stim_id": "s4a21890724b",
+       "text": "news that her father wasn't doing well. The thought of being far away from him, especially during this time, filled Dana with a sense of uncertainty and guilt. She had …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

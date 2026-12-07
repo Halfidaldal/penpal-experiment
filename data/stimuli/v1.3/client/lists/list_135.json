@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 135,
+ "repeat_block_ids": [
+  "sfc097760551",
+  "s96260c837a2"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfc097760551",
+   "repeat": true,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s2e336b1426a",
+       "text": "that she could not name. It was as if the morning had been waiting for him to appear, as if the sunlight had chosen his shoulders to rest …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb91c71d56ba",
+   "repeat": false,
+   "window": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "preceding": "",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along …",
+   "trials": [
+    {
+     "trial_id": "sb91c71d56ba-m",
+     "role": "main",
+     "target_id": "sb91c71d56ba",
+     "options": [
+      {
+       "stim_id": "s85e6847bc78",
+       "text": "but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it …"
+      },
+      {
+       "stim_id": "s28389903864",
+       "text": "the sidewalk, creating an impromptu ballet that the cats watched with great interest, their tails twitching in time with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc7190233f4",
+   "repeat": false,
+   "window": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "preceding": "",
+   "full": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "trials": [
+    {
+     "trial_id": "sfc7190233f4-m",
+     "role": "main",
+     "target_id": "sfc7190233f4",
+     "options": [
+      {
+       "stim_id": "s612a4ed3854",
+       "text": "poison. He figured out that he could use this kind of poison for other purposes. For good and for bad …"
+      },
+      {
+       "stim_id": "s2945ec1ddeb",
+       "text": "a strange luminous fungus that nobody in the village had ever seen before. Under the microscope it …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sba972185eca",
+   "repeat": false,
+   "window": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "preceding": "",
+   "full": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "trials": [
+    {
+     "trial_id": "sba972185eca-m",
+     "role": "main",
+     "target_id": "sba972185eca",
+     "options": [
+      {
+       "stim_id": "s178a2e8d41a",
+       "text": "clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those …"
+      },
+      {
+       "stim_id": "se8ea1711304",
+       "text": "feed them anymore, which was the one chore she had secretly dreaded since the day she'd adopted the lot of them. The neighbors …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s96260c837a2",
+   "repeat": true,
+   "window": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs …",
+   "trials": [
+    {
+     "trial_id": "s96260c837a2-m",
+     "role": "main",
+     "target_id": "s96260c837a2",
+     "options": [
+      {
+       "stim_id": "sc2387986771",
+       "text": "impossible to miss. Usually the water was calm, only a handful of ships passing by. This was not usual. Even the lights were glimmering …"
+      },
+      {
+       "stim_id": "sa1c97c6b3bf",
+       "text": "ibly close to the rocks, its hull a wall of white steel that blotted out the stars. Mara grabbed the radio handset and called the bridge …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se011cc2dd0a",
+   "repeat": false,
+   "window": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "preceding": "",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only …",
+   "trials": [
+    {
+     "trial_id": "se011cc2dd0a-m",
+     "role": "main",
+     "target_id": "se011cc2dd0a",
+     "options": [
+      {
+       "stim_id": "sf0ecd8b0431",
+       "text": "could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there …"
+      },
+      {
+       "stim_id": "s910cef93a88",
+       "text": "adults could receive. Children believed because they wanted to; adults, the letter explained in small silver print along the bottom …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s49980e290cb",
+   "repeat": false,
+   "window": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "preceding": "",
+   "full": "Some people are content with mediocrity and the average loop of life containing dropping the kids off at school, working a 9-5, waiting impatiently for the weekend, but not the Legend This is the story of a man who refused to settle for the mundane. His name was Thaddeus, but everyone called him The Legend. From a young age, Thaddeus knew that he was made for greatness - something more. He wasn't just put on earth just to experience the agony and misery that life often bestows. No, Thaddeus was destined for something extraordinary. His heart beat with an unquenchable fire, a relentless drive that pushed him to seek out …",
+   "trials": [
+    {
+     "trial_id": "s49980e290cb-m",
+     "role": "main",
+     "target_id": "s49980e290cb",
+     "options": [
+      {
+       "stim_id": "s4a92e51e7af",
+       "text": "the measures to improve his life, and the lives of those around him. After years of seeking, eventually Thaddeus found the secret to greatness …"
+      },
+      {
+       "stim_id": "s2c0d3cac317",
+       "text": "the strange, the forgotten, and the impossible. While other boys his age traded baseball cards and chased after the ice cream truck, Thaddeus …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8593ee336f7",
+   "repeat": false,
+   "window": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "preceding": "",
+   "full": "A young girl named Sophia who lived in a small village surrounded by dense forests and rolling hills. She had always been fascinated by the stories her grandmother used to tell her about the big castle nearby. She used to say that there lived fairies, trolls, wizards and a lot of wonderful creatures. Aside from the creatures, there also lived a prince, who was said to be kind and just, loved by all the inhabitants of the castle and the surrounding lands. According to Sophia's grandmother, the prince was on …",
+   "trials": [
+    {
+     "trial_id": "s8593ee336f7-m",
+     "role": "main",
+     "target_id": "s8593ee336f7",
+     "options": [
+      {
+       "stim_id": "s157c75eabc7",
+       "text": "a mission to find the perfect girl, so he could get married. The prince lost his parents years ago, so all he had was the creatures. The prince has been stuck on …"
+      },
+      {
+       "stim_id": "s4b4fe156607",
+       "text": "a quest of his own, though no one in the village could say what he sought. Some whispered that he was searching for a cure for a curse that had fallen on the castle …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8b44a66bd52",
+   "repeat": false,
+   "window": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed …",
+   "preceding": "",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed …",
+   "trials": [
+    {
+     "trial_id": "s8b44a66bd52-m",
+     "role": "main",
+     "target_id": "s8b44a66bd52",
+     "options": [
+      {
+       "stim_id": "s3968bc019bd",
+       "text": "from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …"
+      },
+      {
+       "stim_id": "sc3693b61ec3",
+       "text": "through the alleys, sending a shiver down their spines. The group exchanged nervous glances, their hands instinctively reaching for the hilts of their swords, now …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sead1f5dfc2d",
+   "repeat": false,
+   "window": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "preceding": "",
+   "full": "Once upon a time there was a small ant living in the very big forest. Every morning it would hear seven dwarfs singing on their ways to the diamond mine, their joyful voices echoing through the trees as they marched in unison, their pickaxes slung over their shoulders. The ant, whose name was Annie did not enjoy the singing at all. So one day, when an old, crooked witch came through the forest with a poisoned apple, Annie decided to …",
+   "trials": [
+    {
+     "trial_id": "sead1f5dfc2d-m",
+     "role": "main",
+     "target_id": "sead1f5dfc2d",
+     "options": [
+      {
+       "stim_id": "s446833d7c3c",
+       "text": "approach the witch and strike up a conversation, hoping to find a way to put an end to the dwarves' morning serenades. The witch, whose name was …"
+      },
+      {
+       "stim_id": "s23268a71847",
+       "text": "strike a bargain. She scurried up the witch's tattered hem, climbed along the crook of her bony arm, and whispered into her ear, \"I'll tell you …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

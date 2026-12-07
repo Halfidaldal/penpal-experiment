@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 25,
+ "repeat_block_ids": [
+  "s28556dde0ac",
+  "sf6a3257a384"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sda513b1200e",
+   "repeat": false,
+   "window": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "preceding": "",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in …",
+   "trials": [
+    {
+     "trial_id": "sda513b1200e-m",
+     "role": "main",
+     "target_id": "sda513b1200e",
+     "options": [
+      {
+       "stim_id": "s89f163e2324",
+       "text": "which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be …"
+      },
+      {
+       "stim_id": "s1bb0210cf4a",
+       "text": "fact not really thinking at all, except for the sacred daily questions of whether the current is too cold, whether that wriggling thing is …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbc24c965d9a",
+   "repeat": false,
+   "window": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "preceding": "",
+   "full": "Bob the frog. He lives in a toadstool house in the forest. One day he decided to go on an adventure and Explore the world of shrooms. Bob may have eaten a bit too many shrooms, and is now wondering around the trees feeling quite strange. As he continued wandering he suddenly stumbled into something. Bob the frog fell to the ground and as he looked up …",
+   "trials": [
+    {
+     "trial_id": "sbc24c965d9a-m",
+     "role": "main",
+     "target_id": "sbc24c965d9a",
+     "options": [
+      {
+       "stim_id": "s8aa1ac28a91",
+       "text": "he saw the big fat master toad, who, loudly roaring through the endless forest, stated \"you shall not …"
+      },
+      {
+       "stim_id": "s065103d32ff",
+       "text": "he saw a snail the size of a horse, its shell spiraling up into colors that weren't supposed to exist …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbd9f0bafb53",
+   "repeat": false,
+   "window": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "preceding": "",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "trials": [
+    {
+     "trial_id": "sbd9f0bafb53-m",
+     "role": "main",
+     "target_id": "sbd9f0bafb53",
+     "options": [
+      {
+       "stim_id": "se9e148a1de6",
+       "text": "loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared …"
+      },
+      {
+       "stim_id": "secdac5336a4",
+       "text": "crossed his path, he noticed a small gray kitten sitting in the gutter, soaked by the morning rain. Every other person had stepped around the creature …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s28556dde0ac",
+   "repeat": true,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s28556dde0ac-m",
+     "role": "main",
+     "target_id": "s28556dde0ac",
+     "options": [
+      {
+       "stim_id": "s0eea8ec5e63",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s304fd534e88",
+       "text": "them from upstream. It was a small wooden box, no larger than a loaf of bread, turning slowly in the current. Its corners were …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s914c8f54db1",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "trials": [
+    {
+     "trial_id": "s914c8f54db1-m",
+     "role": "main",
+     "target_id": "s914c8f54db1",
+     "options": [
+      {
+       "stim_id": "s369a0faa150",
+       "text": "looking at the door. But as I stand in the busy street, I realize that it may not be their relationship which is tense, but my …"
+      },
+      {
+       "stim_id": "sb0631ce87f8",
+       "text": "drifting toward the closed bedroom door as though it might open on its own. He poured me tea I hadn't asked for, and his hands …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9113789b9f6",
+   "repeat": false,
+   "window": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "preceding": "",
+   "full": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "trials": [
+    {
+     "trial_id": "s9113789b9f6-m",
+     "role": "main",
+     "target_id": "s9113789b9f6",
+     "options": [
+      {
+       "stim_id": "se6af2c3403a",
+       "text": "that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close …"
+      },
+      {
+       "stim_id": "s8495c43b75c",
+       "text": "a small gathering at a friend's apartment, that she met him. His name was Daniel, and he had kind eyes and an easy smile that put her at ease …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13cd202b519",
+   "repeat": false,
+   "window": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "preceding": "",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The …",
+   "trials": [
+    {
+     "trial_id": "s13cd202b519-m",
+     "role": "main",
+     "target_id": "s13cd202b519",
+     "options": [
+      {
+       "stim_id": "s304121bb44a",
+       "text": "majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …"
+      },
+      {
+       "stim_id": "se855aa8ab5f",
+       "text": "town's mayor, a man named Thomas Blackwood, was at the center of this web. He was a charismatic figure, beloved by the townsfolk for his efforts in preserving …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf6a3257a384",
+   "repeat": true,
+   "window": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "preceding": "",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One …",
+   "trials": [
+    {
+     "trial_id": "sf6a3257a384-m",
+     "role": "main",
+     "target_id": "sf6a3257a384",
+     "options": [
+      {
+       "stim_id": "s9373315ae0d",
+       "text": "in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I …"
+      },
+      {
+       "stim_id": "s18df78673e3",
+       "text": "rainy Tuesday morning, while Josh was in the back unpacking a delivery, I climbed the rolling ladder to dust the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa4ef6739e1b",
+   "repeat": false,
+   "window": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "preceding": "",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …",
+   "trials": [
+    {
+     "trial_id": "sa4ef6739e1b-m",
+     "role": "main",
+     "target_id": "sa4ef6739e1b",
+     "options": [
+      {
+       "stim_id": "s4d2cc38c454",
+       "text": "has improved our lives. We can cure diseases, travel the world, and even explore space. Nature can't do that.\" Thorne's branches swayed thoughtfully in the …"
+      },
+      {
+       "stim_id": "scb61072be98",
+       "text": "humans have brought into the world. We built engines that outrun the wind and lamps that banish the night.\" Thorne let the silence stretch, the way only …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se6e16c3c4de",
+   "repeat": false,
+   "window": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "preceding": "",
+   "full": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "trials": [
+    {
+     "trial_id": "se6e16c3c4de-m",
+     "role": "main",
+     "target_id": "se6e16c3c4de",
+     "options": [
+      {
+       "stim_id": "se58299f60d0",
+       "text": "reach, and they never seem to stop multiplying. But Clara, my sister, has this way of making even the most skeptical of us believe in something magical. One day …"
+      },
+      {
+       "stim_id": "sc17d3e1106f",
+       "text": "reach, mocking me with their twitching noses whenever I try to chase them out of Mom's garden. Last spring they ate every last one of her lettuce seedlings, and …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 58,
+ "repeat_block_ids": [
+  "s61912c04787",
+  "s13e13b2ede9"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sba52d87887c",
+   "repeat": false,
+   "window": "Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "preceding": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent.",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had peed. And to his surprise, the elephant smelled it immediately. The elephant started drinking it, and it really liked the …",
+   "trials": [
+    {
+     "trial_id": "sba52d87887c-m",
+     "role": "main",
+     "target_id": "sba52d87887c",
+     "options": [
+      {
+       "stim_id": "sfca5294cb86",
+       "text": "way that this was not actually happening. Marc had just imagined it, and decided that he was not going to …"
+      },
+      {
+       "stim_id": "s8f400534ab3",
+       "text": "taste, which made Marc feel quite embarrassed. John laughed so hard he nearly fell off the elephant's back …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s25a0221cb05",
+   "repeat": false,
+   "window": "Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "preceding": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought.",
+   "full": "A young CEO with a dream. The dream is deeply rooted in personal memories. It all started in Austria, in 1968. It was the peak of the summer of love, starting at the ice cream store right outside the office. Lisa had just left an important meeting and was now heading down to the river in the middle of the city. She wanted to take her bike, but forgot that the tire was deeply flat. As she started to hike, this made her meditate on the beautiful nature surrounding her. The river through the hills and the trees moving with the wind. She has never really been much of an outdoorsy type, but on this particular day, the world was just stunning!!! If only she had some kind of way to capture the beauty of this very moment, she thought to herself. But her phone had just died. Crap, she thought. Now she couldn't share this on her Instagram story making her feel rather unsatisfied, unseen really. If only my friends could see me now, that's what she really wanted. If only a device existed that could make them see what I saw. She continued down the river around a big rock when she saw something startling. An otter was lying on its back, ever so peacefully. This, she knew, was truly remarkable. She squeezed her eyes. What if a simple twitch of the eye could upload this to the …",
+   "trials": [
+    {
+     "trial_id": "s25a0221cb05-m",
+     "role": "main",
+     "target_id": "s25a0221cb05",
+     "options": [
+      {
+       "stim_id": "s254238a839e",
+       "text": "tV of her grandparents. She didn't see them often after moving, and they were always talking about the beautiful nature they had seen …"
+      },
+      {
+       "stim_id": "sc7474562c39",
+       "text": "world instantly? This thought stuck with her, planting the seed of an idea. Tecnología was always second nature to her, and suddenly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s61912c04787",
+   "repeat": true,
+   "window": "What was that? In the distance? Could it really be a creature undeterred by the foul, foul air that had filled the surroundings? Paul went closer to the palm tree. When she finally made it over there, there was nothing to be seen. Oh well, time for a rest. She sat down for a while thinking about the flash of light she had seen. She had really hoped it could be a friend, but alas! It turned out to be yet another disappointment to …",
+   "preceding": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected.",
+   "full": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected. What was that? In the distance? Could it really be a creature undeterred by the foul, foul air that had filled the surroundings? Paul went closer to the palm tree. When she finally made it over there, there was nothing to be seen. Oh well, time for a rest. She sat down for a while thinking about the flash of light she had seen. She had really hoped it could be a friend, but alas! It turned out to be yet another disappointment to …",
+   "trials": [
+    {
+     "trial_id": "s61912c04787-m",
+     "role": "main",
+     "target_id": "s61912c04787",
+     "options": [
+      {
+       "stim_id": "s471f122b00d",
+       "text": "add to the pile. She packed up her towel and started turning around, because she had to be home before sunset. As she turned, another flash of light caught her eye, this …"
+      },
+      {
+       "stim_id": "s5daee564443",
+       "text": "add to her collection. Paul sighed deeply, releasing another cloud of her signature stench into the tropical breeze. Just as she was about to continue her journey, a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s645636e6328",
+   "repeat": false,
+   "window": "Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "preceding": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something.",
+   "full": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something. Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "trials": [
+    {
+     "trial_id": "s645636e6328-m",
+     "role": "main",
+     "target_id": "s645636e6328",
+     "options": [
+      {
+       "stim_id": "sa27b6be2623",
+       "text": "seemed to change in character. Just the slightest. Enough to feel it without being able to point out quite what had changed. But something had …"
+      },
+      {
+       "stim_id": "s08042ae370d",
+       "text": "intensified, transforming from quiet murmurs to hurried whispers filled with urgency. It was as though a secret conversation was taking place …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f0b54bb933",
+   "repeat": false,
+   "window": "David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "preceding": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself.",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "trials": [
+    {
+     "trial_id": "s3f0b54bb933-m",
+     "role": "main",
+     "target_id": "s3f0b54bb933",
+     "options": [
+      {
+       "stim_id": "s4d313813a9f",
+       "text": "working, hope finally becomes tangible. David is so close to finding a cure for his grandmother. But the system …"
+      },
+      {
+       "stim_id": "s8786c3196b9",
+       "text": "to churn out promising results, David feels a glimmer of hope. He and his team refine the AI, optimizing it further …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sca086c9dae1",
+   "repeat": false,
+   "window": "She was sure that the creatures were honestly good and just wanted attention and connection with the human world. One night, Sophia decided to follow the whispering sounds into the woods, and as she walked deeper into the darkness, the whispers grew louder and suddenly she saw a small gathering of the creatures. They were whispering to each other and hadn't seen Sophia, they were all tiny, mischievous beings with delicate wings and leaves for hair, their eyes twinkling like fireflies as they conversed in hushed tones, completely absorbed …",
+   "preceding": "A young girl named Sophia, who lived in a small, secluded village surrounded by dense woods and winding rivers. She had always been fascinated by the whispers of an ancient magic that always were whispering about the woods and the rivers. Sophia was sure that we humans are not alone in this world, and that there were creatures lurking just beyond the edge of the village, watching and waiting. The villagers had always been tight-lipped about the strange whispering. But Sophia wasn't afraid.",
+   "full": "A young girl named Sophia, who lived in a small, secluded village surrounded by dense woods and winding rivers. She had always been fascinated by the whispers of an ancient magic that always were whispering about the woods and the rivers. Sophia was sure that we humans are not alone in this world, and that there were creatures lurking just beyond the edge of the village, watching and waiting. The villagers had always been tight-lipped about the strange whispering. But Sophia wasn't afraid. She was sure that the creatures were honestly good and just wanted attention and connection with the human world. One night, Sophia decided to follow the whispering sounds into the woods, and as she walked deeper into the darkness, the whispers grew louder and suddenly she saw a small gathering of the creatures. They were whispering to each other and hadn't seen Sophia, they were all tiny, mischievous beings with delicate wings and leaves for hair, their eyes twinkling like fireflies as they conversed in hushed tones, completely absorbed …",
+   "trials": [
+    {
+     "trial_id": "sca086c9dae1-m",
+     "role": "main",
+     "target_id": "sca086c9dae1",
+     "options": [
+      {
+       "stim_id": "s850eda6a55c",
+       "text": "in each other's company, and they giggled too. And they had small cute fingers, six on each hand, one hand green and the …"
+      },
+      {
+       "stim_id": "s14d44a5bcc9",
+       "text": "in what appeared to be a serious debate. Sophia held her breath and crouched behind a fallen log, straining to hear their …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda7583444be",
+   "repeat": false,
+   "window": "The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "preceding": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty.",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "trials": [
+    {
+     "trial_id": "sda7583444be-m",
+     "role": "main",
+     "target_id": "sda7583444be",
+     "options": [
+      {
+       "stim_id": "s9da8a7e7de3",
+       "text": "With a renewed sense of purpose, Julius began to assemble the components of his Time Machine. He scavenged parts from abandoned factories, raided libraries for forbidden knowledge, and conducted …"
+      },
+      {
+       "stim_id": "s553b9fdefe7",
+       "text": "And so, with a fierce determination burning within him, Julius devoted every waking moment to the construction of his Time Machine, meticulously assembling the complex array of gears, wires, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": false,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "s502d0d81df1",
+       "text": "She gripped the lantern tighter, its flickering light casting long shadows against the crumbling brick facades. The seventh accident had happened just hours ago—another building …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s823c5480a5d",
+   "repeat": false,
+   "window": "The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …",
+   "trials": [
+    {
+     "trial_id": "s823c5480a5d-m",
+     "role": "main",
+     "target_id": "s823c5480a5d",
+     "options": [
+      {
+       "stim_id": "sc02ed03ccb0",
+       "text": "her age, with a charming smile and an easy laugh. His name was Aiden, and he had a knack for crafting stories as captivating as her books. As Elara …"
+      },
+      {
+       "stim_id": "s3843cec5687",
+       "text": "her age, with piercing blue eyes and hair as dark as the night sky. His name was Finn, and he was always courteous and kind to her, though she sensed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13e13b2ede9",
+   "repeat": true,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s13e13b2ede9-m",
+     "role": "main",
+     "target_id": "s13e13b2ede9",
+     "options": [
+      {
+       "stim_id": "sb8075ab1d94",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "s62d85c37c5c",
+       "text": "and eyes as deep and mysterious as the night sky. Despite their differences, the sisters were inseparable, sharing a bond that was as strong as the …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

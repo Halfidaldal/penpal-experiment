@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 74,
+ "repeat_block_ids": [
+  "se90c797e6b6",
+  "s1be13b0a8e3"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s852f6503540",
+   "repeat": false,
+   "window": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "preceding": "",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare …",
+   "trials": [
+    {
+     "trial_id": "s852f6503540-m",
+     "role": "main",
+     "target_id": "s852f6503540",
+     "options": [
+      {
+       "stim_id": "se4241e85497",
+       "text": "one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to …"
+      },
+      {
+       "stim_id": "sedfdec67cd1",
+       "text": "one, but Maggie was a private person and didn't like to trouble others, so she reluctantly got dressed and headed out to the local shops to buy some replacements …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s311d6417bab",
+   "repeat": false,
+   "window": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find …",
+   "preceding": "",
+   "full": "Two little birds who decided to travel to Africa not for the winter but for the summer. One of the little birds was called John and the other was called Marc. They wanted to go to Africa because they wanted to go on a jeep safari. Their big dream was to see an elephant and ride its back all across Africa to see the wilderness and explore the continent. Marc was particularly interested in how the elephants find water on the savannah. Marc had heard in bird school that elephants have a special ability to find …",
+   "trials": [
+    {
+     "trial_id": "s311d6417bab-m",
+     "role": "main",
+     "target_id": "s311d6417bab",
+     "options": [
+      {
+       "stim_id": "s4372d28bca1",
+       "text": "water in the most barren of places by smelling it. He wanted to get a drop of water and see if the elephant smelled it. Now he just had …"
+      },
+      {
+       "stim_id": "sd237e308d93",
+       "text": "d water even from miles away, sniffing it out on the wind and remembering old riverbeds that had long since run dry. \"If we stay close …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se90c797e6b6",
+   "repeat": true,
+   "window": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, …",
+   "preceding": "",
+   "full": "Flip-flop, the breakdancer. They had been keen to breakdance ever since they were a small kid, and had been dancing in class nonstop to the great annoyance of all the teachers. One day, a teacher had had enough and he kicked Flipflop out of the classroom. This was the beginning of a lifelong journey away from schools and teachers and toward dancing. Flip-flop trained more and more and by the next full moon, he was able to make flip-flops like never before. He danced and danced and he dreamed that one day he would dance all the way to the moon. However, …",
+   "trials": [
+    {
+     "trial_id": "se90c797e6b6-m",
+     "role": "main",
+     "target_id": "se90c797e6b6",
+     "options": [
+      {
+       "stim_id": "s2db29b18b85",
+       "text": "the teacher that kicked him out on that fateful day continued to haunt him. However much he begged, his parents would not let him stay home from school, and this Wednesday …"
+      },
+      {
+       "stim_id": "s6594fcb62cb",
+       "text": "a group of fierce dance critics, known for their scathing reviews, had other plans. They had been tracking Flipflop's progress and were determined to put an end to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfc097760551",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "sfc097760551-m",
+     "role": "main",
+     "target_id": "sfc097760551",
+     "options": [
+      {
+       "stim_id": "s236c5baa5c6",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s43d9a35e98a",
+       "text": "and she felt an unexplainable connection to him. As they started talking, Sofie discovered that Magnus was a musician, and his voice was …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0abc606550b",
+   "repeat": false,
+   "window": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "preceding": "",
+   "full": "A lighthouse keeper who had forgotten how to dream. For seventeen years, Magdalena had climbed the spiral stairs each evening, lit the great big beam that circled night after night, warning ships of her presence. The fear was not that they might die upon impact, but that she might finally have to speak to another living soul. The isolation had become her armor, the light her only companion. She knew every crack in the lens, …",
+   "trials": [
+    {
+     "trial_id": "s0abc606550b-m",
+     "role": "main",
+     "target_id": "s0abc606550b",
+     "options": [
+      {
+       "stim_id": "sced6da8492f",
+       "text": "how its broken beams of light shattered the water into millions of pieces and the comforting silence …"
+      },
+      {
+       "stim_id": "s188ee45f5d3",
+       "text": "every groan of the iron stairs, every mood the sea wore like a changeable coat. She had catalogued …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1be13b0a8e3",
+   "repeat": true,
+   "window": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "preceding": "",
+   "full": "A small town called Willow Creek, nestled between mist-covered hills and a shimmering lake. The townsfolk often spoke of peculiar happenings, whispering tales of mysterious lights that danced across the high grass. The lights enchanted every soul who laid eyes on the shining lights. Near the town was a dusty cave. No one had ever dared to enter it, as it was said to be guarded by ancient spirits. Legends suggested the cave held the secret to the lights' origins. Young Emily, fueled by …",
+   "trials": [
+    {
+     "trial_id": "s1be13b0a8e3-m",
+     "role": "main",
+     "target_id": "s1be13b0a8e3",
+     "options": [
+      {
+       "stim_id": "sf5c0ab9f0b7",
+       "text": "curiosity and youth, made up her mind and began the climb up to the cave. She did not have anything to lose, she thought. Ever since her father …"
+      },
+      {
+       "stim_id": "s5e851ba58f6",
+       "text": "curiosity and a sense of adventure, decided to explore the cave, despite the warnings from the townsfolk. As she stepped inside, the air grew …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1a03294532e",
+   "repeat": false,
+   "window": "Elena, a young woman who lived in a small village nestled at the foot of the vast, misty mountains. Elena was known for her curiosity and her deep love for humans. One day an unknown man came to the village. Elena's mom told her that she was not allowed to neither speak nor go near him, warning that strangers often brought trouble. Despite her curiosity, Elena heeded her mother's advice, but the man's presence lingered in her thoughts. …",
+   "preceding": "",
+   "full": "Elena, a young woman who lived in a small village nestled at the foot of the vast, misty mountains. Elena was known for her curiosity and her deep love for humans. One day an unknown man came to the village. Elena's mom told her that she was not allowed to neither speak nor go near him, warning that strangers often brought trouble. Despite her curiosity, Elena heeded her mother's advice, but the man's presence lingered in her thoughts. …",
+   "trials": [
+    {
+     "trial_id": "s1a03294532e-m",
+     "role": "main",
+     "target_id": "s1a03294532e",
+     "options": [
+      {
+       "stim_id": "sfe09b8467ef",
+       "text": "She couldn't keep her distance. An afternoon when her mother was taking a nap, Elena looked out the window. To her surprise the man was standing right …"
+      },
+      {
+       "stim_id": "s3254995e18d",
+       "text": "She found herself glancing towards the village inn where the stranger was staying, wondering what had brought him to their secluded village and what …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s69ad85a46cf",
+   "repeat": false,
+   "window": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "preceding": "",
+   "full": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "trials": [
+    {
+     "trial_id": "s69ad85a46cf-m",
+     "role": "main",
+     "target_id": "s69ad85a46cf",
+     "options": [
+      {
+       "stim_id": "s341654f3477",
+       "text": "valgkort laid out on the table. Sooooo many options. What would his mother say? Argh, it is of no use. The dilemma was even still thundering in his …"
+      },
+      {
+       "stim_id": "s2d84a2d95f5",
+       "text": "kitchen table was buried under a drift of flyers, each one smiling up at him with a different politician's face. There was the one with the very …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7ec419dfb97",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "trials": [
+    {
+     "trial_id": "s7ec419dfb97-m",
+     "role": "main",
+     "target_id": "s7ec419dfb97",
+     "options": [
+      {
+       "stim_id": "s4613909c9eb",
+       "text": "but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and …"
+      },
+      {
+       "stim_id": "s671573997d5",
+       "text": "but only half the company had returned, and those who did would speak of nothing they had seen. They sat in the village tavern for a single night, hollow-eyed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se6e16c3c4de",
+   "repeat": false,
+   "window": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "preceding": "",
+   "full": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "trials": [
+    {
+     "trial_id": "se6e16c3c4de-m",
+     "role": "main",
+     "target_id": "se6e16c3c4de",
+     "options": [
+      {
+       "stim_id": "se58299f60d0",
+       "text": "reach, and they never seem to stop multiplying. But Clara, my sister, has this way of making even the most skeptical of us believe in something magical. One day …"
+      },
+      {
+       "stim_id": "s4f328e63e28",
+       "text": "reach, twitching their noses like they know something you don't, chewing through garden rows and leaving little piles of pellets everywhere as if signing their …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

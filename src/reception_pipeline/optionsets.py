@@ -23,10 +23,11 @@ from typing import Callable, Dict, List, Optional, Tuple
 import numpy as np
 import pandas as pd
 
-from .normalize import normalize
+from .normalize import ends_on_function_word, normalize, trim_to_target_length
+from .seam_qc import surface_confound_audit
 
 
-GEN_SLOTS = (("main", "gen_main"),)
+GEN_SLOTS = (("main", "gen_main"), ("sec1", "gen_sec1"), ("sec2", "gen_sec2"))
 
 
 def stim_id(salt: str, *parts: object) -> str:
@@ -79,74 +80,133 @@ def build_optionsets(targets: pd.DataFrame, samples: pd.DataFrame, turns: pd.Dat
                      cfg: Dict, salt: str, embed: Callable[[List[str]], np.ndarray]) -> Tuple[pd.DataFrame, pd.DataFrame, Dict]:
     ocfg, ncfg = cfg["optionsets"], cfg["normalize"]
     rng = random.Random(ocfg["seed"])
+    caliper = ocfg["length_caliper"]
+    max_trim_share = ocfg.get("max_trim_share", 0.40)
+    min_usable = ocfg.get("min_usable_alternatives", 4)
+    if cfg.get("version") == "dev":
+        min_usable = 1
+
     stims: List[Dict] = []
     sets: List[Dict] = []
-    log = {"dropped_targets": {}, "caliper_rejects": 0, "dup_rejects": 0, "qc_rejects": 0}
+    log: Dict[str, object] = {
+        "dropped_targets": {},
+        "caliper_rejects": 0,
+        "trim_rejects": {"too_short": 0, "max_trim_exceeded": 0},
+        "dup_rejects": 0,
+        "qc_rejects": 0,
+    }
 
     for _, tg in targets.iterrows():
         real_raw = real_text(tg)
         rn = normalize(real_raw, ncfg["wordlist_lang"], ncfg["ellipsis"])
         real_len = len(rn["text_norm"])
+        real_ends_func = ends_on_function_word(str(rn["text_norm"]), ncfg["ellipsis"])
         pool = samples[(samples.target_id == tg.target_id)].copy()
         log["qc_rejects"] += int(pool.qc_reason.notna().sum())
         pool = pool[pool.qc_reason.isna()]
-        lo, hi = real_len * (1 - ocfg["length_caliper"]), real_len * (1 + ocfg["length_caliper"])
-        in_cal = pool.text_norm.str.len().between(lo, hi)
-        log["caliper_rejects"] += int((~in_cal).sum())
-        pool = pool[in_cal]
 
-        # One sample per generator slot, each from that slot's model (never the
-        # original author's), none a near-duplicate of the real turn or of each other.
-        slot_models = [(slot, cfg["models"][str(tg[col])]["id"]) for slot, col in GEN_SLOTS]
-        chosen: List[Tuple[str, int]] = []
-        kept_vecs = None
-        for slot, model_id in slot_models:
-            sub = pool[pool.model_id == model_id]
-            order = list(sub.index)
-            rng.shuffle(order)
-            order.sort(key=lambda i: abs(len(sub.loc[i, "text_norm"]) - real_len))
-            if not order:
-                break
-            vecs = embed([rn["text_norm"]] + [pool.loc[c, "text_norm"] for _, c in chosen] +
-                         [sub.loc[i, "text_norm"] for i in order])
-            base = vecs[: 1 + len(chosen)]
-            pick = None
-            for j, i in enumerate(order):
-                v = vecs[1 + len(chosen) + j]
-                if max(float(v @ k) for k in base) >= ocfg["max_pair_cosine"]:
+        trimmed_rows: List[Dict] = []
+        for _, smp in pool.iterrows():
+            tr = trim_to_target_length(
+                smp.text,
+                real_len,
+                lang=ncfg["wordlist_lang"],
+                ellipsis=ncfg["ellipsis"],
+                caliper=caliper,
+                max_trim_share=max_trim_share,
+                real_ends_func=real_ends_func,
+            )
+            if not tr["usable"]:
+                log["caliper_rejects"] += 1
+                reason = str(tr["drop_reason"] or "other")
+                log["trim_rejects"][reason] = log["trim_rejects"].get(reason, 0) + 1
+                continue
+            trimmed_rows.append({
+                "smp": smp,
+                "text_norm": tr["text_norm"],
+                "text_untrimmed": tr["text_untrimmed"],
+                "ragged_word_dropped": tr["ragged_word_dropped"],
+                "n_words_trimmed": int(tr["n_words_trimmed"]),
+                "length_ratio": float(tr["length_ratio"]),
+            })
+
+        # Near-duplicate check against the real turn (cosine < max_pair_cosine).
+        usable_rows: List[Dict] = []
+        if trimmed_rows:
+            vecs = embed([rn["text_norm"]] + [r["text_norm"] for r in trimmed_rows])
+            real_vec = vecs[0]
+            for j, r in enumerate(trimmed_rows):
+                v = vecs[1 + j]
+                if float(v @ real_vec) >= ocfg["max_pair_cosine"]:
                     log["dup_rejects"] += 1
                     continue
-                pick = i
-                break
-            if pick is None:
-                break
-            chosen.append((slot, pick))
-        if len(chosen) < len(slot_models):
-            got = ", ".join(s for s, _ in chosen) or "none"
-            log["dropped_targets"][tg.target_id] = f"usable samples only for: {got}"
+                usable_rows.append(r)
+
+        if len(usable_rows) < min_usable:
+            log["dropped_targets"][tg.target_id] = (
+                f"usable alternatives: {len(usable_rows)} (< {min_usable})"
+            )
             continue
 
+        # Group usable alternatives by slot/model and interleave round-robin so
+        # cycling across lists uses generator models and samples equally often.
+        slot_models = []
+        for slot, col in GEN_SLOTS:
+            val = tg.get(col)
+            if val is not None and not pd.isna(val):
+                slot_models.append((slot, cfg["models"][str(val)]["id"]))
+
+        by_model: Dict[str, List[Dict]] = {m_id: [] for _, m_id in slot_models}
+        slot_by_model: Dict[str, str] = {m_id: slot for slot, m_id in slot_models}
+        for r in usable_rows:
+            m_id = str(r["smp"].model_id)
+            by_model.setdefault(m_id, []).append(r)
+            slot_by_model.setdefault(m_id, str(r["smp"].get("slot", "main")))
+
+        for m_id, m_list in by_model.items():
+            rng.shuffle(m_list)
+            m_list.sort(key=lambda r: abs(len(r["text_norm"]) - real_len))
+
+        ordered_rows: List[Tuple[str, Dict]] = []
+        model_order = [m_id for _, m_id in slot_models] + [
+            m_id for m_id in by_model if m_id not in {m for _, m in slot_models}
+        ]
+        max_len = max((len(v) for v in by_model.values()), default=0)
+        for idx in range(max_len):
+            for m_id in model_order:
+                if idx < len(by_model.get(m_id, [])):
+                    ordered_rows.append((slot_by_model[m_id], by_model[m_id][idx]))
+
         real_id = stim_id(salt, tg.target_id, "real")
-        stims.append(dict(stim_id=real_id, target_id=tg.target_id, kind="real", is_real=True,
-                          sample_idx=None, source=tg.target_type, author_type=tg.author_type,
-                          model_id=cfg["models"][tg.llm_type]["id"] if tg.author_type == "ai" else None,
-                          story_id=tg.story_id, turn_index=int(tg.turn_index),
-                          text_unnormalised=real_raw, text_norm=rn["text_norm"],
-                          ragged_word_dropped=rn["ragged_word_dropped"], slot="real"))
-        ids = {}
-        for slot, i in chosen:
-            smp = pool.loc[i]
+        stims.append(dict(
+            stim_id=real_id, target_id=tg.target_id, kind="real", is_real=True,
+            sample_idx=None, source=tg.target_type, author_type=tg.author_type,
+            model_id=cfg["models"][str(tg.llm_type)]["id"] if tg.author_type == "ai" else None,
+            story_id=tg.story_id, turn_index=int(tg.turn_index),
+            text_unnormalised=real_raw, text_untrimmed=rn["text_norm"],
+            text_norm=rn["text_norm"], ragged_word_dropped=rn["ragged_word_dropped"],
+            n_words_trimmed=0, length_ratio=1.0, slot="real",
+        ))
+
+        pool_ids: List[str] = []
+        for slot, r in ordered_rows:
+            smp = r["smp"]
             sid = stim_id(salt, tg.target_id, "sample", smp.model_id, int(smp.sample_idx))
-            ids[slot] = sid
-            stims.append(dict(stim_id=sid, target_id=tg.target_id, kind="sample", is_real=False,
-                              sample_idx=int(smp.sample_idx), source=tg.target_type, author_type="ai",
-                              model_id=smp.model_id, story_id=tg.story_id, turn_index=int(tg.turn_index),
-                              text_unnormalised=smp.text, text_norm=smp.text_norm,
-                              ragged_word_dropped=smp.ragged_word_dropped, slot=slot))
-        main = [ids["main"]]
-        sets.append(dict(target_id=tg.target_id, target_type=tg.target_type, story_id=tg.story_id,
-                         real_stim=real_id, main_samples=main,
-                         real_len=real_len))
+            pool_ids.append(sid)
+            stims.append(dict(
+                stim_id=sid, target_id=tg.target_id, kind="sample", is_real=False,
+                sample_idx=int(smp.sample_idx), source=tg.target_type, author_type="ai",
+                model_id=smp.model_id, story_id=tg.story_id, turn_index=int(tg.turn_index),
+                text_unnormalised=smp.text, text_untrimmed=r["text_untrimmed"],
+                text_norm=r["text_norm"], ragged_word_dropped=r["ragged_word_dropped"],
+                n_words_trimmed=r["n_words_trimmed"], length_ratio=r["length_ratio"], slot=slot,
+            ))
+
+        sets.append(dict(
+            target_id=tg.target_id, target_type=tg.target_type, story_id=tg.story_id,
+            real_stim=real_id, main_samples=pool_ids, n_usable=len(pool_ids),
+            real_len=real_len,
+        ))
 
     sets_df = pd.DataFrame(sets)
     stims_df = pd.DataFrame(stims)
@@ -159,6 +219,7 @@ def build_optionsets(targets: pd.DataFrame, samples: pd.DataFrame, turns: pd.Dat
         sets_df["decoy_stim"] = None
         log["targets_without_decoy"] = len(sets_df)
     log["targets_kept"] = len(sets_df)
+    log["surface_confound_audit"] = surface_confound_audit(stims_df, ncfg["ellipsis"])
     return sets_df, stims_df, log
 
 

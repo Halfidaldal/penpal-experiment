@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 150,
+ "repeat_block_ids": [
+  "s6bf9b3c732c",
+  "s0fd48ce7fc8"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sfc7190233f4",
+   "repeat": false,
+   "window": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "preceding": "",
+   "full": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with …",
+   "trials": [
+    {
+     "trial_id": "sfc7190233f4-m",
+     "role": "main",
+     "target_id": "sfc7190233f4",
+     "options": [
+      {
+       "stim_id": "s612a4ed3854",
+       "text": "poison. He figured out that he could use this kind of poison for other purposes. For good and for bad …"
+      },
+      {
+       "stim_id": "s00affe56a86",
+       "text": "a strange silvery fungus that pulsed faintly under the microscope, as if it had a tiny heartbeat of its …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sccde0946745",
+   "repeat": false,
+   "window": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "preceding": "",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "trials": [
+    {
+     "trial_id": "sccde0946745-m",
+     "role": "main",
+     "target_id": "sccde0946745",
+     "options": [
+      {
+       "stim_id": "sc1286a48ac1",
+       "text": "having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was …"
+      },
+      {
+       "stim_id": "s9e85150201e",
+       "text": "every night as he tucked his bill beneath his wing: he wanted to become a lighthouse keeper. Not a sailor, not a flyer of great distances — just a small …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0a0d21aeb88",
+   "repeat": false,
+   "window": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "preceding": "",
+   "full": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "trials": [
+    {
+     "trial_id": "s0a0d21aeb88-m",
+     "role": "main",
+     "target_id": "s0a0d21aeb88",
+     "options": [
+      {
+       "stim_id": "s0b8191558c3",
+       "text": "find an actual human here to talk instead of the wild animals.\" With a lot of wounds on her body, she slowly moved towards …"
+      },
+      {
+       "stim_id": "s4ac5bef1dd2",
+       "text": "finally learn what's been wrong with the woods all week.\" The hooded figure stopped at the edge of the clearing, close enough …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6bf9b3c732c",
+   "repeat": true,
+   "window": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "preceding": "",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing …",
+   "trials": [
+    {
+     "trial_id": "s6bf9b3c732c-m",
+     "role": "main",
+     "target_id": "s6bf9b3c732c",
+     "options": [
+      {
+       "stim_id": "sd2f6da2a07d",
+       "text": "their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …"
+      },
+      {
+       "stim_id": "s82587d8517a",
+       "text": "a wide stretch of fog that rolled across the foot of the mountain like a slow gray tide. The meadow's familiar green had vanished behind them, and ahead the path sim …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s914c8f54db1",
+   "repeat": false,
+   "window": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "preceding": "",
+   "full": "What does it mean to be an in-law? I know this term so well, yet as I leave the apartment of my son and daughter-in-law the term in-law has gained new depth and layers I hadn't considered before. The door closes softly behind me, and I take a moment to breathe in the cool evening air. The city around me buzzes During my visit, my daughter-in-law didn't leave the bedroom to say hello or explain why she decided to stay in their bedroom through the entire visit. I can't help but wonder about the tension that must be lingering between them. My son, usually so talkative, was unusually quiet, his eyes often …",
+   "trials": [
+    {
+     "trial_id": "s914c8f54db1-m",
+     "role": "main",
+     "target_id": "s914c8f54db1",
+     "options": [
+      {
+       "stim_id": "s369a0faa150",
+       "text": "looking at the door. But as I stand in the busy street, I realize that it may not be their relationship which is tense, but my …"
+      },
+      {
+       "stim_id": "s6a79e8e643e",
+       "text": "darting towards the closed bedroom door as if checking to see if it was still shut, or perhaps waiting for it to open. The dinner …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s090a7ff0584",
+   "repeat": false,
+   "window": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "preceding": "",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "trials": [
+    {
+     "trial_id": "s090a7ff0584-m",
+     "role": "main",
+     "target_id": "s090a7ff0584",
+     "options": [
+      {
+       "stim_id": "s28e4dffc472",
+       "text": "a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began …"
+      },
+      {
+       "stim_id": "s0f671b44b65",
+       "text": "ched figure in a tattered merchant's cloak, clutching a small iron lockbox to his chest as three masked thugs closed in around him. The old …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5bd970256a5",
+   "repeat": false,
+   "window": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne …",
+   "preceding": "",
+   "full": "Two unlikely friends, a young inventor named Elara and a wise old tree spirit named Thorne. In a world where technology and nature often clashed, Elara explained to the tree that one day, nature would be inferior to technology. Thorne did not agree. \"Nature and technology can coexist,\" he said, his voice a gentle whisper through the leaves. \"Balance is key.\" Elara, intrigued by Thorne …",
+   "trials": [
+    {
+     "trial_id": "s5bd970256a5-m",
+     "role": "main",
+     "target_id": "s5bd970256a5",
+     "options": [
+      {
+       "stim_id": "s55fd5967dc6",
+       "text": "said, \"Why would balance be the key, if humans are superior to nature in all ways?\" and shrugged. \"Look at all of the innovation that …"
+      },
+      {
+       "stim_id": "sb06e8f069e6",
+       "text": "'s calm certainty, set down the brass gauge she had been fiddling with and sat among his roots. She had come to the grove expecting an …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0fd48ce7fc8",
+   "repeat": true,
+   "window": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "preceding": "",
+   "full": "Lila, a curious inventor living in the bustling city of Aetheria. Unlike the majority of its inhabitants, who spent their days lost in cloud-reaching skyscrapers, L Lila likes to walk around in the city exploring urban neighborhoods, where she looks for new food options. Yesterday she discovered a hidden alleyway lined with vibrant street art and intriguing scents wafting from small eateries. Drawn by the smell of spices, she followed her nose to a …",
+   "trials": [
+    {
+     "trial_id": "s0fd48ce7fc8-m",
+     "role": "main",
+     "target_id": "s0fd48ce7fc8",
+     "options": [
+      {
+       "stim_id": "sb67805d7631",
+       "text": "small store selling cookies and flowers. The combination of the newly baked cookies and the flowers made her mind think about the time …"
+      },
+      {
+       "stim_id": "sc9b283e9afe",
+       "text": "tiny stall wedged between two crumbling brick walls, where an old woman stirred a copper pot that hissed and glittered with an odd …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3ab09f75012",
+   "repeat": false,
+   "window": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs impossible to miss. Usually the water was calm, only a handful of ships passing by. This was not usual. Even the lights were glimmering …",
+   "preceding": "",
+   "full": "A lighthouse keeper who forgot how to sleep. Mara had tended the beacon on Skellig Point for seven years, watching ships pass She looked at the dark sea, waiting for a sign of movement that was coming closer. One night a large cruise line lit up the night. She almost felt blinded by the thousand glowing portholes, each one a tiny world of laughter and music drifting across the water. The vessel moved like a floating city, imposs impossible to miss. Usually the water was calm, only a handful of ships passing by. This was not usual. Even the lights were glimmering …",
+   "trials": [
+    {
+     "trial_id": "s3ab09f75012-m",
+     "role": "main",
+     "target_id": "s3ab09f75012",
+     "options": [
+      {
+       "stim_id": "s48215d98b1e",
+       "text": "strangely—pulsing in rhythms that didn't match the waves. Mara pressed her face against the cold glass of the lighthouse gallery, her breath fo …"
+      },
+      {
+       "stim_id": "secf9934ba5c",
+       "text": "wrongly, shivering and splitting apart as though the sea itself refused to hold their reflection steady. Mara pressed her face to the cold glass …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se7019f136ff",
+   "repeat": false,
+   "window": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "preceding": "",
+   "full": "A young girl named Elara, who lived in a quaint village nestled between towering mountains and dense, whispering forests. From a young age, Elara was known for her inability to climb trees. This was a big deal in the small village, because it was an important part of the annual Harvest Festival. Each year, children would race to the tallest apple trees, competing to gather the ripe fruit for the grand feast. Despite her struggles, Elara tried her best every year, only to fall down and be shamed. She was considered a loser. The biggest loser of …",
+   "trials": [
+    {
+     "trial_id": "se7019f136ff-m",
+     "role": "main",
+     "target_id": "se7019f136ff",
+     "options": [
+      {
+       "stim_id": "s89965e4f9a4",
+       "text": "the village, whispers often labeling her as such. But Elara's heart was resilient, her spirit unbroken. With each fall, she learned to adapt, finding other ways …"
+      },
+      {
+       "stim_id": "sc3c8008d4d5",
+       "text": "the village, a title that stung worse than any scraped knee or bruised elbow. The other children had taken to calling her \"Groundling,\" a name spat with such …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

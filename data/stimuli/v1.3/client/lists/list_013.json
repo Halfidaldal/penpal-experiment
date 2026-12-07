@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 13,
+ "repeat_block_ids": [
+  "s167af1a5ec0",
+  "s3b76d36a595"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sc64d1059496",
+   "repeat": false,
+   "window": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "preceding": "",
+   "full": "A very sweet dog who needed an owner. The dog was named Pluto. The dog was black and white and was ready for adoption at the local retirement home because the old lady that owned Pluto before, called Mary, just passed away. The love between Mary and Pluto was often very special. Sometimes Mary loved to cuddle Pluto, but sometimes she just wanted some alone time. Pluto was very confused with Mary, but he took all the love he …",
+   "trials": [
+    {
+     "trial_id": "sc64d1059496-m",
+     "role": "main",
+     "target_id": "sc64d1059496",
+     "options": [
+      {
+       "stim_id": "s76d4ee17101",
+       "text": "could get, sometimes even more and it is said that with sometimes even craving more from Mary, the old lady kept her joy in life even …"
+      },
+      {
+       "stim_id": "s7526ebb9518",
+       "text": "could get, because even on the days Mary needed quiet, she never once closed her bedroom door all the way — she always left it cracked …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s167af1a5ec0",
+   "repeat": true,
+   "window": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, …",
+   "preceding": "",
+   "full": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, …",
+   "trials": [
+    {
+     "trial_id": "s167af1a5ec0-m",
+     "role": "main",
+     "target_id": "s167af1a5ec0",
+     "options": [
+      {
+       "stim_id": "s432ed06083c",
+       "text": "the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from …"
+      },
+      {
+       "stim_id": "se64f06a8459",
+       "text": "they quickly discovered that saying each symbol aloud while their arms trembled was harder than it looked. The taller of the two researchers, a woman with a clipboard and a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sbd9f0bafb53",
+   "repeat": false,
+   "window": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "preceding": "",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that …",
+   "trials": [
+    {
+     "trial_id": "sbd9f0bafb53-m",
+     "role": "main",
+     "target_id": "sbd9f0bafb53",
+     "options": [
+      {
+       "stim_id": "se9e148a1de6",
+       "text": "loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared …"
+      },
+      {
+       "stim_id": "s7f62cc278d7",
+       "text": "crossed his path, he stumbled upon a small, mysterious shop with a sign that read \"Curios and Antiques.\" The shop's window display caught his eye, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s0a0d21aeb88",
+   "repeat": false,
+   "window": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "preceding": "",
+   "full": "There was something off about this particular day, though he couldn't quite figure out what it was. Something strange was in the the woods in front of Nate's cabin. After staying up all night, he thought he was hallucinating while he saw a 'hooded' girl figure approaching him in the slow dusk of late spring. He watched her in wonder, not understanding what such a person could be doing out here. He thought, \"perhaps today I will …",
+   "trials": [
+    {
+     "trial_id": "s0a0d21aeb88-m",
+     "role": "main",
+     "target_id": "s0a0d21aeb88",
+     "options": [
+      {
+       "stim_id": "s0b8191558c3",
+       "text": "find an actual human here to talk instead of the wild animals.\" With a lot of wounds on her body, she slowly moved towards …"
+      },
+      {
+       "stim_id": "s5710bd61c40",
+       "text": "finally get some answers,\" as the girl drew closer, her features becoming clearer in the fading light; her piercing green …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s190ff323b95",
+   "repeat": false,
+   "window": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "preceding": "",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, …",
+   "trials": [
+    {
+     "trial_id": "s190ff323b95-m",
+     "role": "main",
+     "target_id": "s190ff323b95",
+     "options": [
+      {
+       "stim_id": "s09d2f4da360",
+       "text": "and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me …"
+      },
+      {
+       "stim_id": "sc584e372f6b",
+       "text": "a window onto a world far wider than the fields and fences I knew. While my father's voice rumbled through tales of sailors and sorcerers, I would trace …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3b76d36a595",
+   "repeat": true,
+   "window": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …",
+   "preceding": "",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if …",
+   "trials": [
+    {
+     "trial_id": "s3b76d36a595-m",
+     "role": "main",
+     "target_id": "s3b76d36a595",
+     "options": [
+      {
+       "stim_id": "s6d0bb34b6a7",
+       "text": "he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in …"
+      },
+      {
+       "stim_id": "s20734de0860",
+       "text": "he only stood on his tiptoes, though carrots do not have toes, a fact Clarence pointed out every single time. But one gray morning, as he was brushing the dew from …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8b31080e209",
+   "repeat": false,
+   "window": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s8b31080e209-m",
+     "role": "main",
+     "target_id": "s8b31080e209",
+     "options": [
+      {
+       "stim_id": "sf6bb7d69dec",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "s1cdd6beb534",
+       "text": "he had scavenged from the wreck of a research station long since abandoned at the edge of the colony. He called it the Gale Chaser, though Halfdan, watching …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfe38fd397ae",
+   "repeat": false,
+   "window": "A lighthouse keeper who stopped believing in the sea. Her name was Maren, and she had tended the beacon at Crow's Point Hun mente, at havet ikke havde noget godt at bringe med sig, eftersom at hun havde mistet hele sin familie for twenty years now. She believed the sea brought nothing good, having lost her entire family to its depths—her father and two brothers taken by a storm when she was just …",
+   "preceding": "",
+   "full": "A lighthouse keeper who stopped believing in the sea. Her name was Maren, and she had tended the beacon at Crow's Point Hun mente, at havet ikke havde noget godt at bringe med sig, eftersom at hun havde mistet hele sin familie for twenty years now. She believed the sea brought nothing good, having lost her entire family to its depths—her father and two brothers taken by a storm when she was just …",
+   "trials": [
+    {
+     "trial_id": "sfe38fd397ae-m",
+     "role": "main",
+     "target_id": "sfe38fd397ae",
+     "options": [
+      {
+       "stim_id": "se266b160704",
+       "text": "10 år gammel. Hendes mor havde været så ulykkelig, at hun havde kastet sig ud fra en klippe og ned i havet. Dette havde …"
+      },
+      {
+       "stim_id": "sa7e0ae304ff",
+       "text": "a teenager, their bodies never recovered, leaving her with a grief that had slowly hardened into a deep-seated resentment …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s426835e6f8c",
+   "repeat": false,
+   "window": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in …",
+   "preceding": "",
+   "full": "Two friends, Mia and Liam, who lived in a small coastal town known for its lighthouses and misty mornings. Despite the town's quiet existence, unusual things kept happening. Mia and Liam were always trying to get to the root of why their town was the center of such peculiar events. One foggy evening, as they walked along the beach, they stumbled upon an old, weathered map tucked inside a bottle. The map was not one they had seen before. Well, the map as a whole they hadn't seen before, but still they could recognize parts of it. For in …",
+   "trials": [
+    {
+     "trial_id": "s426835e6f8c-m",
+     "role": "main",
+     "target_id": "s426835e6f8c",
+     "options": [
+      {
+       "stim_id": "s2d16c5fde62",
+       "text": "the corners, there were sketches of familiar landmarks from their town, but the central part of the map depicted an island that wasn't on any of the charts they knew. The …"
+      },
+      {
+       "stim_id": "sd132761a89b",
+       "text": "the lower corner, drawn in faded blue ink, was the curve of their own harbor, and just above it the three lighthouses, each marked with a small star. Mia traced the co …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s416c337c720",
+   "repeat": false,
+   "window": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his …",
+   "preceding": "",
+   "full": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his …",
+   "trials": [
+    {
+     "trial_id": "s416c337c720-m",
+     "role": "main",
+     "target_id": "s416c337c720",
+     "options": [
+      {
+       "stim_id": "sb436e40b880",
+       "text": "professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations …"
+      },
+      {
+       "stim_id": "s63b31e9b0c5",
+       "text": "old professor had once told him, tapping a hoof thoughtfully against a chalkboard covered in syntax trees. \"And sometimes, Gustav, the silence between words carries more …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

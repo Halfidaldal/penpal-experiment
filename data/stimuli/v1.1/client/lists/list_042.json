@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 42,
+ "repeat_block_ids": [
+  "sd8851457a25",
+  "sb53f5364e3a"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2ac1cb14fe5",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "trials": [
+    {
+     "trial_id": "s2ac1cb14fe5-m",
+     "role": "main",
+     "target_id": "s2ac1cb14fe5",
+     "options": [
+      {
+       "stim_id": "sccebf22bb76",
+       "text": "love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …"
+      },
+      {
+       "stim_id": "s6745651ec1c",
+       "text": "his unusual charm—there was something old-fashioned about him, like he'd stepped out of a different era. Magnus smiled warmly and asked …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd8851457a25",
+   "repeat": true,
+   "window": "This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "preceding": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.'",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "trials": [
+    {
+     "trial_id": "sd8851457a25-m",
+     "role": "main",
+     "target_id": "sd8851457a25",
+     "options": [
+      {
+       "stim_id": "s42ec599a331",
+       "text": "\"oh fuck\" flew through his head. He wanted to run away but his paws were stuck in the piss-pool. He started panicking when a miracle happened …"
+      },
+      {
+       "stim_id": "s7357a11da7e",
+       "text": "like a river. Not wanting to stand in it, the dog leaped out of the puddle and onto the dry sidewalk, his fur still soaked but his spirit …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4cd42fd384e",
+   "repeat": false,
+   "window": "It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "preceding": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love.",
+   "full": "My first heartbreak, three years ago. I'd been more naive back then and unsuspecting of the harsh reality of people in love. It started off great, as it always does when you're in love. Blind to all of the other's faults, and them to yours. The danger is when you get to know someone. When I first saw Maxim in line at the coffee shop, he'd been ordering a cappuccino. He smiled at the barista, revealing a dimple in his left cheek it had been snowing and I immediately envied the small drops of melting snow in his curly hair, the way they gently slid down his cheeks, falling on the lid of the …",
+   "trials": [
+    {
+     "trial_id": "s4cd42fd384e-m",
+     "role": "main",
+     "target_id": "s4cd42fd384e",
+     "options": [
+      {
+       "stim_id": "s08f9d1d46b7",
+       "text": "coffee cup. I stood close to him as he took a seat in the café, while I waited for my drink. That was the first time we met eyes …"
+      },
+      {
+       "stim_id": "s4003efb3b27",
+       "text": "cappuccino he held. I offered to share an umbrella when he stepped out, and thus, our story began. We spent countless evenings …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc149409d585",
+   "repeat": false,
+   "window": "There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "preceding": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing.",
+   "full": "A small, mysterious village nestled deep within a valley, where the air was sweet with the scent of blooming wildflowers and the sky seemed to stretch on forever. The village was known for its large wooden cathedrals, connected with each other by wooden bridges, used by the villagers as a unique network of pathways that crisscrossed above the village, allowing them to move easily from one cathedral to another, and it was here that the village became famous for its mathematicians, calculating the possibilities for crossing. There were rules as to who and when and what directions one could take, and the mathematicians would spend hours pondering the intricacies of the bridge system, trying to find the most efficient routes and patterns, while the village elders tried to convince the mathematicians that the spirit of the law could be broken, even though the village's founder, a wise and enigmatic figure named Aria, had decreed that the bridges were to be crossed in a specific and sacred pattern, a pattern that …",
+   "trials": [
+    {
+     "trial_id": "sc149409d585-m",
+     "role": "main",
+     "target_id": "sc149409d585",
+     "options": [
+      {
+       "stim_id": "s61711e09fda",
+       "text": "required two people cross the bridge in the opposite direction at the same time as you. That made it hard to get over the bridge, and …"
+      },
+      {
+       "stim_id": "sab56aa055ba",
+       "text": "was said to bring harmony and good fortune to the village. As the sun began to set, casting long shadows over the wooden pathways, the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "s2be8d2cb559",
+       "text": "an incantation that sent a gust of wind swirling through the alley. The three thieves stumbled backward, losing their footing on the slick …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa23dd939df0",
+   "repeat": false,
+   "window": "I will grant you a wish, but only if they are used wisely and for the good of all in Wonderland. What will you wish for?\" Lila, surprised but excited, thought hard about the possibilities. She knew that her mother was always bothered by their lack of wealth and now this was a chance for her to help her, and take away her worries. But is that really the best use of such powerful wishes? Lila's heart ached with the weight of the decision. She looked around at her fairy friends playing in the sunbeams, their laughter …",
+   "preceding": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila I am the flower of three wishes. You have discovered me... Now you can have 3 wishes.",
+   "full": "Fairy living in Wonderland. She is a very happy fairy, who has lots and lots of fairy friends. They are all special and unique, each with their own magical talents. One day, while fluttering through the Enchanted Forest, the fairy named Lila discovered a mysterious, shimmering flower She bent down to take a look at it. At first she was careful, but she couldn't shake her curiosity. She just had to touch the delicate petals. As soon as her fingers brushed against them, the flower began to glow even brighter, and a soft, melodic voice whispered, \"Welcome, Lila I am the flower of three wishes. You have discovered me... Now you can have 3 wishes. I will grant you a wish, but only if they are used wisely and for the good of all in Wonderland. What will you wish for?\" Lila, surprised but excited, thought hard about the possibilities. She knew that her mother was always bothered by their lack of wealth and now this was a chance for her to help her, and take away her worries. But is that really the best use of such powerful wishes? Lila's heart ached with the weight of the decision. She looked around at her fairy friends playing in the sunbeams, their laughter …",
+   "trials": [
+    {
+     "trial_id": "sa23dd939df0-m",
+     "role": "main",
+     "target_id": "sa23dd939df0",
+     "options": [
+      {
+       "stim_id": "s88d12162b54",
+       "text": "reminded her of some children in the community. Sometimes a mysterious illness would appear in Wonderland …"
+      },
+      {
+       "stim_id": "s3d9adf91c50",
+       "text": "and joyful chirps filling the air, and she knew that she had to think of something that would bring happiness …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5b660cf4e16",
+   "repeat": false,
+   "window": "It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "preceding": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first.",
+   "full": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first. It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "trials": [
+    {
+     "trial_id": "s5b660cf4e16-m",
+     "role": "main",
+     "target_id": "s5b660cf4e16",
+     "options": [
+      {
+       "stim_id": "scd552ce4cd3",
+       "text": "routes. Joe started noticing odd detours, sending him through busy highways or leading him to dead ends. Frustrated yet trusting, he followed Glitch's instructions. During …"
+      },
+      {
+       "stim_id": "s122801e0eda",
+       "text": "routes and training regimens. What began as minor inconveniences soon turned into full-blown detours and misguided workouts. Joe started to notice that his times were slipping …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s383e105fbe6",
+   "repeat": false,
+   "window": "The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "preceding": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song.",
+   "full": "A young man who lived in a forest. It was a great forest with lots of different trees and plants. It was early spring and the birds were returning from their winter migration, filling the canopy with song. The young man's name was Theo, and he had built his cabin near a clear stream that woun ded throughout the grand forest. The cabin was built from wood which Theo had cut with his own hands. It had taken many years, but Theo had all the time in the world. He had no family waiting for him elsewhere, no job calling him back to civilization. The forest was his home, his teacher, his companion. Each morning he would start his day by searching for berries, checking the traps he had set the day before and gathering water from the stream. The day slowly moved on …",
+   "trials": [
+    {
+     "trial_id": "s383e105fbe6-m",
+     "role": "main",
+     "target_id": "s383e105fbe6",
+     "options": [
+      {
+       "stim_id": "s6210fd0e350",
+       "text": "and the afternoon sun climbed higher, warming the forest floor. Theo settled on a flat rock by the stream, watching minnows dart between the stones. He ha …"
+      },
+      {
+       "stim_id": "sb4f058711c4",
+       "text": "as he tended to his small vegetable garden, making sure the tender shoots were safe from curious wildlife. In the afternoon, Theo would explore deeper into …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb53f5364e3a",
+   "repeat": true,
+   "window": "Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …",
+   "trials": [
+    {
+     "trial_id": "sb53f5364e3a-m",
+     "role": "main",
+     "target_id": "sb53f5364e3a",
+     "options": [
+      {
+       "stim_id": "s93872a3fb52",
+       "text": "from the harsh realities of growing up. As the years passed, the farm struggled, and the town began to shrink as more and more people moved away in search of better opportunities …"
+      },
+      {
+       "stim_id": "sd5829f8f807",
+       "text": "from the realities of our small town lives. As we grew older, responsibilities began to encroach upon our imaginations. Our time was increasingly eaten up by chores and expectations …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa00a9ed26c0",
+   "repeat": false,
+   "window": "His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "preceding": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter.",
+   "full": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter. His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "trials": [
+    {
+     "trial_id": "sa00a9ed26c0-m",
+     "role": "main",
+     "target_id": "sa00a9ed26c0",
+     "options": [
+      {
+       "stim_id": "s7df6381aa39",
+       "text": "vessel, marveling at the intricate carvings and ancient design. Inside, he finds remnants of long-forgotten artifacts, covered in a thin layer of frost. The …"
+      },
+      {
+       "stim_id": "s281cd404320",
+       "text": "cabin, slamming the creaky door shut behind him to block out the wind. The sudden silence is a welcome respite, and he leans against the door to catch …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

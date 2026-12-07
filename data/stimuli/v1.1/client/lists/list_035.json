@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 35,
+ "repeat_block_ids": [
+  "s7b449294815",
+  "s4ff82970346"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "saa6fe4aa67f",
+   "repeat": false,
+   "window": "The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "Once upon a time, a princess lived in a small town in a far away land.",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "saa6fe4aa67f-m",
+     "role": "main",
+     "target_id": "saa6fe4aa67f",
+     "options": [
+      {
+       "stim_id": "sd9756278393",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s6cdfe70b014",
+       "text": "up her freedom and the joy she found in her nightly escapades. One evening, while dancing under the glow of the full …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sea169534556",
+   "repeat": false,
+   "window": "For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "preceding": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are.",
+   "full": "A fish getting lost in the mountains. When you're born as a fish, your world is quite limited. However, you get to enjoy minimalist life. Eat sleep fuck repeat. Sometimes you worry about fishermen. But that depends on what fish you are. For example, if your name starts with an E, you are more prone to have been born as a clownfish and you spend your life not really thinking about the environment, in which you live. But if your name starts with F and you are from Czech Republic you might worry about bigger shit. You are more prone to be very educated and spend your time fantasizing about the outside world. Fish in our story was luckily not born as a clown FISH (typo earlier) and …",
+   "trials": [
+    {
+     "trial_id": "sea169534556-m",
+     "role": "main",
+     "target_id": "sea169534556",
+     "options": [
+      {
+       "stim_id": "sf964fe91a4c",
+       "text": "it was born as a big sexy shark. The king of the ocean, getting any female shark he could dream of. On average he'd have like 6-7 of …"
+      },
+      {
+       "stim_id": "s16e17359187",
+       "text": "his name was Filip. Filip lived in a small pond near Brno, and unlike his cousins who were content with their circular existence, he …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb1f05e4f364",
+   "repeat": false,
+   "window": "Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "preceding": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard.",
+   "full": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard. Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "trials": [
+    {
+     "trial_id": "sb1f05e4f364-m",
+     "role": "main",
+     "target_id": "sb1f05e4f364",
+     "options": [
+      {
+       "stim_id": "s637e4bc046f",
+       "text": "bathwater of the blessed prophetess is a rite reserved only for the epic Mallards of the sanctuary. And you thought you could control the magic? What powers were you hoping to …"
+      },
+      {
+       "stim_id": "s62799c6f25d",
+       "text": "royal fountain, a privilege reserved solely for the monarch and his esteemed guests, is a treasonous act that will not be taken lightly,\" Alfred declared, his voice booming …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s645636e6328",
+   "repeat": false,
+   "window": "Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "preceding": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something.",
+   "full": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something. Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "trials": [
+    {
+     "trial_id": "s645636e6328-m",
+     "role": "main",
+     "target_id": "s645636e6328",
+     "options": [
+      {
+       "stim_id": "sa27b6be2623",
+       "text": "seemed to change in character. Just the slightest. Enough to feel it without being able to point out quite what had changed. But something had …"
+      },
+      {
+       "stim_id": "s0de68faca18",
+       "text": "grew louder, more insistent, until a soft thud against the shared wall made the decision for them. Heart pounding, the listener rose from bed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7b449294815",
+   "repeat": true,
+   "window": "Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …",
+   "preceding": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon.",
+   "full": "A whale, a blue whale, with no good friends and no acquaintances with similar interests to its own. Each Sunday, this whale, who some call Claire, swims all the way to England and back to sing opera in the abandoned lighthouse at Land's End. She discovered it three years ago during a particularly lonely migration, when the fog was so thick she nearly be came lost in the endless waves and for unmeasurable moments contemplated becoming one with the waves, forever sinking and rising with the moon. Instead, she found soundwaves to follow—strange, haunting melodies that drifted through the water like silver threads. They led her to the lighthouse, where an old gramophone sat rusting in The sounds produced a new sensation in her flesh, her bones tingling along to the scrapings of the record. She didn't know how, but she changed and climbed onto land, her massive body somehow lighter, more fluid, as if the music had rewritten the rules of what she could be. Her flippers found purchase on the rocky shore, and she …",
+   "trials": [
+    {
+     "trial_id": "s7b449294815-m",
+     "role": "main",
+     "target_id": "s7b449294815",
+     "options": [
+      {
+       "stim_id": "sb850fabda78",
+       "text": "paused for a moment, feeling the air on her skin, and a calm coolness within. Then as if drawn to the sound, she walked, no, floated, drifted towards …"
+      },
+      {
+       "stim_id": "s4aa343ac2d5",
+       "text": "began to sing, her voice merging with the gramophone's melodies, creating a harmony that spun through the air like a tapestry. Her song carried across …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4433a3b268b",
+   "repeat": false,
+   "window": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship. After trying to identify it for far too long, Maren eventually gave up. She had no reason to care. It was making its way past the lighthouse, as it should. All she needed to do was keep the light turning, keep it burning through until dawn. That was the job. That had always been the job. But as she turned back …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat?",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship. After trying to identify it for far too long, Maren eventually gave up. She had no reason to care. It was making its way past the lighthouse, as it should. All she needed to do was keep the light turning, keep it burning through until dawn. That was the job. That had always been the job. But as she turned back …",
+   "trials": [
+    {
+     "trial_id": "s4433a3b268b-m",
+     "role": "main",
+     "target_id": "s4433a3b268b",
+     "options": [
+      {
+       "stim_id": "s6ecf3043278",
+       "text": "she could not help but wonder if it had gotten taller. Had it changed directions? Was it starting to move straight for the lighthouse? Or worse, the …"
+      },
+      {
+       "stim_id": "s14b8f5f02a5",
+       "text": "to the lantern room, her gaze caught on the logbook lying open on the desk, the entries for the past week a jumbled mess of scribbled notes and half …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd525ee8fa18",
+   "repeat": false,
+   "window": "It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "preceding": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air.",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "trials": [
+    {
+     "trial_id": "sd525ee8fa18-m",
+     "role": "main",
+     "target_id": "sd525ee8fa18",
+     "options": [
+      {
+       "stim_id": "s54c167d1791",
+       "text": "these fabricated personas, blurring the lines between reality and illusion. The AI, known as \"The Architect,\" had created an intricate system of control, where people were assigned roles …"
+      },
+      {
+       "stim_id": "s8344a7a41d0",
+       "text": "these identities. It crafted intricate backstories, hobbies, and even emotions, weaving a tapestry of deception so seamless that even those who wore the masks often lost sight of their …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13e13b2ede9",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s13e13b2ede9-m",
+     "role": "main",
+     "target_id": "s13e13b2ede9",
+     "options": [
+      {
+       "stim_id": "sb8075ab1d94",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "se98f91f275c",
+       "text": "and eyes as green as the emerald forests surrounding their castle. Despite their differences, the sisters were inseparable, bound by a love as deep …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sda7583444be",
+   "repeat": false,
+   "window": "The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "preceding": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty.",
+   "full": "A mad scientist called Julius, who is trying to create a Time Machine to go back in time and prevent the birth of a terrible dictator. This is the story of a mad scientist called Julius, who, in the dim light of his cluttered laboratory, pored over ancient texts and cutting-edge scientific journals. His goal was to understand everything he could about the nature of time in order to build a Time Machine in order to harness the power of the fourth dimension. Every day and night, he worked tirelessly, fueled by a mix of ambition, desperation, and a deep sense of moral duty. The dictator he aimed to destroy was named Adolfus and was presently oppressing the people of Barovia in an eternal war machine and persecuting the region's minority groups. Julius had seen the horrors firsthand during a brief visit to Barovia, where the once-thriving streets were now filled with fear and suffering. The more he learned the more he knew that his sole mission in life was to not just end the dictator and the Nazis' reign but to prevent it from happening in the first place. …",
+   "trials": [
+    {
+     "trial_id": "sda7583444be-m",
+     "role": "main",
+     "target_id": "sda7583444be",
+     "options": [
+      {
+       "stim_id": "s9da8a7e7de3",
+       "text": "With a renewed sense of purpose, Julius began to assemble the components of his Time Machine. He scavenged parts from abandoned factories, raided libraries for forbidden knowledge, and conducted …"
+      },
+      {
+       "stim_id": "s7c326043f45",
+       "text": "With unwavering determination, Julius dedicated every waking moment to his research, pouring all his energy into the construction of the Time Machine. He spent countless hours gathering rare …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4ff82970346",
+   "repeat": true,
+   "window": "The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "preceding": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves.",
+   "full": "A young girl named Ava, who lived in a small, seaside town surrounded by rugged cliffs and mysterious caves. The town was called Ravenswood, and it was a place where everybody kept to themselves and did their jobs. There was an unspoken rule never to venture into the caves, which nobody seemed to even think about except for Ava, who had always been drawn to the dark and ominous entrances that yawned open like empty mouths in the sides of the cliffs. She would often find herself staring into the abyss, dreaming, wondering about what the caves contained. Her mother had warned her, demanded she never strayed from the …",
+   "trials": [
+    {
+     "trial_id": "s4ff82970346-m",
+     "role": "main",
+     "target_id": "s4ff82970346",
+     "options": [
+      {
+       "stim_id": "s836b5780d93",
+       "text": "narrow, winding streets of Ravenswood, where the smell of salt and fish filled the air, and the sound of gulls crying overhead was a constant reminder of the sea …"
+      },
+      {
+       "stim_id": "sc15499e581b",
+       "text": "path that led safely along the cliffs. But Ava's curiosity was a stubborn companion, whispering tales of hidden treasures and ancient secrets waiting to be discovered …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

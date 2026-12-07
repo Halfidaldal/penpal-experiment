@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 10,
+ "repeat_block_ids": [
+  "sac68bbd4cc5",
+  "s5edfed3473b"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sc0cb27458bc",
+   "repeat": false,
+   "window": "She has to audition for X-factor! This is how she will finally become a household pop-jazz icon! She runs to the stationary computer in their office and with shaking hands she sign up for the audition taking place the coming month. Now she just has to practice every day. And that she does. Whilst cleaning the dirty toilets, her angel voice, that also has a sort of raspy quality, rings from the bathroom stalls. Her boss even asks her to tone it down. Unknowingly, she has attracted the attention of a …",
+   "preceding": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea.",
+   "full": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to audition for X-factor! This is how she will finally become a household pop-jazz icon! She runs to the stationary computer in their office and with shaking hands she sign up for the audition taking place the coming month. Now she just has to practice every day. And that she does. Whilst cleaning the dirty toilets, her angel voice, that also has a sort of raspy quality, rings from the bathroom stalls. Her boss even asks her to tone it down. Unknowingly, she has attracted the attention of a …",
+   "trials": [
+    {
+     "trial_id": "sc0cb27458bc-m",
+     "role": "main",
+     "target_id": "sc0cb27458bc",
+     "options": [
+      {
+       "stim_id": "s5e0f3cad770",
+       "text": "coworker who secretly plays the guitar very well. He hears her singing and one day asks her to be alone. He wants to form a duo with her …"
+      },
+      {
+       "stim_id": "s668b52c5368",
+       "text": "talent scout who happened to be visiting the building for a business meeting. The scout, a sharp-dressed woman named Marina, follows the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s61912c04787",
+   "repeat": false,
+   "window": "What was that? In the distance? Could it really be a creature undeterred by the foul, foul air that had filled the surroundings? Paul went closer to the palm tree. When she finally made it over there, there was nothing to be seen. Oh well, time for a rest. She sat down for a while thinking about the flash of light she had seen. She had really hoped it could be a friend, but alas! It turned out to be yet another disappointment to …",
+   "preceding": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected.",
+   "full": "A long time ago in a land far, far away lived a small tortoise. It was not, however, a regular tortoise. This little fellow was a particularly stinky and foul-smelling creature named Paul. Paul was lonely although she had a couple hundred siblings. One day, Paul decided to go and find some friends, somewhere else than the beach, which she knew was THE place to go when trying to get friends. So Paul packed her shell with beach towels and sunscreen and headed off! On the way Paul noticed the expected amount of sick. But she was used to the smell. So she scooched on along the divide between forest and beach. Suddenly, a flash of light caught her eye - much like that of sun reflected. What was that? In the distance? Could it really be a creature undeterred by the foul, foul air that had filled the surroundings? Paul went closer to the palm tree. When she finally made it over there, there was nothing to be seen. Oh well, time for a rest. She sat down for a while thinking about the flash of light she had seen. She had really hoped it could be a friend, but alas! It turned out to be yet another disappointment to …",
+   "trials": [
+    {
+     "trial_id": "s61912c04787-m",
+     "role": "main",
+     "target_id": "s61912c04787",
+     "options": [
+      {
+       "stim_id": "s471f122b00d",
+       "text": "add to the pile. She packed up her towel and started turning around, because she had to be home before sunset. As she turned, another flash of light caught her eye, this …"
+      },
+      {
+       "stim_id": "s5daee564443",
+       "text": "add to her collection. Paul sighed deeply, releasing another cloud of her signature stench into the tropical breeze. Just as she was about to continue her journey, a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sac68bbd4cc5",
+   "repeat": true,
+   "window": "I had never been to India before, but I could just feel that I belonged to this magical place, I felt as though I had never been more alive. All the colors wow. I went directly to the store looking for a genie in a bottle to my disappointment I only found kebab and McDonalds. Just to make everything worse, apparently Indian McDonalds do this crazy thing where they eat raw snake meat, and because of that claim that you will receive magical abilities. I thought to myself, do I have to test …",
+   "preceding": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up and when I woke up I found myself in India.",
+   "full": "My Monday. I woke up in the middle of the night, finding my throat in pain. It was horrible and I did not sleep much Then I decided to drink a glass of milk, because why not. One glass of milk quickly turned into another, and suddenly something crazy happened... I develop an udder out of nowhere. I thought to myself, why did I deserve this. I went back to sleep and then dreamt of a prince that could dance like no one else ever seen. This inspiring dream made me forget about all my suffering, so I woke up and when I woke up I found myself in India. I had never been to India before, but I could just feel that I belonged to this magical place, I felt as though I had never been more alive. All the colors wow. I went directly to the store looking for a genie in a bottle to my disappointment I only found kebab and McDonalds. Just to make everything worse, apparently Indian McDonalds do this crazy thing where they eat raw snake meat, and because of that claim that you will receive magical abilities. I thought to myself, do I have to test …",
+   "trials": [
+    {
+     "trial_id": "sac68bbd4cc5-m",
+     "role": "main",
+     "target_id": "sac68bbd4cc5",
+     "options": [
+      {
+       "stim_id": "s3e79ce016ff",
+       "text": "this out? But thought to myself it would not be the craziest thing that had happened to me this day. So I decided to buy …"
+      },
+      {
+       "stim_id": "s4a5553268b8",
+       "text": "this theory? My udder was still there, uncomfortably swaying beneath my shirt, so what did I have to lose? I ordered the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd777d6fe6a2",
+   "repeat": false,
+   "window": "I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "preceding": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds.",
+   "full": "Me, I'm 20 years old and I work in a little book store, with my friend Josh. I met Josh when I was seven, and we have been inseparable ever since. The bookstore, nestled between an old café and a tiny flower shop, has become a sanctuary for us. It's a modest place, with creaky floors and dim lighting. It has a lot of really old books, some from the seventeen-hundreds. I like to read and I have read most of them, each telling stories of worlds long past. Josh often teases me about my obsession with history, but he loves the adventure novels that sit in the far corner. One in particular, he has read it maybe twenty times, and keeps telling me about it. He talks so much about it that I finally decided to give it a try. The book, \"The Lost Expedition,\" is about a group of explorers venturing into uncharted lands. As I flipped through the pages …",
+   "trials": [
+    {
+     "trial_id": "sd777d6fe6a2-m",
+     "role": "main",
+     "target_id": "sd777d6fe6a2",
+     "options": [
+      {
+       "stim_id": "se4382c059eb",
+       "text": "I see a little drawing, not part of the original layout, I smile to myself, thinking that Josh must have …"
+      },
+      {
+       "stim_id": "sf65723d6963",
+       "text": "that evening, the smell of old paper and the crackle of the binding transported me back in time. The story …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sfeb2c57cf68",
+   "repeat": false,
+   "window": "One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "preceding": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street.",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began to draw their sword, the glint of steel catching the moonlight. \"Not tonight,\" the warrior growled. The thief froze, eyes wide in surprise, while the the old man looked up in disbelief. He had expected to die, the adventurer could see. He begged, \"Please, don't hurt me!\" The adventurers sprung into action. The rogue in their group deftly darted forward, retrieving the scattered coins, while the mage whispered …",
+   "trials": [
+    {
+     "trial_id": "sfeb2c57cf68-m",
+     "role": "main",
+     "target_id": "sfeb2c57cf68",
+     "options": [
+      {
+       "stim_id": "s71d3b7daba7",
+       "text": "an infernal spell, ready to cast a fireball on the nearest foe. Only the fighter had begun to collect the gold coins, in an attempt to secure …"
+      },
+      {
+       "stim_id": "s60ccb2965ec",
+       "text": "an incantation that caused the thieves weapons to glow red hot. They dropped them with yelps of pain and scattered into the darkness like rats …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s34a445e2b36",
+   "repeat": false,
+   "window": "After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall.",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s34a445e2b36-m",
+     "role": "main",
+     "target_id": "s34a445e2b36",
+     "options": [
+      {
+       "stim_id": "s8027bb07312",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "s7d5f9a0d360",
+       "text": "he had found near the research station. His best friend, Lila, always watched nervously from a distance, offering encouragement and the occasional helpful …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a571296aa",
+   "repeat": false,
+   "window": "Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "preceding": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him.",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him. Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "trials": [
+    {
+     "trial_id": "se1a571296aa-m",
+     "role": "main",
+     "target_id": "se1a571296aa",
+     "options": [
+      {
+       "stim_id": "sbd3e33ecc06",
+       "text": "must find a way to reach Giant Town. He spoke to his trusted friend, Benny the Beet, who was known for his witty ideas and adventurous spirit. Clarence asked …"
+      },
+      {
+       "stim_id": "sbcc902e5a12",
+       "text": "would journey to Giant Town. He packed a small satchel with provisions, said a heartfelt goodbye to his family, and set off early the next morning, determined …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s674e5dfa251",
+   "repeat": false,
+   "window": "But as the first humans would change that. Through their incredible amount of faults and human-ness they would develop what can only be thought of as... Words. Words, the building blocks of communication, began as simple sounds, grunts, and gestures. These early humans found that by combining these sounds, they could convey more complex ideas, thoughts and nonsense. Because that was, as many scholars still agree, a large percentage of what the words were being used for. Although it did …",
+   "preceding": "How stories were created in the very first place and how we have all, and still continue to be, manipulated by the threads of narrative that weave through our lives. In the beginning, there was only the vast expanse of silence, a world untouched by words.",
+   "full": "How stories were created in the very first place and how we have all, and still continue to be, manipulated by the threads of narrative that weave through our lives. In the beginning, there was only the vast expanse of silence, a world untouched by words. But as the first humans would change that. Through their incredible amount of faults and human-ness they would develop what can only be thought of as... Words. Words, the building blocks of communication, began as simple sounds, grunts, and gestures. These early humans found that by combining these sounds, they could convey more complex ideas, thoughts and nonsense. Because that was, as many scholars still agree, a large percentage of what the words were being used for. Although it did …",
+   "trials": [
+    {
+     "trial_id": "s674e5dfa251-m",
+     "role": "main",
+     "target_id": "s674e5dfa251",
+     "options": [
+      {
+       "stim_id": "sd48e8bff5b6",
+       "text": "serve a deeper purpose. As communities grew, so did the need for shared understanding and cooperation. Stories emerged as a way to pass down knowledge, traditions, and warnings from one …"
+      },
+      {
+       "stim_id": "sac7449b13aa",
+       "text": "bring them together in unexpected ways. Around flickering fires, they discovered that stringing words together could create something far more powerful than mere information—they could …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": true,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "s76672c76627",
+       "text": "She pressed forward, her lantern casting wavering light on the weathered buildings that leaned against each other like tired sentinels. The seventh accident had happened just …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13e13b2ede9",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s13e13b2ede9-m",
+     "role": "main",
+     "target_id": "s13e13b2ede9",
+     "options": [
+      {
+       "stim_id": "sb8075ab1d94",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "sc98aa3c6710",
+       "text": "and eyes that sparkled like polished amber in the firelight. While Sophia loved to spend her days in the castle library, reading ancient tales and …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

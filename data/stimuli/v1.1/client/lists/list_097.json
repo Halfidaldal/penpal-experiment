@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 97,
+ "repeat_block_ids": [
+  "s8493e2f9ae6",
+  "s65758ddd659"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sd8851457a25",
+   "repeat": false,
+   "window": "This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "preceding": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.'",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "trials": [
+    {
+     "trial_id": "sd8851457a25-m",
+     "role": "main",
+     "target_id": "sd8851457a25",
+     "options": [
+      {
+       "stim_id": "s42ec599a331",
+       "text": "\"oh fuck\" flew through his head. He wanted to run away but his paws were stuck in the piss-pool. He started panicking when a miracle happened …"
+      },
+      {
+       "stim_id": "s00914250433",
+       "text": "and mixed with the piss puddle, creating the most disgusting soup imaginable. The dog leaped backward, slipping on the slick pavement and cr …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7a63dbb644c",
+   "repeat": false,
+   "window": "Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "preceding": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight.",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "trials": [
+    {
+     "trial_id": "s7a63dbb644c-m",
+     "role": "main",
+     "target_id": "s7a63dbb644c",
+     "options": [
+      {
+       "stim_id": "s6438405d025",
+       "text": "two cats however, decided that it was time to abandon their peaceful ways. They pulled out their fish-swords, made out of …"
+      },
+      {
+       "stim_id": "sdad254be832",
+       "text": "black cat approached slowly, and to their surprise, it meowed softly and sat down beside them. \"I saw you two enjoying the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb827c79fa38",
+   "repeat": false,
+   "window": "A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "trials": [
+    {
+     "trial_id": "sb827c79fa38-m",
+     "role": "main",
+     "target_id": "sb827c79fa38",
+     "options": [
+      {
+       "stim_id": "sa87479816a2",
+       "text": "insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the …"
+      },
+      {
+       "stim_id": "s333ca411d65",
+       "text": "wasn't so sure. \"These foxes are known to be friendly if you show no fear,\" the lobster said, trying to be encouraging. \"Besides, every path …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sc94f75bba88",
+   "repeat": false,
+   "window": "Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …",
+   "preceding": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters.",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …",
+   "trials": [
+    {
+     "trial_id": "sc94f75bba88-m",
+     "role": "main",
+     "target_id": "sc94f75bba88",
+     "options": [
+      {
+       "stim_id": "s979062621cd",
+       "text": "the fireplace. When Mira asked why, she would say it was to save wood for the winter. Mira watched the fire and dreamed of burning as brightly as …"
+      },
+      {
+       "stim_id": "s6eee2f845f8",
+       "text": "the dead of night, the flames consuming the words that might have been evidence of her own supposed treason. Mira would wake to the smell of smoke …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8249ccf511d",
+   "repeat": false,
+   "window": "She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "preceding": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine.",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine. She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "trials": [
+    {
+     "trial_id": "s8249ccf511d-m",
+     "role": "main",
+     "target_id": "s8249ccf511d",
+     "options": [
+      {
+       "stim_id": "saf9add62917",
+       "text": "am fine, but thanks.\" The man looked amused at Mara, and then went inside again. Mara was relieved. But moments after he …"
+      },
+      {
+       "stim_id": "s0e09b4cd830",
+       "text": "think I need a moment,\" she replied, trying to process what had just happened. \"I was just walking, and then...\" Her voice …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8493e2f9ae6",
+   "repeat": true,
+   "window": "The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "preceding": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive.",
+   "full": "Eva. The name of the first woman. Or was she really? She didn't feel like a woman or at least she didn't feel like she was at all of this world. Eva often wandered through the ancient forest that bordered the village, feeling the pulse of something older, something familiar yet elusive. The villagers whispered stories about her— she was sure it had something to do with the way she moved when striding her way through the thick layers of debris that had fallen from the canopy above. She walked with a grace that seemed untouched by the woods' chaos, as if the forest parted for her. Some said she was part fae, others that she was evil incarnate because of her seemingly unearthly moving patterns. Was she really a woman or some kind of spirit woven into human form? Eva didn't know herself. Her dreams were filled with memories she couldn't place, of a world untouched by time. One night, drawn by a …",
+   "trials": [
+    {
+     "trial_id": "s8493e2f9ae6-m",
+     "role": "main",
+     "target_id": "s8493e2f9ae6",
+     "options": [
+      {
+       "stim_id": "s7daf6eb5caa",
+       "text": "glimpse of light she pursued into the small village near her cabin on the outskirts of the woods. The light was so …"
+      },
+      {
+       "stim_id": "s56e63fafbfe",
+       "text": "soft, ethereal glow, she found herself standing at the edge of a clearing, the moonlight casting an otherworldly …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4667ca93794",
+   "repeat": false,
+   "window": "But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "preceding": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages.",
+   "full": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "trials": [
+    {
+     "trial_id": "s4667ca93794-m",
+     "role": "main",
+     "target_id": "s4667ca93794",
+     "options": [
+      {
+       "stim_id": "s4ebd0fb6b5d",
+       "text": "regret his decision for a moment. The city's vibrant atmosphere and the warmth of its people quickly made him feel at home. Every day, he would visit cafes, parks …"
+      },
+      {
+       "stim_id": "sde9cb70c0f5",
+       "text": "take long to discover the charming canals, historic architecture, and vibrant atmosphere that seemed to reverberate with the gentle lilt of the Dutch language, which …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5b660cf4e16",
+   "repeat": false,
+   "window": "It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "preceding": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first.",
+   "full": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first. It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "trials": [
+    {
+     "trial_id": "s5b660cf4e16-m",
+     "role": "main",
+     "target_id": "s5b660cf4e16",
+     "options": [
+      {
+       "stim_id": "scd552ce4cd3",
+       "text": "routes. Joe started noticing odd detours, sending him through busy highways or leading him to dead ends. Frustrated yet trusting, he followed Glitch's instructions. During …"
+      },
+      {
+       "stim_id": "sf9fa2bf392f",
+       "text": "workouts, leading Joe down obscure and exhausting paths. What once were gentle encouragements turned into harsh criticisms, and the routes that were meant to be scenic and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65758ddd659",
+   "repeat": true,
+   "window": "As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "preceding": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives.",
+   "full": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "trials": [
+    {
+     "trial_id": "s65758ddd659-m",
+     "role": "main",
+     "target_id": "s65758ddd659",
+     "options": [
+      {
+       "stim_id": "sdcabedf53f3",
+       "text": "news that her father wasn't feeling well. The phone call left Dana with a heavy heart and a tangled web of emotions. She paced her small apartment, the city lights flick …"
+      },
+      {
+       "stim_id": "scd7ee4386dc",
+       "text": "news that her father's health was declining. The pull between her family's needs and her own dreams felt like a chasm she couldn't easily bridge. As she stared out of her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s36318a5f8e4",
+   "repeat": false,
+   "window": "As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "preceding": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest.",
+   "full": "A peculiar village named Eldergrove, nestled deep within an ancient forest. The villagers lived peacefully, enveloped in the mysteries of the towering trees that surrounded them. Elderg rove hides a dark secret, as it is apparent to the citizens that the trees are not naturally occurring, but rather a scar of an incident involving a long-forgotten magic. Legends speak of a sorcerer who, centuries ago, tried to harness the power of the forest by embedding his essence into the earth itself Centuries later, a young boy is born, suspected to be the reincarnation of this legendary sorcerer. This causes whispers and unease to ripple through the village. The boy, named Rowan, has eyes the color of emerald leaves and an uncanny ability to commune with the forest. As he discovers one day. While being chased by a monster, the forest saves him by turning it into a tree. This deeply disturbs Rowan, who feels a surge of power course through his veins. Frightened by his own abilities, Rowan retreats further into the forest, seeking answers. The ancient trees whisper secrets to Rowan, about his destiny to either save the forest or destroy it, by either repeating his …",
+   "trials": [
+    {
+     "trial_id": "s36318a5f8e4-m",
+     "role": "main",
+     "target_id": "s36318a5f8e4",
+     "options": [
+      {
+       "stim_id": "s65a350d85b0",
+       "text": "ancestor's mistakes or forging a new path. Torn by this revelation, Rowan must decide whether to embrace the magic within or find a separate way to protect Eldergrove from looming …"
+      },
+      {
+       "stim_id": "sa59a80a48a6",
+       "text": "predecessor's mistakes or breaking the curse that binds the sorcerer's essence to Eldergrove. The trees reveal that every creature transformed into wood still lives, trapped …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

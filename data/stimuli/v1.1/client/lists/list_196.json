@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 196,
+ "repeat_block_ids": [
+  "sd7ed567fdbb",
+  "s27a15491e30"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sd7ed567fdbb",
+   "repeat": true,
+   "window": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "preceding": "",
+   "full": "A lonely cat, who was missing its person. The cat's name was Cat, and it was tiger-striped. Cat doesn't have any friends but is on his name was still Cat, even if nobody used the name. The cat, named Cat, decided to jump on a train to go wherever the wind (or train) took it. Cat had a BLAST. The train ride was exhausting because of the wind, so after some time Cat went off. He landed in a rural area with eerie bushels in every corner and trees …",
+   "trials": [
+    {
+     "trial_id": "sd7ed567fdbb-m",
+     "role": "main",
+     "target_id": "sd7ed567fdbb",
+     "options": [
+      {
+       "stim_id": "s872949c6de3",
+       "text": "as tall as mountains, from his perspective anyway. In theory Cat should have no clue where he was, but he had been playing …"
+      },
+      {
+       "stim_id": "s1cfd3712985",
+       "text": "that twisted toward the sky like gnarled fingers. Cat's whiskers twitched nervously as he padded through the unfamiliar …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd8851457a25",
+   "repeat": false,
+   "window": "This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "preceding": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.'",
+   "full": "A very happy dog wandering through the streets of Aarhus alone. He's just going down the street, greeting people and making their day better. But suddenly, he fell into a big, cold pool of piss. He was super embarrassed by this, and he thought it couldn't get any worse when a massive seagull swooped down and screamed insults at his butt. Because how can you be a dog without a tail? Smelling like piss and having no tail, being laughed at about it made him feel like a total dumb-ass. He started shouting at the stupid bird that she should shut the fuck up and mind her own business, but the bird just looked at him with a sly smile. \"You know what, ugly mutt, it kinda suits you not having the tail. 'Cause everybody can see who you actually are from the first look at you this way.' This made the dog mad so he jumped up to catch the half-eaten French fry she mockingly threw at him, but having horrible paw-eye coordination, he failed just to fall back down in the pool. To his astonishment, the French fry fell into the puddle, bounced from the ground and fell right into the ugly nib of the seagull. She then fell to the ground and puked all over the street. Now it's his turn to laugh, he thought with triumph in his piss-filtered eyes. He was just about to do the shake, creating a glistening sprinkle of yellow, when the puke started flowing in his direction …",
+   "trials": [
+    {
+     "trial_id": "sd8851457a25-m",
+     "role": "main",
+     "target_id": "sd8851457a25",
+     "options": [
+      {
+       "stim_id": "s42ec599a331",
+       "text": "\"oh fuck\" flew through his head. He wanted to run away but his paws were stuck in the piss-pool. He started panicking when a miracle happened …"
+      },
+      {
+       "stim_id": "s7357a11da7e",
+       "text": "like a river. Not wanting to stand in it, the dog leaped out of the puddle and onto the dry sidewalk, his fur still soaked but his spirit …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9d925343b10",
+   "repeat": false,
+   "window": "Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "preceding": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes.",
+   "full": "Once upon a time there was a small man and village. He loved eating pork, but one stormy night all the pigs left the village. The small man ran and ran for days and nights in search of pigs. But everywhere he looked, the fields were swineless. One day, the man came across a large river. On the other side a pinkish figure appeared before his very eyes. Desperate in his search for the pigs he jumped across the river and tore apart the pig with his bare hands. He began to cry over his desperation. Suddenly, a mother pig appeared calling for her baby pig. All she found was flesh chunks all over the ground and a small a drop of blood fell from the man's mouth. The man smiled, moving toward the mother pig. Organs trailing behind him. …",
+   "trials": [
+    {
+     "trial_id": "s9d925343b10-m",
+     "role": "main",
+     "target_id": "s9d925343b10",
+     "options": [
+      {
+       "stim_id": "s38f10a8bbed",
+       "text": "Bloodlusted, he jumped the mother pig trying to rip her apart to pieces. Unbeknownst to him, dad pig …"
+      },
+      {
+       "stim_id": "s9ad290bb6af",
+       "text": "The mother pig, filled with a mix of horror and fury, charged at the man, her sharp tusks glinting in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf2f3d92d313",
+   "repeat": false,
+   "window": "She dreamt that Zephyr was forever lost in the labyrinthine depths of the Whispering Woods. The trees seemed to close in, their branches twisting into impenetrable barriers. Determined to ensure her dream wasn't real, she ran out to the stable and found her cherished familiar sound asleep. She cuddled him all night, like she used to until the morning, and both woke up to the soft glow of dawn filtering through the trees. Relieved, Elara whispered to Zephyr about her dream, and he nuzzled her reassuringly. Feeling …",
+   "preceding": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about being so different from the other children. While some admired Zephyr's unique abilities, others were jealous or fearful. Despite these mixed reactions, Elara cherished her bond with Ze phyr. One night Elara woke up panicked after sleeping through an awful nightmare.",
+   "full": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about being so different from the other children. While some admired Zephyr's unique abilities, others were jealous or fearful. Despite these mixed reactions, Elara cherished her bond with Ze phyr. One night Elara woke up panicked after sleeping through an awful nightmare. She dreamt that Zephyr was forever lost in the labyrinthine depths of the Whispering Woods. The trees seemed to close in, their branches twisting into impenetrable barriers. Determined to ensure her dream wasn't real, she ran out to the stable and found her cherished familiar sound asleep. She cuddled him all night, like she used to until the morning, and both woke up to the soft glow of dawn filtering through the trees. Relieved, Elara whispered to Zephyr about her dream, and he nuzzled her reassuringly. Feeling …",
+   "trials": [
+    {
+     "trial_id": "sf2f3d92d313-m",
+     "role": "main",
+     "target_id": "sf2f3d92d313",
+     "options": [
+      {
+       "stim_id": "s42082520fb6",
+       "text": "warmer inside, she asked him if he ever dreams. Zephyr looked her way and seemed pensive... After a pause, he leaned towards her, but no words came! She asked again …"
+      },
+      {
+       "stim_id": "s14642793caa",
+       "text": "braver, Elara decided they should explore the edge of the forest where the trees grew thick and the light barely reached. She thought it might be a good place to set …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sce7d20244ec",
+   "repeat": false,
+   "window": "People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi had a peculiar habit of showing up at key moments in people's lives, as if guiding or warning them. Many townsfolk believed its presence was a sign that something significant was about …",
+   "preceding": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi.",
+   "full": "A small town nestled deep in the heart of an ancient forest. The town of Eldergrove was known for its towering trees and murmurs of magic that floated through the air, but even so, the small town was still cursed by the black and white corgi. People knew it had an asymmetrical face, and was often seen wandering the cobblestone streets at dusk. Legend said the corgi was the spirit of an old sorcerer, trapped in its form as punishment for a forgotten hamster, that they forgot in their youth. But the corgi does not concern itself with this. Nevertheless, the corgi had a peculiar habit of showing up at key moments in people's lives, as if guiding or warning them. Many townsfolk believed its presence was a sign that something significant was about …",
+   "trials": [
+    {
+     "trial_id": "sce7d20244ec-m",
+     "role": "main",
+     "target_id": "sce7d20244ec",
+     "options": [
+      {
+       "stim_id": "sbfc24728da2",
+       "text": "to occur, the corgi purge. An event where all black and white corgis disappear. Nobody knows how or what the …"
+      },
+      {
+       "stim_id": "sb7b71844513",
+       "text": "to happen. One such evening, a young woman named Elsie, known for her bright red hair and gentle nature, was …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf15f5585134",
+   "repeat": false,
+   "window": "She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "preceding": "There once was a young woman who had trust issues.",
+   "full": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "trials": [
+    {
+     "trial_id": "sf15f5585134-m",
+     "role": "main",
+     "target_id": "sf15f5585134",
+     "options": [
+      {
+       "stim_id": "sc0f3134c336",
+       "text": "that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close …"
+      },
+      {
+       "stim_id": "s49292d67996",
+       "text": "a cozy book club gathering at a local café, that she met a gentle and patient man named Theo. He listened to her stories without judgment and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a571296aa",
+   "repeat": false,
+   "window": "Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "preceding": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him.",
+   "full": "Once upon a time there was a giant carrot. The carrot lived at home with his mom and dad and 16 siblings. The carrot's name was Clarence, and he was the tallest in his family, towering above the garden like a vivid orange beacon. His family lived in a cozy little patch that they shared with the cabbage family that lived next door. Clarence struggled a lot with his height. He would constantly bump into the low-hanging branches of parsley trees, causing the leaves to flutter down like confetti. His siblings often teased him, saying he could touch the clouds if he just put up his arms. One day Clarence heard that there was a town far, far away where all the carrots were giant. Since then he dreamed of going to the town in search of others like him. Every evening, as the sun painted the sky in hues of orange and pink, Clarence would stand at the edge of the garden, gazing into the air, imagining what it would be like if he lived in Giant Town. One day as he and his brothers were playing hide and seek among the kale bushes, Clarence overheard a group of sparrows talking about a festival in Giant Town. They spoke of carrot contests and celebrations where being tall was an advantage. Clarence was always used to being at a disadvantage when playing onionball with his siblings. At this moment Clarence decided that he …",
+   "trials": [
+    {
+     "trial_id": "se1a571296aa-m",
+     "role": "main",
+     "target_id": "se1a571296aa",
+     "options": [
+      {
+       "stim_id": "sbd3e33ecc06",
+       "text": "must find a way to reach Giant Town. He spoke to his trusted friend, Benny the Beet, who was known for his witty ideas and adventurous spirit. Clarence asked …"
+      },
+      {
+       "stim_id": "s044bf294c8a",
+       "text": "would no longer let his height hold him back. With a newfound determination, he approached his parents and shared his dream of visiting Giant Town. His parents …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s475d4306a73",
+   "repeat": false,
+   "window": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "preceding": "",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "trials": [
+    {
+     "trial_id": "s475d4306a73-m",
+     "role": "main",
+     "target_id": "s475d4306a73",
+     "options": [
+      {
+       "stim_id": "s68fc05405fc",
+       "text": "the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart …"
+      },
+      {
+       "stim_id": "s239033baefe",
+       "text": "the vast, desolate landscape that was once a thriving forest. Her missions often lead her to the remnants of old cities, where she searches for tools …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s27a15491e30",
+   "repeat": true,
+   "window": "She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "preceding": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests.",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by vast, rolling hills and dense forests. She had always been fascinated by the stories her grandmother used to tell about the trolls roaming the forests. She told tales of misfortune happening to any children who would wander too far into the woods, and how they would never return, or if they did, they would be forever changed by the encounter, with a haunting look in their eyes and a whisper, warning others about the horrible hairy creatures. Many did not believe the stories, chalking them up to superstition. But Sophia believed every word her grandmother spoke, and she made it a point to avoid the forest, staying close to the village and its familiar surroundings. However, on one fateful evening, her steadfastness would be put to the test. You see, Sophia had a strange addiction: Matcha Lattes. This addiction had often led her to spend …",
+   "trials": [
+    {
+     "trial_id": "s27a15491e30-m",
+     "role": "main",
+     "target_id": "s27a15491e30",
+     "options": [
+      {
+       "stim_id": "s77fe46a8c4b",
+       "text": "all her allowance and even some of her earnings from helping her mother with the family bakery, just to get her hands on a cup of the vibrant green drink from the traveling merchant …"
+      },
+      {
+       "stim_id": "s807070d0d3f",
+       "text": "hours exploring the market stalls that lined the village square, searching for the perfect blend. One day, a rumor spread that a wandering merchant had brought a rare and potent matcha …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s674e5dfa251",
+   "repeat": false,
+   "window": "But as the first humans would change that. Through their incredible amount of faults and human-ness they would develop what can only be thought of as... Words. Words, the building blocks of communication, began as simple sounds, grunts, and gestures. These early humans found that by combining these sounds, they could convey more complex ideas, thoughts and nonsense. Because that was, as many scholars still agree, a large percentage of what the words were being used for. Although it did …",
+   "preceding": "How stories were created in the very first place and how we have all, and still continue to be, manipulated by the threads of narrative that weave through our lives. In the beginning, there was only the vast expanse of silence, a world untouched by words.",
+   "full": "How stories were created in the very first place and how we have all, and still continue to be, manipulated by the threads of narrative that weave through our lives. In the beginning, there was only the vast expanse of silence, a world untouched by words. But as the first humans would change that. Through their incredible amount of faults and human-ness they would develop what can only be thought of as... Words. Words, the building blocks of communication, began as simple sounds, grunts, and gestures. These early humans found that by combining these sounds, they could convey more complex ideas, thoughts and nonsense. Because that was, as many scholars still agree, a large percentage of what the words were being used for. Although it did …",
+   "trials": [
+    {
+     "trial_id": "s674e5dfa251-m",
+     "role": "main",
+     "target_id": "s674e5dfa251",
+     "options": [
+      {
+       "stim_id": "sd48e8bff5b6",
+       "text": "serve a deeper purpose. As communities grew, so did the need for shared understanding and cooperation. Stories emerged as a way to pass down knowledge, traditions, and warnings from one …"
+      },
+      {
+       "stim_id": "sac7449b13aa",
+       "text": "bring them together in unexpected ways. Around flickering fires, they discovered that stringing words together could create something far more powerful than mere information—they could …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

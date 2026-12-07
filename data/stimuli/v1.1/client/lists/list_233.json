@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 233,
+ "repeat_block_ids": [
+  "s666925485fa",
+  "s6cb9b20e87c"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sc10d9b51162",
+   "repeat": false,
+   "window": "The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "preceding": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him.",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was Ugly, even more than the ugly duckling from the famous fairy tale. So ugly that not even the witch far into the woods wanted to talk to him. The limited search once put him on a site called Duck Tinder. He had no success, as the other ducks with big and shiny feathers got all the attention. Therefore he changed his ways, and applied for a different site. The site was called Rat Hinge, and for once, the ugly duck felt prettier than the rest of the applicants. The little duckling became very popular within rat circles. The stinky hairy creatures from the sewers adored him. Having ripped feathers and a …",
+   "trials": [
+    {
+     "trial_id": "sc10d9b51162-m",
+     "role": "main",
+     "target_id": "sc10d9b51162",
+     "options": [
+      {
+       "stim_id": "s46045e040f2",
+       "text": "crook comb, was for once an advantage. He went on multiple dates, but the duckling thought he was too pretty for the \"ugly creatures\" as he …"
+      },
+      {
+       "stim_id": "s822d0035c3b",
+       "text": "crooked beak seemed to be a major turn-on for the ratty ladies, and soon the little duckling found himself swimming in a sea of admirers, all …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s45bca1de81e",
+   "repeat": false,
+   "window": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "preceding": "",
+   "full": "A rabbit who lived deep in the woods. They lived in a small town filled with all other sorts of woodland creatures. It was a peaceful place, but tensions lurked not far from the town. One day, the rabbit went down to the river with his two friends, the timid toad and the little ladybug, to wash their clothes. The water was cool and clear. The friends were delighted to clean together in the spring breeze. They were nearly finished when they noticed a strange object floating toward …",
+   "trials": [
+    {
+     "trial_id": "s45bca1de81e-m",
+     "role": "main",
+     "target_id": "s45bca1de81e",
+     "options": [
+      {
+       "stim_id": "sc20ae408f1f",
+       "text": "them. It was brown and rounded and looked like an egg, the rabbit thought. \"Oh, it is a basket!\" The ladybug flew closer to it …"
+      },
+      {
+       "stim_id": "s94e552fc403",
+       "text": "them. It was a small, intricately carved wooden box. Curious, the rabbit hopped closer and carefully pulled it ashore. As they …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f69a40c463",
+   "repeat": false,
+   "window": "She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock at someone's door and start a random interaction like this? She was scared of seeming weird or that he knew what people said about …",
+   "preceding": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house.",
+   "full": "It was a cold December morning and the last thing Maggie wanted was to have to leave the house. But life had other plans for her day. When she woke up she was prepared to have her usual cereal with milk for breakfast, but she realised she had forgotten to buy new bowls as her cat broke the last two she had left in the house. She could have asked a neighbour for a spare one, but she was not very liked among the neighbours, since she was considered to be a brat that ruined the neighbourhood, never left the house and was rude to everyone except that cute boy at no. 25. Well now she has a good reason to start a conversation at least. But how can you randomly knock at someone's door and start a random interaction like this? She was scared of seeming weird or that he knew what people said about …",
+   "trials": [
+    {
+     "trial_id": "s3f69a40c463-m",
+     "role": "main",
+     "target_id": "s3f69a40c463",
+     "options": [
+      {
+       "stim_id": "sd6a1acd5c8c",
+       "text": "her or her past. But this might be her only chance of having a real conversation in such a long time, or to see another human being out …"
+      },
+      {
+       "stim_id": "s5096a2da594",
+       "text": "her, that she was some kind of recluse who only came out at night to throw loud parties and disturb the peace. As she stood there, hesitating …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s857771d247e",
+   "repeat": false,
+   "window": "Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "preceding": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness.",
+   "full": "Eliana, a young woman with a heart as vast as the ocean and dreams that stretched beyond the horizon. She lived in a small coastal village where the air was always thick of love and full of kindness. Everywhere she walked, flowers followed her like a trail, until one day when the flowers suddenly stopped blooming. The once vibrant path was now barren, and Eliana felt a deep unease. She knew something was amiss, and her heart urged her to uncover what. In her seeking for answers she decided to meet with the famous witch Penelope, who lived alone at the foot of the mountain alongside her fire breathing dragon, Ember. The journey was long and perilous, but Eliana's resolve only grew stronger with each step. As she approached the mountain, the air grew …",
+   "trials": [
+    {
+     "trial_id": "s857771d247e-m",
+     "role": "main",
+     "target_id": "s857771d247e",
+     "options": [
+      {
+       "stim_id": "s9cd7d6d3a56",
+       "text": "thinner and colder, until she finally reached a small hut. However, nobody was home. She tried to knock on the door and bang on the windows, but after a while, she …"
+      },
+      {
+       "stim_id": "se2579458f18",
+       "text": "warmer and the ground beneath her feet trembled with a subtle, rhythmic pulse—Ember's breathing, she realized. The witch's dwelling was carved into the mountain …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s97a19633022",
+   "repeat": false,
+   "window": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "preceding": "",
+   "full": "A bear named Per Hansen. He was your usual, run of the mill, bear turned Danish. One day he was taking a walk in the cold winter air. The sun was setting and he wondered. Who was he gonna vote for the next kommunal valg. He had absolutely no idea who the candidates were or what they stood for. Sighing, he leaned back in his creaky wooden chair, the last rays of sunlight casting long shadows across the room. His …",
+   "trials": [
+    {
+     "trial_id": "s97a19633022-m",
+     "role": "main",
+     "target_id": "s97a19633022",
+     "options": [
+      {
+       "stim_id": "s1e9cc0ba879",
+       "text": "valgkort laid out on the table. Sooooo many options. What would his mother say? Argh, it is of no use. The dilemma was even still thundering in his …"
+      },
+      {
+       "stim_id": "se058c6e7523",
+       "text": "orange cat, Mikkel, purred and nudged his leg, demanding attention. Per scratched Mikkel's ears absentmindedly, his thoughts drifting back to the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s666925485fa",
+   "repeat": true,
+   "window": "I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "preceding": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war.",
+   "full": "My life. I was born in a small rural town in the countryside. My parents were happy people, but they did not have much. They worked hard on our family farm, rising with the sun and often working until the stars came out. Despite the long days, they always made time for me and my sister to have bedside story read to us from one of the many books that was left from my granddad when he died in the war. I knew nothing better than to get snuggled up under the covers, the warmth of the fire seeping through the walls, and listen to tales of adventure and heroism. Those stories were my escape, and I dreamt of all the seas I should sail and all the roads I should roam when I would grow up and leave the little town. In school the others found me a bit of a dreamer, always lost in thought or buried in a book. But there was one friend, a boy named Eli, who shared my love for stories and …",
+   "trials": [
+    {
+     "trial_id": "s666925485fa-m",
+     "role": "main",
+     "target_id": "s666925485fa",
+     "options": [
+      {
+       "stim_id": "s68d74857105",
+       "text": "together we invented our own worlds wherein all kinds of fantastic stories would unfold. But although these stories would keep us dreaming, they could not shield us …"
+      },
+      {
+       "stim_id": "sd29ded770f4",
+       "text": "would often sneak out of his house at night to meet me by the old oak tree on the hill, where we would sit and talk about our favorite tales and the worlds we …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9286329bb6c",
+   "repeat": false,
+   "window": "One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "preceding": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it.",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "trials": [
+    {
+     "trial_id": "s9286329bb6c-m",
+     "role": "main",
+     "target_id": "s9286329bb6c",
+     "options": [
+      {
+       "stim_id": "sbba92115ef6",
+       "text": "and felt a warmth in her chest she hadn't expected. \"Well, you certainly know how to brighten a day,\" she replied, her eyes twinkling. \"What …"
+      },
+      {
+       "stim_id": "s1a31cccce07",
+       "text": "'s kind words, feeling a warmth spread through her chest. She had never really thought about the misty mornings as an opportunity to find joy …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8bfb4c2b9be",
+   "repeat": false,
+   "window": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "preceding": "",
+   "full": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "trials": [
+    {
+     "trial_id": "s8bfb4c2b9be-m",
+     "role": "main",
+     "target_id": "s8bfb4c2b9be",
+     "options": [
+      {
+       "stim_id": "sc6252414191",
+       "text": "them to create dishes that are not only delicious but also nourishing. People from nearby villages often come to her small cottage, seeking her culinary wisdom and the healing properties of her …"
+      },
+      {
+       "stim_id": "sb16004c27da",
+       "text": "them to create dishes that are not only delicious, but also visually stunning. The villagers would often gather at her small cottage, mesmerized by the way she could transform a simple …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1b448439032",
+   "repeat": false,
+   "window": "I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "preceding": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus.",
+   "full": "It was the first of December and I was singing along with all Christmas-song and were excited for the month to come. This December was going to be different from all the others, I could feel it. The snow had already started falling gently outside my window, casting a magical spell over the small town where I lived I was on my way to buying presents, when I won a travel to Santa Claus. I was too old to believe he actually exists, but with this travel I received a strange letter with a ticket and instructions to meet a man in a red suit at the airport, claiming to be a personal invitation from the big man himself, which only could be him. We went outside the airport, and of course he wasn't going on a flight. Rudolf and the other reindeers were out there waiting for us, their shiny antlers and twinkling eyes a sight to behold, and with a jolly \"Ho ho ho, welcome aboard!\" Santa Claus himself helped me and then I was sitting in his sleigh. Unbelievable. I could see my city from up there, and the lights from towns all over the world. It was …",
+   "trials": [
+    {
+     "trial_id": "s1b448439032-m",
+     "role": "main",
+     "target_id": "s1b448439032",
+     "options": [
+      {
+       "stim_id": "s1de1c5b2fc5",
+       "text": "breathtakingly beautiful, a kaleidoscope of colors and lights that seemed to stretch on forever, and as we soared higher, the sound of sleigh bells and Santa …"
+      },
+      {
+       "stim_id": "s4c426f04ae8",
+       "text": "an enchanting sight, a patchwork of twinkling lights stretching out as far as the eye could see, each one a home filled with warmth and the promise of the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cb9b20e87c",
+   "repeat": true,
+   "window": "Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "preceding": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong.",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong. Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "trials": [
+    {
+     "trial_id": "s6cb9b20e87c-m",
+     "role": "main",
+     "target_id": "s6cb9b20e87c",
+     "options": [
+      {
+       "stim_id": "sc7d3caa194f",
+       "text": "was the delusional one. He descended the spiral stairs slowly, gripping the iron rail, questioning everything. Had there ever been a sea? His logbooks said yes …"
+      },
+      {
+       "stim_id": "sd0f9f089699",
+       "text": "was losing touch with reality, he thought. But the cracked seabed beneath his feet felt all too real. Determined to find answers, he decided to venture down to …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

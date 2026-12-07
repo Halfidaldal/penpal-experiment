@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 211,
+ "repeat_block_ids": [
+  "s2293e1af16d",
+  "s8bfb4c2b9be"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2965a87fa88",
+   "repeat": false,
+   "window": "This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "preceding": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him.",
+   "full": "Once upon a time there was a little grumpy man. He lived in the small town of Maiopy. He was feared by the other people He did not understand why the people feared him. He coincidentally found out one day on the way to the marketplace. On his way there he saw the most marvelous thing that changed his entire life. As he was walking down the street thinking about all the things that annoyed him and shouting at the people that loathed him, he noticed that the guard he stomped past was not riding his horse as usual but his horse was rather riding him. This was nothing compared to the man walking on his hands right by him. He paused. 'What in the world is happening?' he thought to himself. At that moment he felt confused rather than angry for the first time in his entire life. This spark of curiosity was just what the haggard old guy needed to follow his secret childhood dream of being the world's best juggler. 'Maybe they are coming from a circus!' he thought excitedly. He started to pick up the pace toward the marketplace because maybe the …",
+   "trials": [
+    {
+     "trial_id": "s2965a87fa88-m",
+     "role": "main",
+     "target_id": "s2965a87fa88",
+     "options": [
+      {
+       "stim_id": "sae05a682140",
+       "text": "circus master would finally let him juggle his collection of hairless mice the way he had always hoped he would. He couldn't wait to see the crowd's faces …"
+      },
+      {
+       "stim_id": "s8228200528b",
+       "text": "circus performers could teach him their tricks. As he approached, vibrant tents sprouted like mushrooms after rain. The atmosphere was electric, filled with …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s1838f80f379",
+   "repeat": false,
+   "window": "The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "preceding": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air.",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …",
+   "trials": [
+    {
+     "trial_id": "s1838f80f379-m",
+     "role": "main",
+     "target_id": "s1838f80f379",
+     "options": [
+      {
+       "stim_id": "sb0462ee4b08",
+       "text": "heart. He instantly melted her heart as he nodded his head and made a clicking sound with his mouth. He said, \"hey girl.\" Sofie looked at …"
+      },
+      {
+       "stim_id": "s2b884691d8d",
+       "text": "that she had never felt before, a spark that ignited a flame of curiosity and desire. As they stood there, the world around them seemed to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb1f05e4f364",
+   "repeat": false,
+   "window": "Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "preceding": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard.",
+   "full": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard. Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "trials": [
+    {
+     "trial_id": "sb1f05e4f364-m",
+     "role": "main",
+     "target_id": "sb1f05e4f364",
+     "options": [
+      {
+       "stim_id": "s637e4bc046f",
+       "text": "bathwater of the blessed prophetess is a rite reserved only for the epic Mallards of the sanctuary. And you thought you could control the magic? What powers were you hoping to …"
+      },
+      {
+       "stim_id": "s0b0f5169ddf",
+       "text": "royal fountain, a sanctum reserved for my noble person, and daring to leave your filthy feathers scattered about its hallowed waters!\" The king's voice rose to a frenzy …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3f0b54bb933",
+   "repeat": false,
+   "window": "David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "preceding": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself.",
+   "full": "A man named David. His parents are dead, and he lives with his grandmother named Lisa. Lisa is sick, and he is looking after her. David spends most of his days tending to his grandmother's needs. He prepares her meals, ensures she takes her medication, and reads her favorite stories to her before bedtime. Despite all his efforts he feels useless, as he can't cure his grandmother. David doesn't want to lose her as well. David researches about a cure, spending late nights poring over medical books and scouring the internet for any shred of hope. One evening, as rain pattered against the window, he stumbled upon a revelation. He will produce the cure himself. David is CEO of a programming company, and he wants to create a new section, dedicated to developing advanced healthcare software. He envisions an AI system that can analyze medical data to discover potential treatments. Driven by determination, David allocates resources, recruits experts from all around the world. David pumps a lot of money into the project, determined to find a cure. After a lot of sleepless nights he finally launches the first version of the software. It is a sophisticated AI capable of simulating complex biological interactions, offering insights that were previously unattainable. As the system begins …",
+   "trials": [
+    {
+     "trial_id": "s3f0b54bb933-m",
+     "role": "main",
+     "target_id": "s3f0b54bb933",
+     "options": [
+      {
+       "stim_id": "s4d313813a9f",
+       "text": "working, hope finally becomes tangible. David is so close to finding a cure for his grandmother. But the system …"
+      },
+      {
+       "stim_id": "s60f12895c39",
+       "text": "to process vast amounts of medical data, it identifies patterns and connections that human researchers had missed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s2293e1af16d",
+   "repeat": true,
+   "window": "It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …",
+   "preceding": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it.",
+   "full": "A lighthouse keeper who forgot how to count. Meredith had kept the Crane Point Light for seventeen years—or was it eighteen? Time seemed to slip through her fingers like sand. Her palms were itching. She hated the way sand felt on her skin, so she kept her shoes on even indoors, the leather boots laced tight against the gritty invasion that crept beneath every door and windowsill. The logbook lay open on her small pine desk. It wasn't a pretty desk, the salty air had discolored the wood, but she liked it. It reminded her of the woods, and of the cabin where her father had taught her to read by candlelight. He'd traced letters into sawdust with his thick carpenter's fingers, making words appear like magic. She was lucky to know how to read. There wasn't much else to do while on duty. She hoped to receive some more books in the next shipment. Her collection had dwindled to three volumes—a water-damaged almanac from 1891, a book of poems with the last twenty pages missing, and a novel about …",
+   "trials": [
+    {
+     "trial_id": "s2293e1af16d-m",
+     "role": "main",
+     "target_id": "s2293e1af16d",
+     "options": [
+      {
+       "stim_id": "sf7706d8bb8d",
+       "text": "a king of old. She had opened it many times, and looked at the illustration on the first page, but she had never tried to read it. The story's …"
+      },
+      {
+       "stim_id": "sc5fbe43d99b",
+       "text": "a young woman who sailed around the world, which Meredith had read so many times she'd lost count, just like she'd lost count of the years, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8249ccf511d",
+   "repeat": false,
+   "window": "She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "preceding": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine.",
+   "full": "A lighthouse keeper who discovered that every seventh wave carried voices from the past. Mara had tended the beacon at Cordell Point for over 2 years now and she loves the dark nights. She glances over the dark sea with the many ships. In the future she would remember this particular evening as the one that changed everything. The beam swept across the water in its eternal rotation—five seconds of light, five of darkness—when she slipped and fell. She just fell into the darkness with no sound surrounding her. Everything went silent, but she did not feel the cold embrace of the ocean. Instead, Mara landed on something solid yet yielding, like weathered canvas stretched over wooden beams. Her eyes opened slowly, her hand moved, her foot moved, everything was fine. She had landed on the parasol of the boutique below the lighthouse—a small shop she'd passed a thousand times on her walks into town. The striped fabric had caught her like a net, sagging deeply under her weight. A light turned on inside the shop, and a young man came out looking up at the parasol she was caught in. \"Can I help you down from there?\" he called, a hint of amusement threading through his concern. Mara blinked, disoriented. \"I …",
+   "trials": [
+    {
+     "trial_id": "s8249ccf511d-m",
+     "role": "main",
+     "target_id": "s8249ccf511d",
+     "options": [
+      {
+       "stim_id": "saf9add62917",
+       "text": "am fine, but thanks.\" The man looked amused at Mara, and then went inside again. Mara was relieved. But moments after he …"
+      },
+      {
+       "stim_id": "s501feeba1d5",
+       "text": "must have fallen from the gallery,\" she muttered, trying to make sense of the situation. The young man nodded and reached …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8bfb4c2b9be",
+   "repeat": true,
+   "window": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "preceding": "",
+   "full": "A small little woman who is quite the artist. She can paint the most beautiful landscapes with her tongue, but she can't quite bring herself to use traditional paints and brushes. Her medium of choice is the kitchen, where she crafts intricate designs using spices, fruits, and even vegetables. Her art is inspiring. Her cooking is even more. She knows exactly where to find the best fruits and vegetables in the forest and how to use …",
+   "trials": [
+    {
+     "trial_id": "s8bfb4c2b9be-m",
+     "role": "main",
+     "target_id": "s8bfb4c2b9be",
+     "options": [
+      {
+       "stim_id": "sc6252414191",
+       "text": "them to create dishes that are not only delicious but also nourishing. People from nearby villages often come to her small cottage, seeking her culinary wisdom and the healing properties of her …"
+      },
+      {
+       "stim_id": "s28bd9b312e6",
+       "text": "their natural hues to create vibrant scenes on her massive wooden chopping board. The villagers often marveled at her edible masterpieces, but few understood the secret whispers of the forest …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4667ca93794",
+   "repeat": false,
+   "window": "But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "preceding": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages.",
+   "full": "There once was a giraffe who loved to study human language. He soon went to the Netherlands, because the field is just teeming with linguistic diversity and historical significance. The giraffe, named Gustav, had always been fascinated by the way humans communicate, especially the intricate structures of their languages. But even more so, it was the functional and cognitive dimensions of this that fascinated Gustav; \"You can say so much and signal so little\", his professor once told him. With this in mind, Gustav set out to explore the bustling streets of Amsterdam, eager to immerse himself in the local culture and conversations. He admitted that this in itself was a far-fetched reason to go to Amsterdam specifically, but once over there, Gustav didn't …",
+   "trials": [
+    {
+     "trial_id": "s4667ca93794-m",
+     "role": "main",
+     "target_id": "s4667ca93794",
+     "options": [
+      {
+       "stim_id": "s4ebd0fb6b5d",
+       "text": "regret his decision for a moment. The city's vibrant atmosphere and the warmth of its people quickly made him feel at home. Every day, he would visit cafes, parks …"
+      },
+      {
+       "stim_id": "s94e1aa3f98e",
+       "text": "regret his choice. The city's vibrant blend of people and languages was a living laboratory. As he wandered along the canals, he spent hours listening to conversations …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s51e157c4439",
+   "repeat": false,
+   "window": "Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "preceding": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home.",
+   "full": "Andreas, the greatest consumer of chocolate milk of all time. Andreas used to drink chocolate milk daily to support his sporty ambitions. However, one night, while gazing at the stars, Andreas stumbled upon a mysterious, glowing bottle at the edge of the forest near his home. Intrigued by its luminescence, Andreas had no other choice but to inspect the bottle. It was a ceramic bottle as old as time, sealed by a seemingly mysterious force. Andreas had an idea of how to open it. He decided to gently tap the bottle while whispering the ancient rhymes his grandmother used to recite. As the final word left his lips, the seal began to vaporize into letters. At first the letters seemed completely random, but slowly they arranged themselves into words. It seemed to be in another language, but Andreas was sure he …",
+   "trials": [
+    {
+     "trial_id": "s51e157c4439-m",
+     "role": "main",
+     "target_id": "s51e157c4439",
+     "options": [
+      {
+       "stim_id": "sf92850f9959",
+       "text": "recognized some elements from his grandmother's tales. With a touch of hesitation and excitement, he murmured the words aloud. Suddenly, the air around him shimmered, and a …"
+      },
+      {
+       "stim_id": "sc96bf93e5cd",
+       "text": "could understand it. The message read, \"Seek the four corners of the earth to find the ingredients for the elixir of strength. Only then will your true potential be …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6a73992f970",
+   "repeat": false,
+   "window": "The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "preceding": "A young girl named Sophia, who lived in a small village nestled between two great mountains.",
+   "full": "A young girl named Sophia, who lived in a small village nestled between two great mountains. The villagers believed that the mountains held ancient secrets and mysterious powers, and they whispered stories of a great god-like creature who lived in the mountain caves. A creature that was told would protect the village in times of need, or even gift the villagers with precious treasures and wisdom, but only if they proved themselves worthy. The villagers called this creature the Keeper, and they would often leave offerings of food and drink at the foot of the mountain. Sophia grew up hearing the stories of those who ventured off into the mountains. Some would never come back, while others were found …",
+   "trials": [
+    {
+     "trial_id": "s6a73992f970-m",
+     "role": "main",
+     "target_id": "s6a73992f970",
+     "options": [
+      {
+       "stim_id": "s62aeb13a792",
+       "text": "with a strange, far-off look in their eyes, as if they had seen something that no human was meant to see. They would speak in hushed tones of the wonders …"
+      },
+      {
+       "stim_id": "s3eabb822d4f",
+       "text": "with tokens of the Keeper's favor, such as shimmering stones or ancient scrolls. Despite the warnings, Sophia was filled with a burning curiosity about …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

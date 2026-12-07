@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.3",
+ "list_id": 212,
+ "repeat_block_ids": [
+  "sde8fee4f176",
+  "scb4eb7d6749"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "sde8fee4f176",
+   "repeat": true,
+   "window": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …",
+   "preceding": "",
+   "full": "A lady in a red dress, who sings at a local bar every Thursday night. She is paid in champagne and all the locals know her as the roaring ladybird. She loves singing, and wants to pursue it and do it for a living, instead of her cleaning job. But her husband told her she does not have the talent to make it big. Sometimes she wonders if he is right, but then a wave of determination floods her mind, and she keeps singing her favourite tunes. The song \"I'm Gonna Be (500 Miles)\" is blasting from her throat. People are cheering. This has to be the right path for her. She gets an idea. She has to …",
+   "trials": [
+    {
+     "trial_id": "sde8fee4f176-m",
+     "role": "main",
+     "target_id": "sde8fee4f176",
+     "options": [
+      {
+       "stim_id": "sfbd3fb5fafa",
+       "text": "audition for X-factor! This is how she will finally become a household pop-jazz icon! She runs to the stationary computer in their office and with shaking hands she …"
+      },
+      {
+       "stim_id": "s38732b34873",
+       "text": "record a demo and send it to the local radio station, maybe they'll play it and she'll get discovered. The thought sends a thrill through her, and she finishes her …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sba972185eca",
+   "repeat": false,
+   "window": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "preceding": "",
+   "full": "Gertrud. Gertrud was a lonely old woman closing her 89 years. She has 3 cats and 2 dogs, thinking it was a good time to be alive. However, one day a piano fell from high above the clouds and landed on all five of her pets. Gertrud was livid She screamed in joy while the people around her were astonished about the phenomenon that a piano and not a guitar fell from above. She was happy she didn't have to …",
+   "trials": [
+    {
+     "trial_id": "sba972185eca-m",
+     "role": "main",
+     "target_id": "sba972185eca",
+     "options": [
+      {
+       "stim_id": "s178a2e8d41a",
+       "text": "clean up the piles of squashed cat guts and fur, and set off to the supermarket to buy more melons; she urgently needed those …"
+      },
+      {
+       "stim_id": "sf1fcd442e83",
+       "text": "buy pet food anymore, and, in a sudden flush of practicality that had carried her through ration books, roof leaks, and …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sccde0946745",
+   "repeat": false,
+   "window": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "preceding": "",
+   "full": "Once upon a time a little duck walked around to find a fitting house for him and his dreams. The dreaming duck was afraid of many things, but also had many needs, which he needed to fulfill. First and foremost he needed a safe place, away from the preying eyes of cats and foxes, where he could hide from the dangers, while fantasizing about the future. The little duckling always had one specific dream that thought of …",
+   "trials": [
+    {
+     "trial_id": "sccde0946745-m",
+     "role": "main",
+     "target_id": "sccde0946745",
+     "options": [
+      {
+       "stim_id": "sc1286a48ac1",
+       "text": "having the biggest duck family he could dream of. But first he needed to find a duck wifey to realize his ambitious dreams. He had a small problem. He was …"
+      },
+      {
+       "stim_id": "s3abea404731",
+       "text": "the sky. He dreamed of flying higher than the tallest oaks, higher than the clouds that drifted lazily over the pond, all the way up to where the geese flew …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9316ed2a42f",
+   "repeat": false,
+   "window": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "preceding": "",
+   "full": "A dog that lived in a small house in India. The house was made of cement and dog biscuits, so it smelled good, but it didn't smell AMAZING. And it was actually a cat. It liked living in India because there was a lot of good and spicy food. The house was very small and smelled okay. Its smell is subjective. The dog/cat wasn't really sure what it was. It had a tail, four hands and a small pet hamster. What an identity crisis. Yes, there are hamsters in India, and they are only owned by cats/dogs. That …",
+   "trials": [
+    {
+     "trial_id": "s9316ed2a42f-m",
+     "role": "main",
+     "target_id": "s9316ed2a42f",
+     "options": [
+      {
+       "stim_id": "s9c2ec174603",
+       "text": "is a simple fact. The pet hamster lived with the dog in the house. The dog and the hamster always had …"
+      },
+      {
+       "stim_id": "sb9ae80e57c7",
+       "text": "was a normal thing to see, a cat/dog owning a hamster. The hamster, whose name was Ramesh, was very …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se13f2d5fa16",
+   "repeat": false,
+   "window": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "preceding": "",
+   "full": "A small village nestled in the hidden valleys of the Whispering Woods. In this secluded place, where time seemed to stand still, lived a young girl named Elara. She had a companion cybernetic llama that was bionically enhanced with the latest LLM and with whom she spent hours creating stories and exploring the dense, mysterious forest. The llama, named Zephyr, had been a gift from her late grandfather, a brilliant engineer who had a penchant for blending technology with …",
+   "trials": [
+    {
+     "trial_id": "se13f2d5fa16-m",
+     "role": "main",
+     "target_id": "se13f2d5fa16",
+     "options": [
+      {
+       "stim_id": "s8ad5c0be4c1",
+       "text": "biology. As far as Elara could tell, no other child in the village had such a sophisticated pet. She did not know how she felt about …"
+      },
+      {
+       "stim_id": "s7ee7f3306e2",
+       "text": "the old magic of the valley. Zephyr's wool shimmered with fine silver filaments that caught the dappled light, and his amber eyes …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "scb4eb7d6749",
+   "repeat": true,
+   "window": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "preceding": "",
+   "full": "She could almost smell the burnt hair when she thought of that Christmas Eve. The panicked room and the atmosphere that had shifted with the sudden movement of the blonde curls in the lit up candles on the window shelf. She remembered the eyes of her mother at the other end of the room, widening in slow motion, the cocktail glass slipping from her fingers. The crystal shattered against the hardwood floor, gin and ice scattering like broken stars …",
+   "trials": [
+    {
+     "trial_id": "scb4eb7d6749-m",
+     "role": "main",
+     "target_id": "scb4eb7d6749",
+     "options": [
+      {
+       "stim_id": "s96ae4b9e230",
+       "text": "on the dark floor. Everyone looked at Mother and spilled drink on the floor, before her insistent eyes finally led the rest of the group to …"
+      },
+      {
+       "stim_id": "sd2fdee6e781",
+       "text": "across the dark grain. But it wasn't the glass that mattered — it was what her mother's eyes had been fixed on, past the window shelf, past …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s480483001df",
+   "repeat": false,
+   "window": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "preceding": "",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance …",
+   "trials": [
+    {
+     "trial_id": "s480483001df-m",
+     "role": "main",
+     "target_id": "s480483001df",
+     "options": [
+      {
+       "stim_id": "scf2655d0f90",
+       "text": "and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did …"
+      },
+      {
+       "stim_id": "s508bc49ee99",
+       "text": "as far as the eye could see, dotted with salt-encrusted boulders and the skeletal remains of ships that had once …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s090a7ff0584",
+   "repeat": false,
+   "window": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "preceding": "",
+   "full": "A group of adventurers that have fallen on hard times. They failed their last contract and are now desperate to redeem themselves and climb the ladder of reputation in the bustling city of Eldoria. The sun dipped below the horizon, casting long shadows over the cobblestone streets as the group gathered in their usual gear, to find yet another cheap inn for the night. They had spent the last of their coin, so they wandered around the dark, when a scream echoed from a nearby alley. Instinctively, they rushed toward the sound, hoping this might be the opportunity they needed. As they entered the narrow passage, they found a hun …",
+   "trials": [
+    {
+     "trial_id": "s090a7ff0584-m",
+     "role": "main",
+     "target_id": "s090a7ff0584",
+     "options": [
+      {
+       "stim_id": "s28e4dffc472",
+       "text": "a struggle. Three men were about to snatch an older man's purse as the gold coins spilled out into the muddy street. One of the party began …"
+      },
+      {
+       "stim_id": "sf9db9aaac53",
+       "text": "ched figure cowering in the corner, a hood pulled over their head. The figure glanced up, revealing a young woman with a look of terror in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s7ec419dfb97",
+   "repeat": false,
+   "window": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "preceding": "",
+   "full": "A young girl named Sophia, who lived in a small village surrounded by rolling hills and dense forests. She was known throughout the village for her curiosity and sense of adventure, often leading her to wander far into the restricted area. The restricted area was at the other side of the nearby prairie, leading to the foot of a magnificent and ancient mountain, its peak shrouded in a perpetual mist. The villagers believed the mountain was cursed, and many whispered stories of strange happenings and un unsettling findings throughout the restricted area. The Kingsguard had once performed a full expedition, trying to uncover the mysteries of the area, …",
+   "trials": [
+    {
+     "trial_id": "s7ec419dfb97-m",
+     "role": "main",
+     "target_id": "s7ec419dfb97",
+     "options": [
+      {
+       "stim_id": "s4613909c9eb",
+       "text": "but they never returned, leaving behind only a cryptic message etched into a stone monument at the edge of the prairie, warning of an \"echoing silence\" and …"
+      },
+      {
+       "stim_id": "s6d82a5250fe",
+       "text": "but only three of the forty soldiers who marched past the prairie ever returned, and those three would not speak of what they had seen. One hanged himself …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se6e16c3c4de",
+   "repeat": false,
+   "window": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "preceding": "",
+   "full": "Two old friends, Ezra and Clara, who had been inseparable since childhood. They grew up in a small town nestled between towering mountains and a sparkling My baby sister likes to think that the critters all have feelings, and that they're living some happy lives with tea and cookies in a cozy little village hidden deep within the woods. She often tells me about her adventures there, where she visits her favorite rabbit, Mr. Whiskers, and the wise fluffy baby bunnies. She's ten, and therefore wrong. See, I've dealt with rabbits before. Those bastards are always hopping around, just out of …",
+   "trials": [
+    {
+     "trial_id": "se6e16c3c4de-m",
+     "role": "main",
+     "target_id": "se6e16c3c4de",
+     "options": [
+      {
+       "stim_id": "se58299f60d0",
+       "text": "reach, and they never seem to stop multiplying. But Clara, my sister, has this way of making even the most skeptical of us believe in something magical. One day …"
+      },
+      {
+       "stim_id": "s9a27738c007",
+       "text": "reach, and when you finally catch one, they're nothing but a squirming ball of fur and fear, with a nasty tendency to nip at your fingers. But despite my …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

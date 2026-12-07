@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 228,
+ "repeat_block_ids": [
+  "sb1f05e4f364",
+  "s4d89c6647bf"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s2ac1cb14fe5",
+   "repeat": false,
+   "window": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "preceding": "",
+   "full": "The girl with the blue dress. Sofie was walking down the street one morning, the smell of freshly cut grass filled the cold morning air. The sun was shining and suddenly a man greeted her, he was tall, handsome and almost dreamy to look at. You were lost in his eyes for a couple of moments. Magnus, he was called... He had long, thin hair, tied up in a very small ponytail with a goatee. Sofie was struck by …",
+   "trials": [
+    {
+     "trial_id": "s2ac1cb14fe5-m",
+     "role": "main",
+     "target_id": "s2ac1cb14fe5",
+     "options": [
+      {
+       "stim_id": "sccebf22bb76",
+       "text": "love, she was completely captivated by looks and his eyes, his sense of fashion and that smile... it enlightened something inside of her …"
+      },
+      {
+       "stim_id": "s5e5459f8bd4",
+       "text": "the warmth of his smile, which seemed to light up the entire street, and the way his eyes crinkled at the corners as he said hello. He was …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb1f05e4f364",
+   "repeat": true,
+   "window": "Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "preceding": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard.",
+   "full": "The mighty duck, Alfred, resided comfortably on his throne, with his little golden crown. With a sharp smug he awaits the feathered prisoner who slowly marched to the scene with his head weighed down with an iron collar, led by His Majesty's guard. Once-pale skin, blistered with tar - a lesson and warning to the masses of people, whoever had a shred of an idea to revolt against the monarchical regime. \"HOW DARE YOU\" the king verbally accosted. \"What say you now, noble rebel?\" inquired the sovereign with a wry snarl. Silence - the crowd waited. A weak moan echoed through the hall. \"Aha, no tongue commands no duck!\". The anger-fueled mammal stood on his two yellows, with high might and prestige. \"That is an utmost offence you have committed..\" the crowd awaits in suspense. \"Bathing in the …",
+   "trials": [
+    {
+     "trial_id": "sb1f05e4f364-m",
+     "role": "main",
+     "target_id": "sb1f05e4f364",
+     "options": [
+      {
+       "stim_id": "s637e4bc046f",
+       "text": "bathwater of the blessed prophetess is a rite reserved only for the epic Mallards of the sanctuary. And you thought you could control the magic? What powers were you hoping to …"
+      },
+      {
+       "stim_id": "s055cb2e7794",
+       "text": "royal pond without permission!\" Alfred's voice echoed through the throne room, each word dripping with theatrical indignation. The prisoner lifted his head slightly, revealing …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb827c79fa38",
+   "repeat": false,
+   "window": "A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "trials": [
+    {
+     "trial_id": "sb827c79fa38-m",
+     "role": "main",
+     "target_id": "sb827c79fa38",
+     "options": [
+      {
+       "stim_id": "sa87479816a2",
+       "text": "insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the …"
+      },
+      {
+       "stim_id": "s7bfa2400700",
+       "text": "calmly suggested they try talking to the foxes. With a deep breath, the mouse approached cautiously, explaining their journey and offering a portion …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sf15f5585134",
+   "repeat": false,
+   "window": "She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "preceding": "There once was a young woman who had trust issues.",
+   "full": "There once was a young woman who had trust issues. She had been betrayed by her ex-boyfriend who cheated on her with her best friend, leaving her feeling shattered and vulnerable. The experience had made her wary of opening up to anyone new, and she found herself constantly questioning the motives of those who claimed they loved her. This made her hard to reach but also very lonely. She was lonely like this for many years but finally she decided to take a chance and start attending social events again, hoping to meet someone who could help her heal and learn to trust once more. It was at one of these events, …",
+   "trials": [
+    {
+     "trial_id": "sf15f5585134-m",
+     "role": "main",
+     "target_id": "sf15f5585134",
+     "options": [
+      {
+       "stim_id": "sc0f3134c336",
+       "text": "that she met another young woman just like herself who also had trust issues. They met many times without ever talking much or becoming close …"
+      },
+      {
+       "stim_id": "s19595519ea4",
+       "text": "a small book club gathering, that she met Alex. Unlike anyone she had met before, Alex was kind, patient, and seemed genuinely interested in …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s34a445e2b36",
+   "repeat": false,
+   "window": "After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "preceding": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall.",
+   "full": "Durgenhal, an easygoing penguin who has dreamt of flying since he played Learn to Fly on Y8, and broke through the final ice wall. After that milestone he became obsessed with the idea of defying gravity and soaring through the skies. Every day, he would waddle down to the icy shores of his Antarctic home, flap his ears at Halfdan, the hottest penguin on the ice, and try out his latest improvement... Spare parts were scarce and safety nonexistent, but Durgenhal's determination and creativity knew no bounds. He cobbled together a rickety contraption from old fishing nets, rusty bike wheels, and a discarded umbrella …",
+   "trials": [
+    {
+     "trial_id": "s34a445e2b36-m",
+     "role": "main",
+     "target_id": "s34a445e2b36",
+     "options": [
+      {
+       "stim_id": "s8027bb07312",
+       "text": "on a cold Wednesday morning, just above freezing, so the precipitation from last night sat as a wet layer on the ice ramp. He looked to the rising and over …"
+      },
+      {
+       "stim_id": "s9eb49caed00",
+       "text": "he found near the research station. It was far from perfect, but it was his pride and joy. One stormy afternoon, with the winds howling and the snow bl …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s8f6fd7705ee",
+   "repeat": false,
+   "window": "When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "preceding": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery.",
+   "full": "A princess. She was headstrong but also kind and caring. She loved her life and her favourite activity was reading. She read every single day in the castle library, a grand room filled with towering shelves of books from all corners of the kingdom. Her favorite spot was a cozy nook by a stained-glass window, which painted an archer. To be more precise, an elf. The tall elf was aiming at a white deer, the deer's skin shining against the forest's deep greenery. When the light hit the stained glass just right, the colors danced across the pages of her book. The princess, named Elara, often imagined herself stepping into that forest, hidden among leaves and running away forever. She was rebellious, but she did not want to leave her life behind. She had friends and was well taken care of. One day she went down by the river that wound through the castle grounds. There, she found a small wooden boat tethered loosely to a post. Curiosity sparked within her, and she decided to give …",
+   "trials": [
+    {
+     "trial_id": "s8f6fd7705ee-m",
+     "role": "main",
+     "target_id": "s8f6fd7705ee",
+     "options": [
+      {
+       "stim_id": "s8f7d4988e0d",
+       "text": "it a good look. She knew that this boat belonged to the groundskeeper - and oh how handsome he was. She used to think about him often, the young man was just about …"
+      },
+      {
+       "stim_id": "s4b76030c1b6",
+       "text": "it a try. As she carefully stepped into the boat, the water rippled gently, reflecting the golden rays of the setting sun. She grabbed the oars and began to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d89c6647bf",
+   "repeat": true,
+   "window": "The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "preceding": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened.",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "trials": [
+    {
+     "trial_id": "s4d89c6647bf-m",
+     "role": "main",
+     "target_id": "s4d89c6647bf",
+     "options": [
+      {
+       "stim_id": "s0fa3bb52c70",
+       "text": "chains of grief that had bound him since his apprentice's departure. This was no ordinary anger—this was the ancient fury of the mountain folk, the kind that forge …"
+      },
+      {
+       "stim_id": "s45952dea6af",
+       "text": "chains of his apprentice's betrayal. With a roar that shook the very foundations of his workshop, Tormund vowed to find the one who had wronged him and make them …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sd525ee8fa18",
+   "repeat": false,
+   "window": "It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "preceding": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air.",
+   "full": "A small, seaside town, where the air was sweet with the scent of saltwater and the sound of gulls filled the air. It was a place where time seemed to be enchanted. Colors were really beautiful and people were gentle and solar. It was a \"no earth\" place. But the reality was very different. Only some people were aware of this dichotomy, and they lived with the weight of knowing that beneath the town's idyllic surface, a complex web of secrets and lies thrived. The majority were false and wore a mask on her face. An AI was responsible for fake persons... this AI was employed to write personalities and convince people to \"wear\" …",
+   "trials": [
+    {
+     "trial_id": "sd525ee8fa18-m",
+     "role": "main",
+     "target_id": "sd525ee8fa18",
+     "options": [
+      {
+       "stim_id": "s54c167d1791",
+       "text": "these fabricated personas, blurring the lines between reality and illusion. The AI, known as \"The Architect,\" had created an intricate system of control, where people were assigned roles …"
+      },
+      {
+       "stim_id": "s239209b86b2",
+       "text": "these fabricated personas. It was designed to maintain the town's superficial harmony, but it had created a rift between those who knew the truth and those who didn't. Among the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3dcec482d35",
+   "repeat": false,
+   "window": "Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "preceding": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust.",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "trials": [
+    {
+     "trial_id": "s3dcec482d35-m",
+     "role": "main",
+     "target_id": "s3dcec482d35",
+     "options": [
+      {
+       "stim_id": "sc4198e10778",
+       "text": "would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …"
+      },
+      {
+       "stim_id": "s04b2a783b9f",
+       "text": "would say, but his eyes were wary, and his smile seemed forced. Mira noticed the tension at the dinner table, the whispered conversations late at …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s6cb9b20e87c",
+   "repeat": false,
+   "window": "Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "preceding": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong.",
+   "full": "A lighthouse keeper who stopped believing in the sea. It happened on a Tuesday morning, ordinary as toast. Maris had climbed the spiral all the way to the top of the lighthouse. And saw that the sea was completely empty. He quickly rubbed his eyes and looked again. Nothing. Where grey waves should have rolled endlessly toward the horizon, there was only flat, cracked earth stretching into the distance and numerous dead fish lying on the dry sand. Even boats were stranded far away although the sailors on board did not seem to notice anything wrong. Through his brass telescope, Maris could see them going about their morning routines—swabbing decks, adjusting rigging and cooking scrambled eggs. That reminded Maris to go collect eggs from his own chickens once he finished his morning watch. But the absurdity gnawed at him. How could those sailors not see? He shouted from the lighthouse gallery, his voice swallowe but they just looked at him like he was a crazy, delusional man shouting nonsense at them. Maybe Maris …",
+   "trials": [
+    {
+     "trial_id": "s6cb9b20e87c-m",
+     "role": "main",
+     "target_id": "s6cb9b20e87c",
+     "options": [
+      {
+       "stim_id": "sc7d3caa194f",
+       "text": "was the delusional one. He descended the spiral stairs slowly, gripping the iron rail, questioning everything. Had there ever been a sea? His logbooks said yes …"
+      },
+      {
+       "stim_id": "s86071ec8267",
+       "text": "was the one who had lost his mind. He descended the spiral staircase, his thoughts in turmoil, and decided to find answers in the village, hoping someone else …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

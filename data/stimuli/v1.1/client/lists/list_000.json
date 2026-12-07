@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 0,
+ "repeat_block_ids": [
+  "s800947d3098",
+  "se1a332b3eb5"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s800947d3098",
+   "repeat": true,
+   "window": "It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "preceding": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups.",
+   "full": "One day, two young researchers entered a classroom full of students and asked them to participate in a push-up competition to find out if there is a correlation between how strong people from different studies are. There was a slight twist to this since the participants were also asked to recite the IPA while doing push-ups. The researchers had a hypothesis going into the study. Though the students knew their IPA, the strength of their mental state might not be enough to transfer into raw push-up strength. The math students had to solve complex equations while sweat was dripping from their palms. The students, eager to beat the people from maths, jump from their seats and began their attempt at push-ups. It was easy at first. The two young researchers counted out loud, setting the mood. ONE, TWO... everyone was good until five... the music did not help at all. It was so loud that it was almost impossible to hear if the students recited the IPA correctly or not. The researchers seem to have a thing for Justin Bieber. It was a battle between the reciting of the IPA-chart and \"Baby baby baby, uuuuuh\". The first people dropped after 6-7 pushups, the …",
+   "trials": [
+    {
+     "trial_id": "s800947d3098-m",
+     "role": "main",
+     "target_id": "s800947d3098",
+     "options": [
+      {
+       "stim_id": "s33383c4b1c5",
+       "text": "rest kept at it and gave it their all. At 20 only two students remained. The rest of the students stood around …"
+      },
+      {
+       "stim_id": "s1697b506787",
+       "text": "math students, surprisingly, had their moments of glory. Despite the music and the mental gymnastics, a few of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "saa6fe4aa67f",
+   "repeat": false,
+   "window": "The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "preceding": "Once upon a time, a princess lived in a small town in a far away land.",
+   "full": "Once upon a time, a princess lived in a small town in a far away land. The princess was an only child and therefore was under immense pressure to secure the continuation of the royal family. However, there was one problem. The princess really loved being drunk and going out to dance all night with her best friends. But the kingdom did not like it. They were scared that any potential baby she would birth would have severe impairments from all the drinking she was doing. The princess refused to give …",
+   "trials": [
+    {
+     "trial_id": "saa6fe4aa67f-m",
+     "role": "main",
+     "target_id": "saa6fe4aa67f",
+     "options": [
+      {
+       "stim_id": "sd9756278393",
+       "text": "up drinking but instead practiced safe sex so no baby would be born before she was ready to be a mother. She did not …"
+      },
+      {
+       "stim_id": "s3b6e23af8fc",
+       "text": "up her nights of freedom and adventure. Instead, she decided to disguise herself as a commoner whenever she ventured …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb827c79fa38",
+   "repeat": false,
+   "window": "A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "trials": [
+    {
+     "trial_id": "sb827c79fa38-m",
+     "role": "main",
+     "target_id": "sb827c79fa38",
+     "options": [
+      {
+       "stim_id": "sa87479816a2",
+       "text": "insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the …"
+      },
+      {
+       "stim_id": "sb7537150f4a",
+       "text": "just chuckled and said that the foxes were old friends from a previous adventure, and that they would likely let them pass if they shared some of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s98ea5532bfe",
+   "repeat": false,
+   "window": "Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "preceding": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice.",
+   "full": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice. Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "trials": [
+    {
+     "trial_id": "s98ea5532bfe-m",
+     "role": "main",
+     "target_id": "s98ea5532bfe",
+     "options": [
+      {
+       "stim_id": "s0f55d188061",
+       "text": "Disappointed but not discouraged, she climbed further up, and saw two tiny tits tattling on about some forest gossip. She asked, \"Pretty birds, will you be my …"
+      },
+      {
+       "stim_id": "s5d3ec2dea3f",
+       "text": "The tree suddenly rumbled, a deep vibration that traveled through its ancient bark and into Lila's small hands. \"The owl has been my companion for many seasons …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4433a3b268b",
+   "repeat": false,
+   "window": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship. After trying to identify it for far too long, Maren eventually gave up. She had no reason to care. It was making its way past the lighthouse, as it should. All she needed to do was keep the light turning, keep it burning through until dawn. That was the job. That had always been the job. But as she turned back …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat?",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship. After trying to identify it for far too long, Maren eventually gave up. She had no reason to care. It was making its way past the lighthouse, as it should. All she needed to do was keep the light turning, keep it burning through until dawn. That was the job. That had always been the job. But as she turned back …",
+   "trials": [
+    {
+     "trial_id": "s4433a3b268b-m",
+     "role": "main",
+     "target_id": "s4433a3b268b",
+     "options": [
+      {
+       "stim_id": "s6ecf3043278",
+       "text": "she could not help but wonder if it had gotten taller. Had it changed directions? Was it starting to move straight for the lighthouse? Or worse, the …"
+      },
+      {
+       "stim_id": "s59a5ca30fc7",
+       "text": "to the control panel, a sudden gust of wind rattled the windows, making her jump. The lighthouse groaned in response, a sound she had almost grown …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5a5bce54803",
+   "repeat": false,
+   "window": "They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "preceding": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom.",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …",
+   "trials": [
+    {
+     "trial_id": "s5a5bce54803-m",
+     "role": "main",
+     "target_id": "s5a5bce54803",
+     "options": [
+      {
+       "stim_id": "s26d8f0d6b98",
+       "text": "their unity and to represent the light and hope that were so inherent to the kingdom's community. People admired the two princesses and held …"
+      },
+      {
+       "stim_id": "s3acc04557e6",
+       "text": "their royal lineage, tying them to the legends of their ancestors who once tamed mythical beasts. Their days were filled with the wonders of …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3dcec482d35",
+   "repeat": false,
+   "window": "Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "preceding": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust.",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "trials": [
+    {
+     "trial_id": "s3dcec482d35-m",
+     "role": "main",
+     "target_id": "s3dcec482d35",
+     "options": [
+      {
+       "stim_id": "sc4198e10778",
+       "text": "would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …"
+      },
+      {
+       "stim_id": "sabc9cbe5b3c",
+       "text": "would say, his eyes scanning the crowds with a mixture of suspicion and fear. But Mira noticed that his gaze lingered on their mother's face, as if …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5edfed3473b",
+   "repeat": false,
+   "window": "With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "preceding": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek.",
+   "full": "Once, not far too many years ago, a big accident happened. It happened not just once, not just twice, but seven times in the small town of Willow Creek. Each incident occurred precisely at midnight, leaving the townspeople bewildered and afraid. Whispers of curses and restless spirits echoed through the streets, as the dunkel people swept through the night. The air was heavy and the mist thick. As she walked through the streets, her heart beat a steady rhythm of both fear and curiosity. Isabelle, the town's librarian, had always been drawn to the mysteries of Willow Creek. With a lantern in hand, she ventured deeper in the old part of town. A part she normally was not allowed to go near, but the circumstances made her brave. Shadows danced along the cobbled streets, and the distant echoes of whispers seemed to call her name. Isabelle knew she had to uncover the truth behind these strange occurrences though she did it in spite. Her brother had always treated her as a mindless child. This was the time to prove him wrong. …",
+   "trials": [
+    {
+     "trial_id": "s5edfed3473b-m",
+     "role": "main",
+     "target_id": "s5edfed3473b",
+     "options": [
+      {
+       "stim_id": "sd07c1ff9f3d",
+       "text": "As she pressed on, Isabelle stumbled upon an ancient map, tucked away in a hidden alcove near the abandoned clock tower. The map detailed a network of tunnels beneath the town …"
+      },
+      {
+       "stim_id": "s7df07c61f2c",
+       "text": "Determined, Isabelle pushed aside the memories of her brother's skepticism and focused on the task ahead. She approached the dilapidated library, a place that had been abandoned …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "se1a332b3eb5",
+   "repeat": true,
+   "window": "Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "preceding": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny.",
+   "full": "Silly Billy, the most goofy boy in the town of Philly, located. The land of Chili had been ruled by Willi until this winter when the evil salesman Gohda had conspired against the kind-hearted Willi, using his cunning tricks and deceitful smile to manipulate the townspeople into believing that Willi was no longer fit to rule. Gohda's dark magic consisted of \"The Script\", a permanent smirk (Gohda had an operation) and a coffee-heavy breath that could kill a regular-sized dog or a very irregular-sized cat, which made the townspeople quiver with fear whenever Gohda spoke, his voice dripping with an otherworldly charm that seemed to weave a spell of obedience around... Gosh, just thinking about his last pitch in the Town of Philly! He convinced butcher Jimmy to sell a string of sausages for a penny. Fortunately, Silly Billy was so extremely silly that he accidentally stumbled into the butcher shop, knocking over a display of freshly baked buns, causing a massive bread-ball to roll out into the street, distracting everyone, including Godha, who in his rage shorted mortgages of residents in Philly before increasing all loan interest by a trillion percent, thus creating economic crisis in the once thriving town, where people like Mrs. Whiskers, the owner of the local cat café, and Mr. Jenkins, the town's oldest resident, found themselves without homes within the week. Silly Billy on the other hand was so silly he could not be bothered with mortgages, shorts, interest, loans and that kind. Mrs. Whiskers was funny …",
+   "trials": [
+    {
+     "trial_id": "se1a332b3eb5-m",
+     "role": "main",
+     "target_id": "se1a332b3eb5",
+     "options": [
+      {
+       "stim_id": "sa221aab9298",
+       "text": "and decided to join forces with Silly Billy, using her quick wit and his carefree nature to devise a plan to outsmart Gohda and bring prosperity back to the …"
+      },
+      {
+       "stim_id": "s46b6c16e5c4",
+       "text": "though, always wearing mismatched socks and speaking to her seventeen cats as if they were members of parliament. She approached Silly Billy one afternoon …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s65758ddd659",
+   "repeat": false,
+   "window": "As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "preceding": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives.",
+   "full": "Dana, living her best life and trying to get it right. Right or wrong, had always been at the core of her choices. It probably came from her parents, from a childhood of debates, empathy and understanding. Her parents had instilled in her a strong sense of morality, but also the flexibility to see different perspectives. As she grew older, Dana found herself navigating the landscape of happiness and self-worth. She had so many choices. The world was really at her feet. She could travel, do her master's in Australia and she had met so many interesting people along the way. Each encounter seemed to open new doors, and Dana relished the feeling of endless possibilities. Yet, despite the excitement, a small part of her wondered is this the right step? Do I move away? She wanted it all and that meant a top job, the big love and marriage. She also wanted to be close to her parents and now her mum had just called with …",
+   "trials": [
+    {
+     "trial_id": "s65758ddd659-m",
+     "role": "main",
+     "target_id": "s65758ddd659",
+     "options": [
+      {
+       "stim_id": "sdcabedf53f3",
+       "text": "news that her father wasn't feeling well. The phone call left Dana with a heavy heart and a tangled web of emotions. She paced her small apartment, the city lights flick …"
+      },
+      {
+       "stim_id": "s8338b7d2279",
+       "text": "news that her father's health was declining, and the thought of being thousands of miles away was suddenly unbearable. Dana felt a pang of guilt and uncertainty, her mind …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 13,
+ "repeat_block_ids": [
+  "s4430aa56c50",
+  "s3dcec482d35"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s7a63dbb644c",
+   "repeat": false,
+   "window": "Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "preceding": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight.",
+   "full": "Once upon a time in Hollywood, there were two cats strolling along the pavement. Many stars lined the pavement and one looked down at a particularly cosy spot. The cats loved to chill there every morning in the sun, and every evening in the moonlight. Today was a very nice day, the sun reflected in their little whiskers and the palms above them created shadows that danced along but suddenly everything changed. Another black cat ran towards them. They were unsure if it wanted to play along or if it. The two cats looked at each other, frightened, trying to make out the expression of the black cat. Its tail was raised and it looked ready to fight. The two cats didn't want to fight, they just wanted to be happy and have a cosy time. The …",
+   "trials": [
+    {
+     "trial_id": "s7a63dbb644c-m",
+     "role": "main",
+     "target_id": "s7a63dbb644c",
+     "options": [
+      {
+       "stim_id": "s6438405d025",
+       "text": "two cats however, decided that it was time to abandon their peaceful ways. They pulled out their fish-swords, made out of …"
+      },
+      {
+       "stim_id": "s97cf9fc1be3",
+       "text": "black cat, whose name was Midnight, seemed to sense their fear and uncertainty, and to their surprise, it slowly began to …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4bb2fe6cf41",
+   "repeat": false,
+   "window": "However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "preceding": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to.",
+   "full": "A little kitten named Skittles. Skittles lives with a sweet old lady, but he dreams of exploring the neighborhood. One day, his human forgets to close the cat-door. This was Skittles' big chance! The first step out in the fresh air felt like a rebirth. The world was open, but where to go? Skittles took a big breath and turned the first street corner. He ran down the street without a care in the world, flaunting his freedom the dogs locked behind gates This was wonderful. Skittles had always wanted to go to the store. The old lady always came home with a big bag of cat food. If Skittles could make it to the cornershop, he would be able to eat as much kibble as he wanted to. However, when he came to the store, he was met with big shelves filled with things that was not cat food. What was this!? Skittles had never seen anything like this. The shelves towering over him were filled with vegetables, cleaning products and cheese. This was an unexpected find. Skittles thought the outside world was as catered to cats as his human's home was. Dejected, he left the store. As Skittles was exiting the door, he heard a scream from the owner yelling \"OOOUUUUTT.\" Now Skittles was running as fast as he could. The old lady never yelled at him. He wanted to …",
+   "trials": [
+    {
+     "trial_id": "s4bb2fe6cf41-m",
+     "role": "main",
+     "target_id": "s4bb2fe6cf41",
+     "options": [
+      {
+       "stim_id": "sd8136369768",
+       "text": "go straight back home, but realized that he didn't know what way to go. He tried to use his nose, but the many smells of the city …"
+      },
+      {
+       "stim_id": "sbf307a9aa56",
+       "text": "hide and never come out again. However, as he ran, he noticed the garden next door with tall bushes and a bird feeder. It looked …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sb827c79fa38",
+   "repeat": false,
+   "window": "A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "preceding": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon.",
+   "full": "A mouse who wanted to explore the world; it lived in a quiet, peaceful meadow by the river, and it recently befriended a lobster that had explored the upper parts One day, the lobster asked if the mouse wanted to go to the mountain in the horizon. A little hesitant, but also intrigued, the mouse asked the lobster to give it a day to prepare. The mouse went home and found its hiking boots, and prepared a big meal to take with and share with the lobster. The next day they were on their way, but before they even knew it, they were already facing their first obstacle: a passage that seemed to be guarded by two foxes. The mouse was scared and asked the lobster if they could take an alternate path, but the lobster …",
+   "trials": [
+    {
+     "trial_id": "sb827c79fa38-m",
+     "role": "main",
+     "target_id": "sb827c79fa38",
+     "options": [
+      {
+       "stim_id": "sa87479816a2",
+       "text": "insisted that this was a great opportunity for personal development. The lobster thought out a plan to distract the foxes by essentially using the …"
+      },
+      {
+       "stim_id": "s5c71e6e43b7",
+       "text": "was determined, saying, \"We can't let a little scare stop us, my friend. I have an idea.\" The lobster then suggested they gather some shiny pebbles …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s46b03d41fcd",
+   "repeat": false,
+   "window": "The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "preceding": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea.",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "trials": [
+    {
+     "trial_id": "s46b03d41fcd-m",
+     "role": "main",
+     "target_id": "s46b03d41fcd",
+     "options": [
+      {
+       "stim_id": "s8d884f40090",
+       "text": "to make her plea for an early spring that would stock up the supplies of not only her village but of everyone …"
+      },
+      {
+       "stim_id": "s259feea6394",
+       "text": "to make a wish, not for herself, but for the well-being of all those suffering beyond their village borders …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s98ea5532bfe",
+   "repeat": false,
+   "window": "Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "preceding": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice.",
+   "full": "Two unlikely friends, Lila and Finn. Lila, a young girl with a wild imagination, and Finn, a wise old oak tree that had branches as thick as Lila's father's waist and as many critters living in it as Lila had hairs on her head. At first the wise old oak tree seemed threatening to Lila, but one sunny afternoon, she decided to explore its vast trunk and sprawling branches. As she climbed, she whispered, \"Hello, Mr. Oak, can we talk,\" but all she heard was a faint echo of her own voice. Soon enough she encountered a hole in the tree and inside it was a small owl with all its feathers snow white and eyes as bright as the moon. The owl blinked slowly, looking at Lila with a curious tilt of its head. \"I didn't expect to find a friend so majestic and so extraordinary,\" said Lila, excited about her discovery. But the owl was scared of Lila, for he was a human after all, and it flew away screaming into the deeper parts of the tree. Lila, feeling a pang of regret, gently called out, \"I won't hurt you, I just want to be friends.\" …",
+   "trials": [
+    {
+     "trial_id": "s98ea5532bfe-m",
+     "role": "main",
+     "target_id": "s98ea5532bfe",
+     "options": [
+      {
+       "stim_id": "s0f55d188061",
+       "text": "Disappointed but not discouraged, she climbed further up, and saw two tiny tits tattling on about some forest gossip. She asked, \"Pretty birds, will you be my …"
+      },
+      {
+       "stim_id": "s79ab784f06b",
+       "text": "The owl's frantic flapping slowly subsided, and it peeked out from behind a thick branch, its big round eyes watching Lila cautiously. To her surprise, a …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4430aa56c50",
+   "repeat": true,
+   "window": "She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "preceding": "Once upon a time, there was a girl named Mia.",
+   "full": "Once upon a time, there was a girl named Mia. She loved playing in the woods with her two best friends Laura and Emily, who lived in the same small village surrounded by the dense and mysterious woods that had been the source of countless adventures for the trio. The woods were filled with ancient trees and numerous amounts of different animals, ranging from the smallest of ants to the largest elephant. Mia loved finding new creatures and learning about their habits and habitats, often spending hours observing and taking notes in her worn leather journal, which was filled with sketches and stories of her encounters with the fascinating creatures …",
+   "trials": [
+    {
+     "trial_id": "s4430aa56c50-m",
+     "role": "main",
+     "target_id": "s4430aa56c50",
+     "options": [
+      {
+       "stim_id": "s2d4eda0b372",
+       "text": "but one day she stumbled upon a creature she had never seen before, it was large and it looked her right in the eyes, showing off its razor sharp …"
+      },
+      {
+       "stim_id": "s14bad253659",
+       "text": "that called the woods their home. One particularly foggy morning, the three friends ventured deeper into the forest than they had ever gone before …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3e9330a6f1b",
+   "repeat": false,
+   "window": "At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "preceding": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit.",
+   "full": "A man and a woman, who both enjoyed skiing in the mountain range and enjoying their best life during the winter season. Skiing was for them more than just a hobby; it was a shared passion that represented freedom and adventure. Every year, they eagerly anticipated the first snowfall, signaling the start of their favorite time. Sometimes they took ski-trips to other parts of Austria, not just Tyrol, where they stayed or France, where they visited family as well. Together, they sought out the most challenging slopes and hidden trails, constantly pushing their limits and discovering new breathtaking vistas. Each trip was a fresh adventure, binding them closer with laughter shared One day the woman, Frida, had to buy a new pair of skis, as her old ones were worn out by the countless times she had used them. She wanted a pair that were both sleek and sturdy, capable of keeping up with her adventurous spirit. At the ski shop, she was drawn to a pair with a striking blue pattern that shimmer that lilac color she had loved as a child. However, an even more interesting pair had come up. Pink with black stars and matching lightning green ski poles, they seemed almost electric in their vibrance. Frida felt a spark of excitement looking at them, imagining herself cutting through the snow with renewed energy. She turned to her husband, Hansel, and they both knew it was just right. They drove home with the new pair of skis in their BMW, ready for next time the …",
+   "trials": [
+    {
+     "trial_id": "s3e9330a6f1b-m",
+     "role": "main",
+     "target_id": "s3e9330a6f1b",
+     "options": [
+      {
+       "stim_id": "s2d467eb2605",
+       "text": "mountains called their names. As they journeyed along the winding roads, Hansel commented, \"I can already picture you flying down those slopes.\" Frida smiled, feeling …"
+      },
+      {
+       "stim_id": "sb76518fdc2c",
+       "text": "snowflakes would gently fall on the mountains, signaling their return to the slopes. As they drove, the anticipation was palpable, their conversation filled with plans …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s3dcec482d35",
+   "repeat": true,
+   "window": "Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "preceding": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust.",
+   "full": "A young girl who would grow into a very brave hero. It is also the story of losing your home and finding yourself in the ruins. But most, it's a story about friendship—the kind that survives even when everything else crumbles to dust. Her name was Mira, and she was seven years old when the new king started his rule. Suddenly the streets of the capital were filled with wanted-posters. Poison dripped from the king's tongue and right into the ears of those who listened. \"Traitors walk among us,\" he declared from his gilded balcony. \"The old loyalists plot in shadows. Trust no one Mira's older brother listened carefully. He started to change. He would follow Mira's mother everywhere she went. \"I'm just keeping an eye out for her\" he …",
+   "trials": [
+    {
+     "trial_id": "s3dcec482d35-m",
+     "role": "main",
+     "target_id": "s3dcec482d35",
+     "options": [
+      {
+       "stim_id": "sc4198e10778",
+       "text": "would say, but his eyes had grown cold and watchful in a way that made Mira's stomach twist. Their mother noticed too. She began burning letters in …"
+      },
+      {
+       "stim_id": "s94c553e6e47",
+       "text": "would say, but there was a tension in his voice that Mira had never heard before. Late at night, she heard whispers through the thin walls of their …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s9286329bb6c",
+   "repeat": false,
+   "window": "One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "preceding": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it.",
+   "full": "Two unlikely friends, a fox named Faye and a turtle named Theo, who met in the heart of a vast, enchanted forest. The forest was a very dark and foggy place, where the noises of bugs and crunching leaves could be heard from miles away, yet there was a calming feeling about it. One misty morning, Faye, with her sleek red fur and swift, agile movements, stumbled upon a clearing where Theo, with his slow, deliberate pace and beautiful green color shield could be seen. Theo had a smile on his face despite the fact that it was misty and cold. Faye smiled as she approached him, her curiosity piqued. \"Good morning, little one,\" Faye said softly, her voice warm and friendly. \"Why are you so cheerful on \"such a misty morning?\" Theo looked at her, smiling brightly. \"Why not make the best of something bad? Plus, I have your company.\" Faye blushed at Theo …",
+   "trials": [
+    {
+     "trial_id": "s9286329bb6c-m",
+     "role": "main",
+     "target_id": "s9286329bb6c",
+     "options": [
+      {
+       "stim_id": "sbba92115ef6",
+       "text": "and felt a warmth in her chest she hadn't expected. \"Well, you certainly know how to brighten a day,\" she replied, her eyes twinkling. \"What …"
+      },
+      {
+       "stim_id": "s90fcdedcf49",
+       "text": "'s kind words, feeling a warmth spread through her. \"Well, I'm grateful for your company too,\" she replied with a soft chuckle. \"Do you often …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4d89c6647bf",
+   "repeat": false,
+   "window": "The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "preceding": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened.",
+   "full": "The dwarf slammed his desk as hard as he could. Though the table was sturdy and had served him for many years, the force of his anger split it in two. Papers scattered like autumn leaves, and the inkwell toppled, sending a black river across the floor of his workshop. Tormund Ironbeard stood there. Shaking with anger. \"How could you betray me like this?\" No response. The silence was deafening. Slowly his anger turned to sorrow, and his clenched fists loosened. The empty workshop seemed to echo with ghosts of laughter that once filled it—his apprentice's l silhouette still cast a shadow over the empty chair in the corner but there was no one there. As Tormund came to his senses he took a breath and realized that he was alone. Truly alone for the first time in fifteen years. The shadow, he now saw, was merely a trick of the candlelight playing across the worn leather seat At the sight of this a new rage, stronger than anything Midgaard had ever seen, woke in his chest. He had finally broken free from the …",
+   "trials": [
+    {
+     "trial_id": "s4d89c6647bf-m",
+     "role": "main",
+     "target_id": "s4d89c6647bf",
+     "options": [
+      {
+       "stim_id": "s0fa3bb52c70",
+       "text": "chains of grief that had bound him since his apprentice's departure. This was no ordinary anger—this was the ancient fury of the mountain folk, the kind that forge …"
+      },
+      {
+       "stim_id": "s45952dea6af",
+       "text": "chains of his apprentice's betrayal. With a roar that shook the very foundations of his workshop, Tormund vowed to find the one who had wronged him and make them …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

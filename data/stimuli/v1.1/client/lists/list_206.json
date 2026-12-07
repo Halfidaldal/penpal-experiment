@@ -1,0 +1,274 @@
+{
+ "schema": 2,
+ "stimulus_version": "v1.1",
+ "list_id": 206,
+ "repeat_block_ids": [
+  "s709a9374390",
+  "s475d4306a73"
+ ],
+ "practice": {
+  "block_id": "practice",
+  "window": "The ferry was late again, so Nora sat on her suitcase at the edge of the pier and watched the gulls fight over a paper bag. When the horn finally sounded across the bay, she stood up, brushed the salt off her coat and …",
+  "full": "",
+  "preceding": "",
+  "trials": [
+   {
+    "trial_id": "practice-1",
+    "role": "practice",
+    "target_id": null,
+    "options": [
+     {
+      "stim_id": "practice-coherent",
+      "text": "dragged the suitcase toward the gangway, already rehearsing what she would say to her brother when the boat reached the island …"
+     },
+     {
+      "stim_id": "practice-offtopic",
+      "text": "the quarterly figures showed a modest rise in exports, mostly driven by machinery and a weaker currency …"
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "block_id": "s709a9374390",
+   "repeat": true,
+   "window": "But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "preceding": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life.",
+   "full": "Tax fraud and the consideration of how to use the money well. First, the problem is how to get away with the fraud without being caught. Taxes can be a big resource depletion policy to low-income families, while the rich enjoy tax-free life. But to enjoy a tax-free life, one must also be able to enjoy a thoughtless life. This can of course be hard, as once a famous philosopher said, cogito, ergo sum. Thought to that feller is the core center of existence. Therefore tax fraud will be better for everyone in the society, not only the rich but also the poor, because now the rich can …",
+   "trials": [
+    {
+     "trial_id": "s709a9374390-m",
+     "role": "main",
+     "target_id": "s709a9374390",
+     "options": [
+      {
+       "stim_id": "sf424ae91f05",
+       "text": "kill the poor with the insane amounts of unchecked money that they have and finally begin the final human techno dark age. They will buy …"
+      },
+      {
+       "stim_id": "sd843e809412",
+       "text": "enjoy their wealth more freely, and the poor can benefit from the redistributed funds if such a scheme is carefully and ethically managed …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "see5541a4b3c",
+   "repeat": false,
+   "window": "Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "preceding": "A girl with a dream, many moons ago, a young maiden lived in a tower.",
+   "full": "A girl with a dream, many moons ago, a young maiden lived in a tower. Her dreams were as high as the stars, yet her spirit was broken by the fact that there was no one to love her. She was very lonely and went out to seek someone to keep her company. As she went out the first thing she did was stop by the lily fields, they stretched far and wide, different colours, like a rainbow. They kissed the pink sky in the evening, as the sun went down. She collected the lilies and continued into the forest where she found a little …",
+   "trials": [
+    {
+     "trial_id": "see5541a4b3c-m",
+     "role": "main",
+     "target_id": "see5541a4b3c",
+     "options": [
+      {
+       "stim_id": "sb46cd8c594d",
+       "text": "rabbit, curled nearby the roots of a great oak tree. It looked so sad, she peered closer and found its paw had …"
+      },
+      {
+       "stim_id": "s38a7f63cc95",
+       "text": "clearing. In the center, a gentle brook babbled, its water sparkling under the remaining daylight. Here, she …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s10155603e35",
+   "repeat": false,
+   "window": "He made a stand in the middle of the town square and just started selling potatoes. In the corner of his eye he noticed a shady figure wandering the market stalls with dubious intent. The shady figure got closer and closer and the farmer now saw a big tall man with a long jacket and black boots. The figure was closing in towards Bobby. Alarmed, he grabbed all of his potatoes and started to eat …",
+   "preceding": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with poison. He figured out that he could use this kind of poison for other purposes. For good and for bad. He chose bad. He went then to breed one million billion poison potatoes and loaded them all in his truck. He drove it into town to sell all the potatoes he had.",
+   "full": "How a potato farmer called Bobby became the president of North Korea. It all started on a rainy day where everything was wet and soggy Something weird has happened to his potatoes, and he couldn't quite figure out what. So he took some of his potatoes into the laboratory for analysis. What he discovered would forever change the world. The potato DNA was contaminated with poison. He figured out that he could use this kind of poison for other purposes. For good and for bad. He chose bad. He went then to breed one million billion poison potatoes and loaded them all in his truck. He drove it into town to sell all the potatoes he had. He made a stand in the middle of the town square and just started selling potatoes. In the corner of his eye he noticed a shady figure wandering the market stalls with dubious intent. The shady figure got closer and closer and the farmer now saw a big tall man with a long jacket and black boots. The figure was closing in towards Bobby. Alarmed, he grabbed all of his potatoes and started to eat …",
+   "trials": [
+    {
+     "trial_id": "s10155603e35-m",
+     "role": "main",
+     "target_id": "s10155603e35",
+     "options": [
+      {
+       "stim_id": "s2e602ce4e3c",
+       "text": "all the potatoes. He just kept on eating and eating and eating until he fell to the floor. He then woke up later …"
+      },
+      {
+       "stim_id": "s8a87bcd6f0c",
+       "text": "them, trying to act natural. But the tall man didn't seem interested in the potatoes; instead, he approached Bobby …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s46b03d41fcd",
+   "repeat": false,
+   "window": "The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "preceding": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea.",
+   "full": "A small village nestled deep in the heart of an ancient forest, a place where the trees whispered secrets and the moon shone brighter than anywhere else in the kingdom. This village looked like any other village, but its inhabitants knew its secret. In a clearing near the edge of the forest stood an old, gnarled tree. Legend had it that this tree was the heart of the forest, and it held the power to grant wishes to whoever came to it with an honest plea. The villagers had guarded this secret for generations and only used it in times of dire need. However, as the years passed, a young girl named Elara began to question the true extent of the tree's power and the village's role in keeping it a secret from the rest of the kingdom. The winter had been hard and food scarce, she had heard reports of other villages suffering just as much, if not more. Driven by a mix of curiosity and compassion, Elara decided to visit the old tree under the cover of night …",
+   "trials": [
+    {
+     "trial_id": "s46b03d41fcd-m",
+     "role": "main",
+     "target_id": "s46b03d41fcd",
+     "options": [
+      {
+       "stim_id": "s8d884f40090",
+       "text": "to make her plea for an early spring that would stock up the supplies of not only her village but of everyone …"
+      },
+      {
+       "stim_id": "s002cca2fb7f",
+       "text": "when the moon hung full and luminous above the canopy. She slipped past the sleeping cottages, her breath misting …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s645636e6328",
+   "repeat": false,
+   "window": "Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "preceding": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something.",
+   "full": "In the middle of the night something weird seemed to be going on judging by the sound coming from the neighbor's apartment. It was not possible to pin what made it but it sounded like a mix of whispering, footsteps, and faint scratching, all blending together in a way that sent shivers down the spine. The darkness outside seemed to become denser, the shadows outside appearing as if moving according to some will of their own and no longer just moved by the gentle breeze that usually rustled through the leaves of the trees. The air was heavy with an eerie silence, as if the night itself was holding its breath, waiting for something. Something to determine whether the sounds from the neighbor were no more than the usual moving about, or worse, that something on the other side of that wall was stirring, awakening, or even watching, its presence seeping through the thin barrier that separated the two apartments, making the hairs on the back of the listener's neck Should action be taken, or would everything return to normal if the listener just went back to sleep and forgot what had just transpired, pretending it was all just a product of a restless mind and a vivid imagination. But as the listener lay there, frozen in indecision, the sounds …",
+   "trials": [
+    {
+     "trial_id": "s645636e6328-m",
+     "role": "main",
+     "target_id": "s645636e6328",
+     "options": [
+      {
+       "stim_id": "sa27b6be2623",
+       "text": "seemed to change in character. Just the slightest. Enough to feel it without being able to point out quite what had changed. But something had …"
+      },
+      {
+       "stim_id": "s9a7e59d2fa5",
+       "text": "from the other side of the wall intensified, and the air seemed to hum with a growing tension. It was as if the night itself had chosen sides …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s4433a3b268b",
+   "repeat": false,
+   "window": "No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship. After trying to identify it for far too long, Maren eventually gave up. She had no reason to care. It was making its way past the lighthouse, as it should. All she needed to do was keep the light turning, keep it burning through until dawn. That was the job. That had always been the job. But as she turned back …",
+   "preceding": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat?",
+   "full": "A lighthouse keeper who forgot how to see the dark. Her name was Maren, and she had tended the Corsair Point Light for the past ten years. Her eyes followed the light beam, as it circled around the top of the tower, trying to see what lay beyond the churning black waters. But tonight something was different. The beam caught on something—a flicker of movement where there should be only empty horizon. Maren squinted her eyes, trying to make out the silhouette of what was moving in the distance, each time the light shined on the figure. Was it a fishing boat? No—fishing boats sat low in the water, their shapes familiar and honest. This thing rose tall, impossibly tall, like a mast without a ship. After trying to identify it for far too long, Maren eventually gave up. She had no reason to care. It was making its way past the lighthouse, as it should. All she needed to do was keep the light turning, keep it burning through until dawn. That was the job. That had always been the job. But as she turned back …",
+   "trials": [
+    {
+     "trial_id": "s4433a3b268b-m",
+     "role": "main",
+     "target_id": "s4433a3b268b",
+     "options": [
+      {
+       "stim_id": "s6ecf3043278",
+       "text": "she could not help but wonder if it had gotten taller. Had it changed directions? Was it starting to move straight for the lighthouse? Or worse, the …"
+      },
+      {
+       "stim_id": "s677a553cb7a",
+       "text": "to the machinery, the gears and the oil lamps, a gnawing feeling in her gut grew stronger. Something wasn't right. The lighthouse, usually her constant …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s475d4306a73",
+   "repeat": true,
+   "window": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "preceding": "",
+   "full": "The fairy Michelle is one of the few left who can fly. Her wings were too rare to clip and she was trained to use her wings to assist the human settlements in the scavenging department. Because of this, she is allowed to leave the base where the fairies live and venture out into …",
+   "trials": [
+    {
+     "trial_id": "s475d4306a73-m",
+     "role": "main",
+     "target_id": "s475d4306a73",
+     "options": [
+      {
+       "stim_id": "s68fc05405fc",
+       "text": "the Wastes—those crumbling expanses where towers of glass and steel lean against each other like dying giants. Michelle had learned the routes by heart …"
+      },
+      {
+       "stim_id": "s48df13c42cd",
+       "text": "the ruins of the old world, where crumbling skyscrapers and overgrown streets held secrets and treasures that only the bravest and most skilled scavengers …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s13e13b2ede9",
+   "repeat": false,
+   "window": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "preceding": "",
+   "full": "Two princesses living far far away behind seven seas and seven mountains in their beautiful kingdom. They live in a kingdom of fun and whimsy and magic, where flowers bloom in every color of the rainbow and animals talk and laugh with the princesses. The elder princess, Sophia, had hair as golden as the sun and eyes as blue as the seven seas. The younger princess, Lauren, was the opposite, with thick dark brown hair …",
+   "trials": [
+    {
+     "trial_id": "s13e13b2ede9-m",
+     "role": "main",
+     "target_id": "s13e13b2ede9",
+     "options": [
+      {
+       "stim_id": "sb8075ab1d94",
+       "text": "and eyes that sparkled like the stars on a clear night, but shared the same bright blue hue as her sister's, a trait that was said to be a mark of …"
+      },
+      {
+       "stim_id": "sd2afebde5d7",
+       "text": "and eyes that sparkled like emeralds in the morning light. Though different in appearance, the sisters were inseparable, spending their days exploring …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "s5b660cf4e16",
+   "repeat": false,
+   "window": "It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "preceding": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first.",
+   "full": "A Garmin watch that turned evil and purposely only provided bad instructions to the user, eventually leading to a former fitness person completely abandoning all hope of ever reaching their destination on time. The watch, known as \"Glitch,\" seemed normal at first. It had all the features one would expect: a sleek design vivid colors and advice for every situation. Always cheering and positive about any achievement accomplished by its user Joe the endurance runner. Joe relied on Glitch to guide him through city marathons and weekend trails. Little did he know that something peculiar was happening within its circuits. One day, a virus found its way into the heart of the watch. And for every day, the virus conquered a little more of the Glitch joyful nature, suggesting worse and worse …",
+   "trials": [
+    {
+     "trial_id": "s5b660cf4e16-m",
+     "role": "main",
+     "target_id": "s5b660cf4e16",
+     "options": [
+      {
+       "stim_id": "scd552ce4cd3",
+       "text": "routes. Joe started noticing odd detours, sending him through busy highways or leading him to dead ends. Frustrated yet trusting, he followed Glitch's instructions. During …"
+      },
+      {
+       "stim_id": "sf1eb2d73d30",
+       "text": "routes for Joe to take, slowly turning his usual efficient runs into frustrating and confusing ordeals. At first, Joe thought it was just a minor glitch, but as the …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "sa00a9ed26c0",
+   "repeat": false,
+   "window": "His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "preceding": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter.",
+   "full": "Jeff, a lone wanderer stranded in the middle of snowy mountains, doesn't know how he got there, all he knows is that he needs to figure out what happened and find a way back to civilization. The wind howled through the peaks, sending shivers down his spine. The sun was dipping behind the jagged horizon, painting the mountains behind him in a beautiful yellow color. Knowing the sun is setting, Jeff knows his chance of survival is dwindling each moment the temperature drops. He pulls his thin jacket tighter around him and starts searching for shelter. His breath comes in quick puffs, mingling with the cold air, as he wanders around the mountains endlessly searching for any signs of life. He loops around a few jagged rocks when finally he sees a glimpse of a wooden structure partially buried in the snow. Heart pounding with hope, he pushes through the drifts, willing his tired legs to move faster. As he approaches, he realizes it's an old prehistoric vessel perfectly preserved due to the cold environment. With adrenaline pushing through his veins, he quickly enters the …",
+   "trials": [
+    {
+     "trial_id": "sa00a9ed26c0-m",
+     "role": "main",
+     "target_id": "sa00a9ed26c0",
+     "options": [
+      {
+       "stim_id": "s7df6381aa39",
+       "text": "vessel, marveling at the intricate carvings and ancient design. Inside, he finds remnants of long-forgotten artifacts, covered in a thin layer of frost. The …"
+      },
+      {
+       "stim_id": "s290d483df04",
+       "text": "vessel, grateful for the unexpected shelter. Inside, the air is colder but still a reprieve from the fury of the storm outside. The walls are lined with …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -76,7 +76,7 @@ def _ha_history_before(turns: pd.DataFrame, story: pd.Series, interaction_count:
     return hist
 
 
-SLOTS = (("main", "gen_main"),)
+SLOTS = (("main", "gen_main"), ("sec1", "gen_sec1"), ("sec2", "gen_sec2"))
 
 
 def _request_for(tg: pd.Series, model_key: str, slot: str, turns: pd.DataFrame, story: pd.Series, cfg: Dict) -> Request:
@@ -119,15 +119,18 @@ def _request_for(tg: pd.Series, model_key: str, slot: str, turns: pd.DataFrame, 
 
 
 def build_requests(targets: pd.DataFrame, turns: pd.DataFrame, stories: pd.DataFrame, cfg: Dict) -> List[Request]:
-    """One request per target for the counterfactual generator model (never the original author's model)."""
+    """Build requests across the three non-author generator slots per target."""
     stories = stories.set_index("story_id", drop=False)
     reqs: List[Request] = []
     for _, tg in targets.iterrows():
         story = stories.loc[tg.story_id]
         for slot, col in SLOTS:
-            model_key = str(tg[col])
-            if tg.target_type == "B" and model_key == str(tg.llm_type):
-                raise ValueError(f"{tg.target_id}: slot {slot} uses the original model")
+            val = tg.get(col)
+            if val is None or pd.isna(val):
+                continue
+            model_key = str(val)
+            if tg.target_type in ("B", "A_HA") and model_key == str(tg.llm_type):
+                raise ValueError(f"{tg.target_id}: slot {slot} uses the story's own model ({model_key})")
             reqs.append(_request_for(tg, model_key, slot, turns, story, cfg))
     return reqs
 
@@ -152,14 +155,18 @@ class Caller:
 
     def sample(self, req: Request) -> Dict:
         g = self.cfg["generation"]
+        mcfg = self.cfg["models"][req.gen_llm_type]
         client = self.clients[req.gen_llm_type]
+        max_tok = mcfg.get("max_tokens", g["max_tokens"])
         if req.transport == "openai_conversation":
             items = [{"type": "message", "role": m["role"], "content": m["content"]} for m in req.history]
             conv = client.conversations.create(metadata={"topic": "reception-resample"}, items=items)
+            extra = {"reasoning": {"effort": mcfg["reasoning_effort"]}} if mcfg.get("reasoning_effort") else {}
             try:
                 r = client.responses.create(
                     model=req.model_name, conversation=conv.id, instructions=req.system_prompt,
-                    input=req.user_input, temperature=g["temperature"], max_output_tokens=g["max_tokens"],
+                    input=req.user_input, temperature=g["temperature"], max_output_tokens=max_tok,
+                    **extra,
                 )
             finally:
                 try:
@@ -170,9 +177,11 @@ class Caller:
             finish = r.status if r.status != "incomplete" else f"incomplete:{getattr(r.incomplete_details, 'reason', '')}"
             resolved = r.model
         else:
+            extra = {"extra_body": mcfg["extra_body"]} if mcfg.get("extra_body") else {}
             r = client.chat.completions.create(
                 model=req.model_name, messages=req.messages,
-                temperature=g["temperature"], max_tokens=g["max_tokens"],
+                temperature=g["temperature"], max_tokens=max_tok,
+                **extra,
             )
             raw = (r.choices[0].message.content or "") if r.choices else ""
             finish = r.choices[0].finish_reason if r.choices else None
@@ -256,13 +265,15 @@ def status(requests: List[Request], cfg: Dict, out_path: Path) -> Dict[str, obje
             "by_model": {m: f"{d}/{t}" for m, (d, t) in sorted(by_model.items())}}
 
 
-def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = False) -> Dict[str, int]:
+def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = False, workers: int = 8) -> Dict[str, int]:
     """
     Draw the planned samples, appending each one to out_path as soon as it
     arrives, so an interrupted run loses at most the sample in flight.
     Re-running resumes: completed samples are skipped, failed ones retried.
     mock=True fabricates text (pipeline tests only).
     """
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    import threading
     from tqdm import tqdm
 
     requests = list(requests)
@@ -286,18 +297,20 @@ def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = Fal
     if stats["skipped_no_key"]:
         print(f"  skipping {stats['skipped_no_key']} samples whose model has no API key in .env")
 
-    rng = random.Random(0)
+    if mock:
+        workers = 1
+    lock = threading.Lock()
     bar = tqdm(total=total, initial=stats["skipped_done"], unit="sample", dynamic_ncols=True, smoothing=0.05)
     try:
         with open(out_path, "a") as f:
-            for req, i in todo:
-                bar.set_postfix_str(f"{req.model_id} {req.target_id} errors={stats['errors']}", refresh=False)
+            def work(item):
+                req, i = item
                 rec = {"target_id": req.target_id, "sample_idx": i, "model_id": req.model_id, "slot": req.slot,
                        "transport": req.transport, "payload_hash": req.payload_hash(),
                        "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "mock": mock}
                 try:
                     if mock:
-                        # Length-realistic nonsense, only for exercising later steps.
+                        rng = random.Random(hash((req.target_id, req.model_id, i)))
                         filler = ("the night slowly turned toward morning while she listened to distant sea and "
                                   "wondered what came next as rain tapped against old window glass he smiled "
                                   "quietly before walking down narrow street lights flickered somewhere dog "
@@ -308,29 +321,55 @@ def run(requests: Iterable[Request], cfg: Dict, out_path: Path, mock: bool = Fal
                                     **live.live_postprocess(raw, req.user_input)})
                     else:
                         rec.update(_with_retry(lambda: caller.sample(req), cfg["generation"]["max_retries"]))
-                    stats["written"] += 1
+                    ok = True
                 except Exception as e:  # noqa: BLE001
                     rec["error"] = f"{type(e).__name__}: {str(e)[:300]}"
-                    stats["errors"] += 1
-                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-                f.flush()
-                os.fsync(f.fileno())
-                bar.update(1)
+                    ok = False
+                with lock:
+                    if ok:
+                        stats["written"] += 1
+                    else:
+                        stats["errors"] += 1
+                    f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                    f.flush()
+                    bar.set_postfix_str(f"{req.model_id} {req.target_id} errors={stats['errors']}", refresh=False)
+                    bar.update(1)
+
+            with ThreadPoolExecutor(max_workers=workers) as ex:
+                futs = [ex.submit(work, item) for item in todo]
+                for fut in as_completed(futs):
+                    fut.result()
     finally:
         bar.close()
     return stats
 
 
-def import_reusable(old_path: Path, requests: List[Request], out_path: Path) -> int:
+def import_reusable(old_path: Path, requests: List[Request], out_path: Path, cfg: Optional[Dict] = None) -> int:
     """
-    Copy earlier samples into the new checkpoint when the request is byte-for-byte
-    the same (same target, model and payload hash), so they need not be paid
-    for again. Used for Type A, whose v1 model is kept as the main slot.
+    Copy earlier samples into the new checkpoint when the request payload is
+    byte-for-byte identical (same model_id and payload_hash), even if target_id
+    changed across versions. Assigns target_id, slot and sequential sample_idx
+    up to the planned sample count per request.
     """
     if not old_path.exists():
         return 0
-    want = {(r.target_id, r.model_id, r.payload_hash()): r.slot for r in requests}
+    by_type = (cfg or {}).get("generation", {}).get("n_samples_by_type", {})
+    default_n = (cfg or {}).get("generation", {}).get("n_samples", 4)
+    want: Dict[ tuple, Request] = {(r.model_id, r.payload_hash()): r for r in requests}
+    max_for: Dict[tuple, int] = {
+        (r.target_id, r.model_id): by_type.get(r.target_type, default_n) for r in requests
+    }
     have = done_keys(out_path)
+    seen_raw: set = set()
+    if out_path.exists():
+        for line in open(out_path):
+            try:
+                rec = json.loads(line)
+                if not rec.get("error"):
+                    seen_raw.add((rec["target_id"], rec["model_id"], rec.get("raw_text", "")))
+            except json.JSONDecodeError:
+                continue
+
     n = 0
     with open(out_path, "a") as f:
         for line in open(old_path):
@@ -338,11 +377,26 @@ def import_reusable(old_path: Path, requests: List[Request], out_path: Path) -> 
                 rec = json.loads(line)
             except json.JSONDecodeError:
                 continue
-            key = (rec["target_id"], rec["model_id"], rec.get("payload_hash"))
-            if rec.get("error") or key not in want or (rec["target_id"], rec["model_id"], rec["sample_idx"]) in have:
+            if rec.get("error"):
                 continue
-            rec["slot"] = want[key]
-            rec["reused_from"] = old_path.name
+            key = (rec.get("model_id"), rec.get("payload_hash"))
+            if key not in want:
+                continue
+            req = want[key]
+            pair = (req.target_id, req.model_id)
+            raw_key = (req.target_id, req.model_id, rec.get("raw_text", ""))
+            if raw_key in seen_raw:
+                continue
+            limit = max_for[pair]
+            next_idx = next((i for i in range(limit) if (req.target_id, req.model_id, i) not in have), None)
+            if next_idx is None:
+                continue
+            rec["target_id"] = req.target_id
+            rec["slot"] = req.slot
+            rec["sample_idx"] = next_idx
+            rec["reused_from"] = str(old_path.name)
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            have.add((req.target_id, req.model_id, next_idx))
+            seen_raw.add(raw_key)
             n += 1
     return n

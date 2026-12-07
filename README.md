@@ -20,6 +20,7 @@ The app side lives in Co-narratives (`human-ai/src/reception/` and
 | `05_optionsets.py` | A6, A7 | `optionsets.parquet`, `stims.parquet` |
 | `06_lists_freeze.py` | A8, A9 | `data/stimuli/<v>/{client,analysis}` |
 | `07_publish.py` | A9 | copies `client/` to both apps' `public/reception/<v>/` |
+| `11_system1_judges.py --mode dry-run\|mock\|run --items frozen\|pool\|both` | D (model side) | `data/judges/<v>/<tag>_<context>/`: a System-One choice model ([Kev](https://github.com/jaredpalmer/kev) locally, or hosted Jev) on every binary trial in both option orders; `pool` adds the real turn vs every other usable sample of the target; simulated `judge_<tag>_<run>` trials in the C2 schema |
 
 ```bash
 python -m pytest tests          # includes a parity test against the app's TypeScript echo removal
@@ -56,3 +57,4 @@ API keys go in `.env` (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `HF_API_KEY`,
   headings/"#").
 
 Never edit a frozen `data/stimuli/<v>/`; publish fixes as a new version.
+# penpal-reception

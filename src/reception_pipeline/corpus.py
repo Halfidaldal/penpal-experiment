@@ -22,6 +22,10 @@ import pandas as pd
 from .live import BASELINE_TEXT
 
 OPENAI_CONV = re.compile(r"^conv_[0-9a-f]{40,}$")
+PROVIDER_ERROR_RE = re.compile(
+    r"Network error while generating a response|adapter:\s*no text returned from provider",
+    re.I,
+)
 
 
 def _strip_baseline(text: str) -> str:
@@ -77,6 +81,11 @@ def build_ha(cfg: Dict, emnlp: Path, raw: Path) -> Tuple[pd.DataFrame, pd.DataFr
             reasons.append("text_qc_flagged")
         if g.user.isna().all():
             reasons.append("no_firestore_rows")
+        if (
+            g.ai.dropna().astype(str).str.contains(PROVIDER_ERROR_RE).any()
+            or g.user.dropna().astype(str).str.contains(PROVIDER_ERROR_RE).any()
+        ):
+            reasons.append("provider_error_turn")
 
         idx = 0
         for _, r in g.iterrows():

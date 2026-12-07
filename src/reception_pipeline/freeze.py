@@ -46,10 +46,11 @@ def freeze(out: Path, cfg: Dict, client_lists: List[Dict], list_specs: List[Dict
 
     client_files = sorted(p for p in (out / "client").rglob("*.json"))
     client_manifest = {
-        "schema": 1,
+        "schema": 2,
         "stimulus_version": version,
         "n_lists": len(client_lists),
         "blocks_per_list": cfg["lists"]["blocks_per_list"],
+        "repeats_per_list": cfg["lists"].get("repeats_per_list", 0),
         "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "files": {str(p.relative_to(out / "client")): sha256_file(p) for p in client_files},
     }
@@ -60,6 +61,7 @@ def freeze(out: Path, cfg: Dict, client_lists: List[Dict], list_specs: List[Dict
         "seeds": {"targets": cfg["targets"]["seed"], "optionsets": cfg["optionsets"]["seed"],
                   "lists": cfg["lists"]["seed"]},
         "length_caliper": cfg["optionsets"]["length_caliper"],
+        "max_trim_share": cfg["optionsets"].get("max_trim_share"),
         "max_pair_cosine": cfg["optionsets"]["max_pair_cosine"],
         "generation": cfg["generation"],
         "models": cfg["models"],

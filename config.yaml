@@ -2,17 +2,17 @@
 # Every step reads this file; scripts/ are thin drivers, logic lives in src/.
 # Everything is seeded. Nothing in data/stimuli/<version>/ is edited by hand.
 
-version: v1
+version: v1.3
 
 paths:
   emnlp_data: ../penpal-emnlp/data          # EMNLP filtered interim CSVs (eligibility, spell-corrected text)
   firestore_raw: data/raw/firestore         # step 01 output (raw text exactly as the model saw it)
   interim: data/interim
   stimuli: data/stimuli                     # data/stimuli/<version>/{client,analysis,private}
-  app_targets:                              # step 09 copies client/ to <app>/public/reception/<version>/
-    - ../PENPAL_experiment/humanhuman/human-ai      # Co-narratives checkout (monorepo)
-    - ../PENPAL_experiment/humanhuman/human-human
-    - ../PENPAL_experiment/humanhuman/reception-standalone
+  app_targets:                              # step 07 copies client/ to <app>/public/reception/<version>/
+    - ../penpal-experiment/humanhuman/human-ai
+    - ../penpal-experiment/humanhuman/human-human
+    - ../penpal-experiment/reception-standalone
 
 firestore:
   project: the-never-ending-story-a7b5f
@@ -36,86 +36,99 @@ corpus:
   drop_llm_type_conversation_mismatch: true
   baseline_text: "This is the story of"
 
-# llm_type -> the model and transport the live HA app actually used.
-# Source: Cloud Run audit log (DeleteService of never-ending-story, 2026-05-26)
-# plus server/config/models.ts on Co-narratives main.
+# llm_type -> generator models for v1.3 (contemporary 2026 lineup, reasoning=none).
+# Round-1 HA stories (Oct 2025-Mar 2026) used gpt-4o / claude-sonnet-4-5-20250929 /
+# Llama-3.3-70B-Instruct / Qwen2.5-72B-Instruct; Type B keeps the real round-1 turn
+# paired against fresh v1.3 samples from the other three slots.
 models:
   "1":
-    id: gpt-4o
-    # Live: models.ts read MODEL1_MODEL_NAME (unset) -> default 'gpt-4o'.
-    # The alias's snapshot in Oct 2025-Mar 2026 is unrecorded; every sample
-    # records the snapshot the API reports (response.model).
-    model_name: gpt-4o
+    id: gpt-5.5
+    model_name: gpt-5.5
     provider: openai
     transport: openai_conversation          # threaded Responses API, seeded history
+    reasoning_effort: none
     env_key: OPENAI_API_KEY
+    live_differs: "round-1 HA slot 1 used gpt-4o"
   "2":
-    id: claude-sonnet-4-5-20250929
-    model_name: claude-sonnet-4-5-20250929
+    id: claude-sonnet-5-5
+    model_name: claude-sonnet-5-5
     provider: openai_compat
     base_url: https://api.anthropic.com/v1/  # same as live MODEL2_BASE_URL
     transport: chat_compat
+    max_tokens: 55                           # offsets between_tools overhead (~162 chars, matching other slots)
+    extra_body:
+      thinking:
+        type: between_tools                  # disables pre-response thinking on sonnet-5-5
     env_key: ANTHROPIC_API_KEY
+    live_differs: "round-1 HA slot 2 used claude-sonnet-4-5-20250929 (retired 2026-11-30)"
   "3":
-    id: llama-3.3-70b
-    model_name: meta-llama/Llama-3.3-70B-Instruct
+    id: llama-4-maverick
+    model_name: meta-llama/Llama-4-Maverick-17B-128E-Instruct
     provider: openai_compat
     base_url: https://router.huggingface.co/v1
     transport: chat_compat
     env_key: HF_API_KEY
+    live_differs: "round-1 HA slot 3 used meta-llama/Llama-3.3-70B-Instruct"
   "4":
-    id: qwen-2.5-72b
-    # Live: HF router, Qwen/Qwen2.5-72B-Instruct. HF no longer serves it;
-    # OpenRouter, as in the cross-model simulation. Transport difference logged.
-    model_name: qwen/qwen-2.5-72b-instruct
+    id: qwen4-max
+    model_name: qwen/qwen4-max
     provider: openai_compat
     base_url: https://openrouter.ai/api/v1
     transport: chat_compat
+    extra_body:
+      reasoning:
+        effort: none
     env_key: OPENROUTER_API_KEY
-    live_differs: "live used HF router Qwen/Qwen2.5-72B-Instruct"
+    live_differs: "round-1 HA slot 4 used HF router Qwen/Qwen2.5-72B-Instruct"
 
 # ---------------------------------------------------------------------------
 # A2/A3: targets and what readers see
 # ---------------------------------------------------------------------------
 targets:
   seed: 20261003
-  turn_min: 7          # 1-based index across both authors (20 turns per story)
-  turn_max: 14
+  turn_min: 4          # 1-based index across both authors (20 turns per story); 4-5 => 3-4 context turns
+  turn_max: 5
   max_per_story: 2
-  n_type_a_hh: 60
-  n_type_a_ha: 60
-  n_type_b: 60         # stratified over the four HA models
-  window_turns: 3      # turns shown before the target, joined as plain prose
-  # Type A counterfactual model per target, balanced over these llm_type keys.
-  # DECISION PENDING: "1" here means gpt-4o (what HA participants wrote with).
-  # Swap in a gpt-4.1 entry if Type A should match the AA condition instead.
+  n_type_a_hh: 40
+  n_type_a_ha: 40      # stratified over the four HA models' stories (10 each)
+  n_type_b: 40         # stratified over the four HA models (10 each)
+  window_turns: 4      # >= turn_max - 1 so full story from turn 1 is always shown (no expand toggle)
   type_a_models: ["1", "2", "3", "4"]
-  # 24 Curated targets (6 A_HH, 6 A_HA, 12 B) mapped to their counterfactual generator model
-  curated_targets:
-    T000: "1"
-    T007: "2"
-    T008: "1"
-    T009: "3"
-    T017: "4"
-    T019: "2"
-    T066: "3"
-    T069: "4"
-    T095: "1"
-    T097: "2"
-    T104: "3"
-    T119: "4"
-    T121: "1"
-    T122: "1"
-    T128: "2"
-    T131: "3"
-    T138: "1"
-    T144: "4"
-    T146: "2"
-    T151: "3"
-    T156: "4"
-    T160: "2"
-    T168: "3"
-    T171: "4"
+  max_replacement_chars: 165  # cap replacement turns so 35-token samples comfortably reach +/-5% of real_len
+  # Per A5: targets with < 4 usable alternatives after +/-5% length trimming are replaced from their stratum.
+  exclude_turns:
+    - ["conv_3b65e0a1-1bf7-4f16-825f-63867d60f8d3", 9]                # T010 (A_HA): 1 usable (< 4)
+    - ["conv_47df141a-738b-422a-8ad6-f222255c695e", 5]                # T013 (A_HA): 3 usable (< 4)
+    - ["conv_691f696d0b348190810494e2c5d82fee08324043d78ba0f7", 9]    # T029 (A_HA): 3 usable (< 4)
+    - ["conv_69b581c4f16c81978ea543ce298c8c600546e04309837be3", 5]    # T030 (A_HA): 1 usable (< 4)
+    - ["conv_829c6d96-30f0-495e-9684-ca934b06e90a", 4]                # T034 (A_HA): 3 usable (< 4)
+    - ["188SQKM20FYzYRFIJ08U", 4]                                     # T040 (A_HH): 1 usable (< 4)
+    - ["9MYVXy4Nms9gfR1DI7NA", 10]                                    # T046 (A_HH): 0 usable (< 4)
+    - ["D8kJXS3suDI2tltssVgN", 8]                                     # T048 (A_HH): 0 usable (< 4)
+    - ["FTAeksA8Y0QOBPW6kxWX", 6]                                     # T050 (A_HH): 1 usable (< 4)
+    - ["JYZ6dAbVtTCZL8fZXM8s", 7]                                     # T053 (A_HH): 1 usable (< 4)
+    - ["fIf2ccAs4ZpVTP7BBoxp", 9]                                     # T069 (A_HH): 0 usable (< 4)
+    - ["conv_41180468-5036-4f69-af66-b7465bcb7316", 8]                # T086 (B): 3 usable (< 4)
+    - ["conv_5b956e03-a900-47aa-88a9-54cb6be40071", 6]                # T090 (B): 0 usable (< 4)
+    - ["conv_69120b0be9a881908567c1dfa912a6d90a309a13d5ea8eef", 4]    # T093 (B): 0 usable (< 4)
+    - ["conv_691249fd97308197b06e97ca5d649f45080645ae33d1bf00", 7]    # T094 (B): 3 usable (< 4)
+    - ["conv_69160b265818819398e86c4bd8abc0080d0aba9e942fed0d", 5]    # T095 (B): 2 usable (< 4)
+    - ["conv_6981ccf5d5f4819394bcd7bad4d79b14001ace58e9b20b81", 8]    # T102 (B): 3 usable (< 4)
+    - ["conv_8ab6fccf-2cc1-40bb-8378-5b469fb220eb", 5]                # T108 (B): 3 usable (< 4)
+    - ["conv_da1c7ee9-2479-4f47-94bc-db9161a6e88c", 8]                # T116 (B): 1 usable (< 4)
+    - ["conv_e335739c-0072-4945-8fe4-457a04c0997b", 10]               # T117 (B): 3 usable (< 4)
+    # v1.3 caliper replacements (turn_index 4-5):
+    - ["conv_3c5b888e-d991-4bce-adad-5584923b75b5", 5]                # v1.3 T013 (A_HA): 0 usable (< 4)
+    - ["conv_6be7ed36-4c3e-4746-920a-dac8f9012262", 5]                # v1.3 T031 (A_HA): 0 usable (< 4)
+    - ["7wPRj5Wbc26nlx60LUT5", 5]                                     # v1.3 T044 (A_HH): 0 usable (< 4)
+    - ["BocRhyGX0eWpgbUSkjWF", 5]                                     # v1.3 T046 (A_HH): 1 usable (< 4)
+    - ["D8kJXS3suDI2tltssVgN", 4]                                     # v1.3 T047 (A_HH): 3 usable (< 4)
+    - ["cUrf0q4FWuzVfOPnH1a7", 4]                                     # v1.3 T068 (A_HH): 2 usable (< 4)
+    - ["xmFgQW5bh6PcMW6uXdYJ", 5]                                     # v1.3 T079 (A_HH): 2 usable (< 4)
+    - ["conv_61dd4f08-b460-4c98-8368-fb09762cbe5e", 5]                # v1.3 T096 (B): 1 usable (< 4)
+    - ["conv_691b61ab394c819483ac4af28c7f29d00b3e16b70554a02a", 4]    # v1.3 T101 (B): 3 usable (< 4)
+    - ["conv_7e08bac1-7465-447d-a732-40dad23fa383", 4]                # v1.3 T110 (B): 0 usable (< 4)
+    - ["conv_8fd2ac26-a13c-4e85-b8ac-5f13e246b640", 4]                # v1.3 T112 (B): 3 usable (< 4)
 
 # ---------------------------------------------------------------------------
 # Spelling/grammar correction of human turns (display text; script 02b)
@@ -133,16 +146,10 @@ grammar_fix:
 # A4: resampling
 # ---------------------------------------------------------------------------
 generation:
-  n_samples: 15
-  # Human turns are shorter than typical AI output (normalised ~138 vs ~170
-  # chars), so at 15 samples only ~half of Type A targets would keep >= 5
-  # samples inside the fixed +/-15% caliper (estimate from real HA AI turn
-  # lengths, 2026-10-03). Drawing more samples keeps the caliper unchanged.
-  # Per target and generator model (three models per target, never the
-  # original's). The caliper keeps ~35% of samples for human targets and ~66%
-  # for AI targets, so P(>= 1 usable per model) ~ 0.99 at these counts.
-  # Type A main-slot samples are reused from the first generation run.
-  n_samples_by_type: {A_HH: 10, A_HA: 10, B: 8}
+  n_samples: 4
+  # 4 samples per generator model per target across the 3 non-author models
+  # (12 samples per target before QC).
+  n_samples_by_type: {A_HH: 4, A_HA: 4, B: 4}
   temperature: 1.0
   max_tokens: 35
   char_limit: 12000    # trimMessagesToCharLimit in server/utils/messages.ts
@@ -156,9 +163,14 @@ generation:
 qc:  # meta-language patterns are fixed in normalize.py
   refusal_patterns: ["I can't", "I cannot", "I'm sorry", "As an AI", "I won't"]
 
+seam_qc:
+  model: gemini-3.1-flash-lite
+  env_key: GEMINI_API_KEY
+  workers: 8
+
 
 # ---------------------------------------------------------------------------
-# A5/A6: normalisation and option sets
+# A5/A6: normalisation, length trimming and option sets
 # ---------------------------------------------------------------------------
 normalize:
   wordlist_lang: en
@@ -166,13 +178,14 @@ normalize:
 
 optionsets:
   seed: 7
-  length_caliper: 0.32          # caliper allowing all 24 curated targets to match
+  length_caliper: 0.05          # trim alternatives at word boundaries to within +/-5% of real turn's normalised length
+  max_trim_share: 0.40          # drop if trimming removes > 40% of words
+  min_usable_alternatives: 4    # replace target from stratum if < 4 usable alternatives survive
   max_pair_cosine: 0.90
   embedding_model: Kingsoft-LLM/QZhou-Embedding   # as in penpal-emnlp; fallback below
   embedding_fallback: sentence-transformers/all-mpnet-base-v2
-  # One sample per generator slot: main (binary main trial)
   n_main_samples: 1
-  decoy_position_window: 2      # decoy turn index within +/- this of the target's
+  decoy_position_window: 2
   decoy_length_caliper: 0.15
 
 # ---------------------------------------------------------------------------
@@ -182,9 +195,10 @@ lists:
   seed: 11
   n_lists: 240
   blocks_per_list: 10
-  type_a_hh_per_list: 3
-  type_a_ha_per_list: 3
-  type_b_per_list: 4
-  size2_per_list: 10            # binary only (Luce / set-size manipulation dropped)
+  repeats_per_list: 2           # 1 A_HH and 1 A_HA repeated as blocks 11-12 with sides swapped
+  type_a_hh_per_list: 4
+  type_a_ha_per_list: 4
+  type_b_per_list: 2
+  size2_per_list: 10            # binary only
   decoy_blocks_per_list: 0      # single binary choice per passage (no decoys)
   max_restarts: 500

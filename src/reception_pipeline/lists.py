@@ -106,24 +106,70 @@ def build_lists(sets_df: pd.DataFrame, cfg: Dict, target_codes: Dict[str, str]) 
     else:
         raise RuntimeError("could not satisfy list constraints; relax them or add targets")
 
-    # Decoy blocks: balance decoy use across targets that have a decoy.
+    # Decoy blocks, alternative pool rotation, and repeat block designation.
     decoy_uses: Counter = Counter()
+    alt_occ: Counter = Counter()
+    repeat_uses: Counter = Counter()
+    ttype_by_id = dict(zip(sets_df.target_id, sets_df.target_type))
+    pool_samples: Dict[str, List[str]] = {}
+    if "main_samples" in sets_df.columns:
+        for _, row in sets_df.iterrows():
+            ms = row.main_samples
+            pool_samples[row.target_id] = list(ms) if ms is not None else []
+
     out = []
     for i, blocks in enumerate(lists):
-        eligible = [tid for tid, _ in blocks if has_decoy[tid]]
+        eligible = [tid for tid, _ in blocks if has_decoy.get(tid, False)]
         rng.shuffle(eligible)
         eligible.sort(key=lambda tid: decoy_uses[tid])
         decoy_set = set(eligible[: l["decoy_blocks_per_list"]])
         for tid in decoy_set:
             decoy_uses[tid] += 1
-        out.append({"list_id": i, "blocks": [{"target_id": tid, "set_size": size, "decoy": tid in decoy_set}
-                                             for tid, size in blocks]})
+
+        # Designate 2 repeat targets per list (v1.3): 1 A_HH and 1 A_HA (both from Type A)
+        a_hh_cands = [tid for tid, _ in blocks if ttype_by_id[tid] == "A_HH"]
+        a_ha_cands = [tid for tid, _ in blocks if ttype_by_id[tid] == "A_HA"]
+        rng.shuffle(a_hh_cands)
+        rng.shuffle(a_ha_cands)
+        a_hh_cands.sort(key=lambda tid: repeat_uses[tid])
+        a_ha_cands.sort(key=lambda tid: repeat_uses[tid])
+        repeat_tids: List[str] = []
+        if l.get("repeats_per_list", 2) >= 2 and a_hh_cands and a_ha_cands:
+            repeat_tids = [a_hh_cands[0], a_ha_cands[0]]
+            for rtid in repeat_tids:
+                repeat_uses[rtid] += 1
+        repeat_set = set(repeat_tids)
+
+        block_specs = []
+        for tid, size in blocks:
+            samples_for_t = pool_samples.get(tid, [])
+            alt_id = samples_for_t[alt_occ[tid] % len(samples_for_t)] if samples_for_t else None
+            alt_occ[tid] += 1
+            bspec = {
+                "target_id": tid,
+                "set_size": size,
+                "decoy": tid in decoy_set,
+                "repeat": tid in repeat_set,
+            }
+            if alt_id is not None:
+                bspec["alt_stim_id"] = alt_id
+            block_specs.append(bspec)
+
+        out.append({
+            "list_id": i,
+            "blocks": block_specs,
+            "repeat_target_ids": repeat_tids,
+            "repeat_block_ids": [target_codes[rtid] for rtid in repeat_tids],
+        })
 
     views = Counter(b["target_id"] for L in out for b in L["blocks"])
     size2 = Counter(b["target_id"] for L in out for b in L["blocks"] if b["set_size"] == 2)
+    alt_counts = Counter(b.get("alt_stim_id") for L in out for b in L["blocks"] if b.get("alt_stim_id"))
     report = {
         "restarts_used": restart,
         "views_per_target": {t: dict(Counter(views[x] for x in pools[t])) for t in TYPES},
+        "repeats_per_target": {t: dict(Counter(repeat_uses[x] for x in pools[t])) for t in TYPES},
+        "unique_pairs_used": len(alt_counts),
         "max_size_imbalance": max(abs(2 * size2[x] - views[x]) for x in views),
         "decoy_uses_per_target": dict(Counter(decoy_uses[x] for x in views)),
         "lists_with_repeated_story": sum(
@@ -144,10 +190,21 @@ def client_list(list_spec: Dict, sets_df: pd.DataFrame, targets: pd.DataFrame, s
         s = sets_by.loc[b["target_id"]]
         tg = tg_by.loc[b["target_id"]]
         code = target_codes[b["target_id"]]
-        main_ids = [s.real_stim] + list(s.main_samples[: (1 if b["set_size"] == 2 else 3)])
+        if b["set_size"] == 2 and b.get("alt_stim_id"):
+            main_ids = [s.real_stim, b["alt_stim_id"]]
+        else:
+            main_ids = [s.real_stim] + list(s.main_samples[: (1 if b["set_size"] == 2 else 3)])
         trials = [{"trial_id": f"{code}-m", "role": "main", "target_id": code,
                    "options": [{"stim_id": x, "text": text[x]} for x in main_ids]}]
-        blocks.append({"block_id": code, "window": tg.window_text + " …",
+        blocks.append({"block_id": code, "repeat": bool(b.get("repeat", False)),
+                       "window": tg.window_text + " …",
+                       "preceding": str(tg.get("preceding_text") or ""),
                        "full": tg.full_prefix_text + " …", "trials": trials})
-    return {"schema": 1, "stimulus_version": version, "list_id": list_spec["list_id"],
-            "practice": practice, "blocks": blocks}
+    return {
+        "schema": 2,
+        "stimulus_version": version,
+        "list_id": list_spec["list_id"],
+        "repeat_block_ids": list_spec.get("repeat_block_ids", []),
+        "practice": practice,
+        "blocks": blocks,
+    }
