@@ -1,0 +1,54 @@
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 1/707 [00:00<01:59,  5.90it/s]Loading weights:   2%|▏         | 15/707 [00:00<00:11, 61.99it/s]Loading weights:   4%|▎         | 26/707 [00:00<00:09, 72.80it/s]Loading weights:   6%|▌         | 42/707 [00:00<00:06, 100.78it/s]Loading weights:   8%|▊         | 58/707 [00:00<00:06, 103.38it/s]Loading weights:  10%|▉         | 70/707 [00:00<00:06, 98.25it/s] Loading weights:  12%|█▏        | 82/707 [00:00<00:06, 104.00it/s]Loading weights:  13%|█▎        | 93/707 [00:01<00:05, 104.68it/s]Loading weights:  16%|█▌        | 111/707 [00:01<00:04, 125.36it/s]Loading weights:  18%|█▊        | 124/707 [00:01<00:04, 121.46it/s]Loading weights:  19%|█▉        | 137/707 [00:01<00:05, 106.83it/s]Loading weights:  21%|██        | 149/707 [00:01<00:05, 110.01it/s]Loading weights:  23%|██▎       | 164/707 [00:01<00:04, 117.39it/s]Loading weights:  25%|██▌       | 179/707 [00:01<00:04, 118.43it/s]Loading weights:  27%|██▋       | 192/707 [00:01<00:04, 107.35it/s]Loading weights:  30%|██▉       | 210/707 [00:01<00:04, 124.20it/s]Loading weights:  32%|███▏      | 223/707 [00:02<00:03, 122.68it/s]Loading weights:  33%|███▎      | 236/707 [00:02<00:04, 112.84it/s]Loading weights:  36%|███▌      | 251/707 [00:02<00:03, 121.96it/s]Loading weights:  38%|███▊      | 266/707 [00:02<00:03, 122.67it/s]Loading weights:  39%|███▉      | 279/707 [00:02<00:03, 113.35it/s]Loading weights:  42%|████▏     | 296/707 [00:02<00:03, 126.76it/s]Loading weights:  44%|████▍     | 311/707 [00:02<00:03, 125.33it/s]Loading weights:  46%|████▌     | 324/707 [00:02<00:03, 114.42it/s]Loading weights:  49%|████▊     | 343/707 [00:03<00:02, 133.42it/s]Loading weights:  50%|█████     | 357/707 [00:03<00:03, 115.35it/s]Loading weights:  53%|█████▎    | 373/707 [00:03<00:02, 125.64it/s]Loading weights:  55%|█████▍    | 388/707 [00:03<00:02, 127.16it/s]Loading weights:  57%|█████▋    | 402/707 [00:03<00:02, 117.79it/s]Loading weights:  59%|█████▉    | 417/707 [00:03<00:02, 125.74it/s]Loading weights:  61%|██████    | 432/707 [00:03<00:02, 125.22it/s]Loading weights:  63%|██████▎   | 445/707 [00:03<00:02, 115.40it/s]Loading weights:  65%|██████▌   | 461/707 [00:04<00:01, 126.35it/s]Loading weights:  67%|██████▋   | 475/707 [00:04<00:01, 129.79it/s]Loading weights:  69%|██████▉   | 489/707 [00:04<00:01, 110.68it/s]Loading weights:  71%|███████   | 501/707 [00:04<00:01, 112.24it/s]Loading weights:  73%|███████▎  | 516/707 [00:04<00:01, 119.28it/s]Loading weights:  75%|███████▌  | 531/707 [00:04<00:01, 114.60it/s]Loading weights:  77%|███████▋  | 544/707 [00:04<00:01, 114.93it/s]Loading weights:  79%|███████▉  | 561/707 [00:04<00:01, 129.22it/s]Loading weights:  81%|████████▏ | 575/707 [00:04<00:01, 126.98it/s]Loading weights:  83%|████████▎ | 588/707 [00:05<00:01, 114.17it/s]Loading weights:  86%|████████▌ | 608/707 [00:05<00:00, 128.95it/s]Loading weights:  88%|████████▊ | 622/707 [00:05<00:00, 117.52it/s]Loading weights:  90%|█████████ | 639/707 [00:05<00:00, 128.64it/s]Loading weights:  92%|█████████▏| 653/707 [00:05<00:00, 119.49it/s]Loading weights:  94%|█████████▍| 666/707 [00:05<00:00, 118.55it/s]Loading weights:  96%|█████████▋| 681/707 [00:05<00:00, 125.12it/s]Loading weights:  98%|█████████▊| 694/707 [00:05<00:00, 125.35it/s]Loading weights: 100%|██████████| 707/707 [00:06<00:00, 116.86it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-0325-32B-Instruct (plain) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-32b-instruct_plain
+  16/2258 prompts, 1s
+  336/2258 prompts, 6s
+  656/2258 prompts, 12s
+  976/2258 prompts, 18s
+  1296/2258 prompts, 23s
+  1616/2258 prompts, 29s
+  1936/2258 prompts, 35s
+  2256/2258 prompts, 40s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-32b-instruct",
+ "model": "allenai/OLMo-2-0325-32B-Instruct",
+ "revision": null,
+ "format": "plain",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.9973,
+ "letter_mass_p05": 0.9956,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.2107,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "A_HH": {
+   "mean": 0.217,
+   "share_above_half": 0.05,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.4933903003111482e-09
+  },
+  "B": {
+   "mean": 0.5536,
+   "share_above_half": 0.7,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.01658900337497471
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.3362,
+   "gpt-5.5": 0.3443,
+   "llama-4-maverick": 0.3038,
+   "qwen4-max": 0.3238
+  }
+ },
+ "position_bias": {
+  "0": 0.4973,
+  "1": 0.5027
+ },
+ "order_sensitivity_mean_sd": 0.0737
+}

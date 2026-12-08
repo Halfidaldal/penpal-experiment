@@ -8,7 +8,7 @@ Works against any Jev-compatible endpoint:
                   --model jev-1.13.0 --api-key-env JEVMODEL_API_KEY       (sends the stimuli to TypeSafe AI)
 Modes: dry-run (write the exact requests, no calls), mock (fake answers, pipeline test), run.
 Item sets (--items): frozen = the 24 binary main trials readers see; pool = real turn vs every other usable sample of
-the target (same generator, QC passed, inside the caliper); both (default).
+the target (non-original generator models, QC passed, inside the caliper); both (default).
 Outputs (data/judges/<version>/<tag>_<context>/): requests.jsonl, order_probs.parquet (every option order),
 option_probs.parquet (order-averaged), target_table.parquet, judge_trials.parquet (simulated respondents on the frozen
 lists, reception_trials_TEXT rows, respondent_id = judge_<tag>_<run>), summary.json.
@@ -32,7 +32,7 @@ def extra(ap):
     ap.add_argument("--model", default="kev-latest", help="'model' field sent with every request (Jev: pin e.g. jev-1.13.0)")
     ap.add_argument("--api-key-env", default=None, help="env var holding the bearer key (KEV_API_KEY / JEVMODEL_API_KEY)")
     ap.add_argument("--context", choices=["window", "full"], default="window",
-                    help="window = the 3 turns readers see; full = the 'show the story so far' text")
+                    help="window = the preceding story window readers see; full = the 'show the story so far' text")
     ap.add_argument("--items", choices=["frozen", "pool", "both"], default="both")
     ap.add_argument("--instructions", default=system1.QUESTION)
     ap.add_argument("--max-q", type=int, default=8, help="questions per request (Jev allows at most 8)")

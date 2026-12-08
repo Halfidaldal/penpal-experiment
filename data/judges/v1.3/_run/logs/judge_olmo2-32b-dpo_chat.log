@@ -1,0 +1,54 @@
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 2/707 [00:00<00:38, 18.51it/s]Loading weights:   2%|▏         | 16/707 [00:00<00:08, 82.89it/s]Loading weights:   5%|▌         | 37/707 [00:00<00:04, 137.63it/s]Loading weights:   8%|▊         | 58/707 [00:00<00:03, 165.02it/s]Loading weights:  11%|█         | 78/707 [00:00<00:03, 177.19it/s]Loading weights:  14%|█▎        | 96/707 [00:00<00:03, 171.74it/s]Loading weights:  16%|█▌        | 114/707 [00:00<00:03, 165.17it/s]Loading weights:  19%|█▉        | 133/707 [00:00<00:03, 172.49it/s]Loading weights:  21%|██▏       | 151/707 [00:00<00:03, 159.21it/s]Loading weights:  24%|██▍       | 168/707 [00:01<00:03, 162.03it/s]Loading weights:  26%|██▌       | 185/707 [00:01<00:03, 158.58it/s]Loading weights:  29%|██▊       | 202/707 [00:01<00:03, 153.00it/s]Loading weights:  31%|███▏      | 222/707 [00:01<00:02, 165.62it/s]Loading weights:  34%|███▍      | 239/707 [00:01<00:03, 153.30it/s]Loading weights:  36%|███▌      | 256/707 [00:01<00:02, 157.19it/s]Loading weights:  38%|███▊      | 272/707 [00:01<00:02, 156.75it/s]Loading weights:  41%|████      | 290/707 [00:01<00:02, 162.42it/s]Loading weights:  44%|████▍     | 311/707 [00:01<00:02, 175.95it/s]Loading weights:  47%|████▋     | 329/707 [00:02<00:02, 173.34it/s]Loading weights:  49%|████▉     | 347/707 [00:02<00:02, 158.46it/s]Loading weights:  52%|█████▏    | 366/707 [00:02<00:02, 166.93it/s]Loading weights:  54%|█████▍    | 384/707 [00:02<00:01, 163.11it/s]Loading weights:  57%|█████▋    | 401/707 [00:02<00:02, 149.58it/s]Loading weights:  60%|█████▉    | 421/707 [00:02<00:01, 162.63it/s]Loading weights:  62%|██████▏   | 438/707 [00:02<00:01, 157.60it/s]Loading weights:  64%|██████▍   | 455/707 [00:02<00:01, 154.04it/s]Loading weights:  67%|██████▋   | 475/707 [00:02<00:01, 166.49it/s]Loading weights:  70%|██████▉   | 492/707 [00:03<00:01, 157.66it/s]Loading weights:  72%|███████▏  | 510/707 [00:03<00:01, 162.86it/s]Loading weights:  75%|███████▌  | 531/707 [00:03<00:01, 175.88it/s]Loading weights:  78%|███████▊  | 549/707 [00:03<00:00, 173.62it/s]Loading weights:  80%|████████  | 567/707 [00:03<00:00, 158.68it/s]Loading weights:  83%|████████▎ | 586/707 [00:03<00:00, 167.10it/s]Loading weights:  85%|████████▌ | 604/707 [00:03<00:00, 163.29it/s]Loading weights:  88%|████████▊ | 621/707 [00:03<00:00, 149.80it/s]Loading weights:  91%|█████████ | 642/707 [00:04<00:00, 157.28it/s]Loading weights:  93%|█████████▎| 661/707 [00:04<00:00, 165.80it/s]Loading weights:  96%|█████████▌| 678/707 [00:04<00:00, 153.08it/s]Loading weights:  99%|█████████▊| 697/707 [00:04<00:00, 154.75it/s]Loading weights: 100%|██████████| 707/707 [00:04<00:00, 160.29it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-0325-32B-DPO (chat) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-32b-dpo_chat
+  16/2258 prompts, 1s
+  336/2258 prompts, 7s
+  656/2258 prompts, 13s
+  976/2258 prompts, 19s
+  1296/2258 prompts, 25s
+  1616/2258 prompts, 31s
+  1936/2258 prompts, 37s
+  2256/2258 prompts, 43s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-32b-dpo",
+ "model": "allenai/OLMo-2-0325-32B-DPO",
+ "revision": null,
+ "format": "chat",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.8091,
+ "letter_mass_p05": 0.7143,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.2695,
+   "share_above_half": 0.05,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.4933903003111482e-09
+  },
+  "A_HH": {
+   "mean": 0.282,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "B": {
+   "mean": 0.5799,
+   "share_above_half": 0.75,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.0022214337732293643
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.3788,
+   "gpt-5.5": 0.3905,
+   "llama-4-maverick": 0.3732,
+   "qwen4-max": 0.3656
+  }
+ },
+ "position_bias": {
+  "0": 0.4737,
+  "1": 0.5263
+ },
+ "order_sensitivity_mean_sd": 0.0773
+}

@@ -1,0 +1,50 @@
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   1%|          | 2/355 [00:00<00:18, 19.23it/s]Loading weights:  10%|█         | 37/355 [00:00<00:01, 207.74it/s]Loading weights:  22%|██▏       | 78/355 [00:00<00:00, 295.75it/s]Loading weights:  32%|███▏      | 114/355 [00:00<00:00, 315.17it/s]Loading weights:  43%|████▎     | 153/355 [00:00<00:00, 341.26it/s]Loading weights:  54%|█████▎    | 190/355 [00:00<00:00, 350.62it/s]Loading weights:  64%|██████▎   | 226/355 [00:00<00:00, 351.81it/s]Loading weights:  75%|███████▍  | 266/355 [00:00<00:00, 354.16it/s]Loading weights:  86%|████████▋ | 307/355 [00:00<00:00, 371.01it/s]Loading weights:  97%|█████████▋| 345/355 [00:01<00:00, 366.60it/s]Loading weights: 100%|██████████| 355/355 [00:01<00:00, 338.22it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-1124-7B-DPO (chat) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-7b-dpo_chat
+  32/2258 prompts, 1s
+  672/2258 prompts, 5s
+  1312/2258 prompts, 9s
+  1952/2258 prompts, 13s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-7b-dpo",
+ "model": "allenai/OLMo-2-1124-7B-DPO",
+ "revision": null,
+ "format": "chat",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.9768,
+ "letter_mass_p05": 0.938,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.4045,
+   "share_above_half": 0.3,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.01658900337497471
+  },
+  "A_HH": {
+   "mean": 0.4274,
+   "share_above_half": 0.275,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.006426576095691416
+  },
+  "B": {
+   "mean": 0.5229,
+   "share_above_half": 0.6,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.26818725105476915
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.4652,
+   "gpt-5.5": 0.4422,
+   "llama-4-maverick": 0.4254,
+   "qwen4-max": 0.4744
+  }
+ },
+ "position_bias": {
+  "0": 0.2977,
+  "1": 0.7023
+ },
+ "order_sensitivity_mean_sd": 0.2099
+}

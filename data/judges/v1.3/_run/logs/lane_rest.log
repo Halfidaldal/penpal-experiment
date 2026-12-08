@@ -1,0 +1,18 @@
+done olmo2-7b-base_plain 15:27:30
+done olmo2-7b-sft_plain 15:28:53
+done olmo2-7b-sft_chat 15:29:18
+done olmo2-7b-dpo_plain 15:30:40
+done olmo2-7b-dpo_chat 15:31:05
+done olmo2-7b-instruct_plain 15:31:28
+done olmo2-7b-instruct_chat 15:31:51
+done olmo2-32b-base_plain 15:32:54
+FAIL olmo2-32b-sft_plain
+FAIL olmo2-32b-sft_chat
+done olmo2-32b-dpo_plain 15:36:23
+done olmo2-32b-dpo_chat 15:37:19
+done olmo2-32b-instruct_plain 15:38:15
+done olmo2-32b-instruct_chat 15:39:10
+done gemma4-31b-base_plain 15:40:17
+done gemma4-31b-it_plain 15:41:24
+done gemma4-31b-it_chat 15:42:32
+REST RUN DONE

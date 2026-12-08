@@ -1,0 +1,57 @@
+tokenizer from allenai/OLMo-2-0325-32B-DPO; chat template from allenai/OLMo-2-0325-32B-SFT
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [01:10<15:15, 70.42s/it]Fetching 14 files:  21%|██▏       | 3/14 [01:11<03:23, 18.53s/it]Fetching 14 files:  29%|██▊       | 4/14 [01:12<02:06, 12.63s/it]Fetching 14 files:  50%|█████     | 7/14 [01:12<00:36,  5.15s/it]Fetching 14 files:  57%|█████▋    | 8/14 [01:13<00:24,  4.04s/it]Fetching 14 files:  64%|██████▍   | 9/14 [01:26<00:31,  6.25s/it]Fetching 14 files:  71%|███████▏  | 10/14 [02:22<01:15, 18.98s/it]Fetching 14 files:  79%|███████▊  | 11/14 [02:24<00:43, 14.55s/it]Fetching 14 files:  86%|████████▌ | 12/14 [02:25<00:21, 10.59s/it]Fetching 14 files:  93%|█████████▎| 13/14 [02:26<00:07,  7.93s/it]Fetching 14 files: 100%|██████████| 14/14 [02:29<00:00,  6.62s/it]Fetching 14 files: 100%|██████████| 14/14 [02:29<00:00, 10.69s/it]
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 2/707 [00:00<00:35, 19.66it/s]Loading weights:   2%|▏         | 16/707 [00:00<00:08, 85.84it/s]Loading weights:   5%|▌         | 38/707 [00:00<00:04, 135.21it/s]Loading weights:   8%|▊         | 60/707 [00:00<00:04, 159.31it/s]Loading weights:  12%|█▏        | 82/707 [00:00<00:03, 171.57it/s]Loading weights:  15%|█▍        | 103/707 [00:00<00:03, 180.86it/s]Loading weights:  18%|█▊        | 124/707 [00:00<00:03, 184.40it/s]Loading weights:  20%|██        | 143/707 [00:00<00:03, 178.15it/s]Loading weights:  23%|██▎       | 161/707 [00:01<00:03, 163.40it/s]Loading weights:  25%|██▌       | 180/707 [00:01<00:03, 164.17it/s]Loading weights:  28%|██▊       | 200/707 [00:01<00:02, 173.77it/s]Loading weights:  31%|███       | 218/707 [00:01<00:02, 163.16it/s]Loading weights:  33%|███▎      | 235/707 [00:01<00:02, 159.77it/s]Loading weights:  36%|███▌      | 256/707 [00:01<00:02, 164.86it/s]Loading weights:  39%|███▊      | 273/707 [00:01<00:02, 164.88it/s]Loading weights:  41%|████      | 291/707 [00:01<00:02, 163.79it/s]Loading weights:  44%|████▍     | 312/707 [00:01<00:02, 176.25it/s]Loading weights:  47%|████▋     | 333/707 [00:02<00:02, 182.39it/s]Loading weights:  50%|████▉     | 352/707 [00:02<00:02, 175.98it/s]Loading weights:  52%|█████▏    | 370/707 [00:02<00:02, 160.18it/s]Loading weights:  55%|█████▌    | 389/707 [00:02<00:01, 163.55it/s]Loading weights:  58%|█████▊    | 410/707 [00:02<00:01, 167.99it/s]Loading weights:  60%|██████    | 427/707 [00:02<00:01, 164.12it/s]Loading weights:  63%|██████▎   | 444/707 [00:02<00:01, 158.13it/s]Loading weights:  65%|██████▌   | 463/707 [00:02<00:01, 165.89it/s]Loading weights:  68%|██████▊   | 480/707 [00:02<00:01, 155.17it/s]Loading weights:  71%|███████   | 499/707 [00:03<00:01, 163.78it/s]Loading weights:  74%|███████▎  | 521/707 [00:03<00:01, 171.42it/s]Loading weights:  77%|███████▋  | 542/707 [00:03<00:00, 180.80it/s]Loading weights:  79%|███████▉  | 561/707 [00:03<00:00, 176.11it/s]Loading weights:  82%|████████▏ | 579/707 [00:03<00:00, 160.75it/s]Loading weights:  84%|████████▍ | 597/707 [00:03<00:00, 165.51it/s]Loading weights:  87%|████████▋ | 614/707 [00:03<00:00, 161.37it/s]Loading weights:  89%|████████▉ | 631/707 [00:03<00:00, 155.68it/s]Loading weights:  92%|█████████▏| 652/707 [00:03<00:00, 161.52it/s]Loading weights:  95%|█████████▍| 669/707 [00:04<00:00, 159.51it/s]Loading weights:  97%|█████████▋| 686/707 [00:04<00:00, 153.81it/s]Loading weights: 100%|██████████| 707/707 [00:04<00:00, 164.32it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-0325-32B-SFT (plain) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-32b-sft_plain
+  16/2258 prompts, 1s
+  336/2258 prompts, 6s
+  656/2258 prompts, 12s
+  976/2258 prompts, 18s
+  1296/2258 prompts, 23s
+  1616/2258 prompts, 29s
+  1936/2258 prompts, 35s
+  2256/2258 prompts, 40s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-32b-sft",
+ "model": "allenai/OLMo-2-0325-32B-SFT",
+ "revision": null,
+ "format": "plain",
+ "tokenizer": "allenai/OLMo-2-0325-32B-DPO",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.9884,
+ "letter_mass_p05": 0.9836,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.3141,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "A_HH": {
+   "mean": 0.3238,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "B": {
+   "mean": 0.5187,
+   "share_above_half": 0.675,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.03847730828420026
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.3884,
+   "gpt-5.5": 0.3986,
+   "llama-4-maverick": 0.3715,
+   "qwen4-max": 0.3831
+  }
+ },
+ "position_bias": {
+  "0": 0.5623,
+  "1": 0.4377
+ },
+ "order_sensitivity_mean_sd": 0.0739
+}

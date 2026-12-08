@@ -1,0 +1,51 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:53<01:47, 53.93s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:54<00:22, 22.42s/it]Fetching 3 files: 100%|██████████| 3/3 [00:57<00:00, 13.49s/it]Fetching 3 files: 100%|██████████| 3/3 [00:57<00:00, 19.06s/it]
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   1%|          | 2/355 [00:00<00:18, 19.02it/s]Loading weights:  10%|█         | 37/355 [00:00<00:01, 206.92it/s]Loading weights:  21%|██        | 75/355 [00:00<00:00, 284.37it/s]Loading weights:  32%|███▏      | 113/355 [00:00<00:00, 320.69it/s]Loading weights:  42%|████▏     | 148/355 [00:00<00:00, 328.92it/s]Loading weights:  54%|█████▎    | 190/355 [00:00<00:00, 353.52it/s]Loading weights:  64%|██████▎   | 226/355 [00:00<00:00, 353.72it/s]Loading weights:  75%|███████▌  | 267/355 [00:00<00:00, 365.49it/s]Loading weights:  86%|████████▌ | 304/355 [00:00<00:00, 364.78it/s]Loading weights:  97%|█████████▋| 344/355 [00:01<00:00, 369.11it/s]Loading weights: 100%|██████████| 355/355 [00:01<00:00, 337.22it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-1124-7B-DPO (plain) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-7b-dpo_plain
+  32/2258 prompts, 1s
+  672/2258 prompts, 5s
+  1312/2258 prompts, 9s
+  1952/2258 prompts, 13s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-7b-dpo",
+ "model": "allenai/OLMo-2-1124-7B-DPO",
+ "revision": null,
+ "format": "plain",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.9632,
+ "letter_mass_p05": 0.8186,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.42,
+   "share_above_half": 0.3,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.01658900337497471
+  },
+  "A_HH": {
+   "mean": 0.4263,
+   "share_above_half": 0.275,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.006426576095691416
+  },
+  "B": {
+   "mean": 0.5218,
+   "share_above_half": 0.525,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.8746293123804207
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.453,
+   "gpt-5.5": 0.4619,
+   "llama-4-maverick": 0.4376,
+   "qwen4-max": 0.4714
+  }
+ },
+ "position_bias": {
+  "0": 0.515,
+  "1": 0.485
+ },
+ "order_sensitivity_mean_sd": 0.1078
+}

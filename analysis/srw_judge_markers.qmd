@@ -1,0 +1,717 @@
+---
+title: "SRW: why do decision models reject human-written continuations?"
+subtitle: "Reception stimuli v1.3 · Jev 1.14 and Kev-27B / 9B / 4B"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+    df-print: kable
+  pdf:
+    toc: true
+    toc-depth: 2
+    pdf-engine: xelatex
+    df-print: kable
+    geometry: margin=0.8in
+execute:
+  warning: false
+  message: false
+---
+
+## Experimental setup
+
+The reception dataset (`v1.3`) tests why decision models reject human-written story continuations in a binary forced-choice task. From 98 collaborative round-1 short stories written in human–human (`HH`, 32 stories) or human–AI (`HA`, 66 stories) pairs, 120 target turns at turn index 4 or 5 are sampled equally across three conditions (40 targets each): `A_HH` (a real human turn from an `HH` story vs. AI alternatives), `A_HA` (a real human turn from an `HA` story vs. AI alternatives), and `B` (a real in-situ AI turn from an `HA` story vs. fresh AI alternatives, serving as an AI-vs-AI baseline). Human display turns receive minimal spelling/grammar normalization (`gpt-4.1`, falling back to spelling-only if word-level similarity $< 0.6$ or word count shifts by $> 4$). For every target, 4 candidate continuations (temperature 1.0, max 35 tokens) are sampled from each of 3 non-original generator models drawn from the 2026 four-model pool (`gpt-5.5`, `claude-sonnet-5-5`, `llama-4-maverick`, `qwen4-max`); in condition `B`, the real turn was written during round 1 by the corresponding 2025 slot model (`gpt-4o`, `claude-sonnet-4-5`, `Llama-3.3-70B`, or `Qwen2.5-72B`) and is never paired against its own slot. Candidates failing refusal, echo (bag-of-words cosine $> 0.85$), near-duplicate (`QZhou` cosine $> 0.90$), or seam-coherence (`gemini-3.1-flash-lite`) checks are dropped, and surviving alternatives are trimmed at word boundaries to within $\pm 5\%$ of the real turn's normalized character length (dropping candidates requiring $> 40\%$ word removal and replacing targets with $< 4$ usable alternatives). This yields 1,129 binary pairs (`A_HA`: 417, `A_HH`: 382, `B`: 330). Four System-One choice models—hosted `Jev 1.14` (TypeSafe API, returning direct choice probabilities rounded to two decimals) and open-weight `Kev-27B`, `Kev-9B`, and `Kev-4B` (returning unrounded two-option choice probabilities)—score every pair in both presentation orders (`A/B` and `B/A`) given the preceding 3–4 turn story window and the prompt *"Which continuation do you think is best?"*.
+
+## Methodological overview
+
+All analyses are estimated separately for each of the four judges on the same 1,129 forced-choice pairs.
+
+- **Outcome variable ($y$):** Each pair's two presentation orders are averaged to obtain $p = P(\text{real})$. Because `Jev 1.14` rounds probabilities to two decimal places (hitting $p \le 0.005$ on 53/1,129 pairs [4.7%], $p \ge 0.995$ on 0 pairs, and $p = 0.5$ on 1 pair, whereas all three `Kev` judges have 0 clipped pairs and 0 ties), probabilities are clipped to $[0.005, 0.995]$ before taking log-odds, $y = \operatorname{logit}(p_{\text{clipped}})$, so $y = 0$ marks indifference and $y < 0$ marks preference for the AI alternative. Two descriptive summaries are also reported: binary win rate `choice_real` ($\mathbb{1}[p > 0.5]$) and `certainty` ($2\,|p - 0.5| \in [0, 1]$).
+
+- **Pair-type coding (`human`):** `human = 1` for human-vs-AI pairs (`A_HH`, `A_HA`) and `human = 0` for AI-vs-AI baseline pairs (`B`), so the `human` slope $\gamma$ measures the additional log-odds penalty on human turns relative to the AI-vs-AI baseline.
+
+- **Operational definitions of predictors ($\Delta$):** On normalized option text (without display ellipses), each measure $x$ is converted to a signed real-minus-alternative difference $\Delta = x_{\text{real}} - x_{\text{alt}}$ and divided by its overall SD across all 1,129 pairs **without centering** (preserving $\Delta = 0$ as "no difference between options" while placing slopes on a shared per-SD scale across judges). The 12 primary measures (maximum pairwise VIF $= 2.48$, indicating low multicollinearity) form two blocks:
+  - *EMNLP markers (4):* contextual novelty `novelty_g31b` $= s(T \mid C) - s(T \mid \text{BOS} + \text{"Speaker:"})$ in mean bits/token under `google/gemma-4-31B` (higher = more surprising in the story context relative to standalone phrasing; `novelty_g12b` uses `gemma-4-12B` for robustness); lag-1 semantic distance `sem_dist_prev` $= 1 - \cos(e_{\text{opt}}, e_{\text{prev}})$ using normalized `Kingsoft-LLM/QZhou-Embedding` vectors; affective `valence` projected via `paraphrase-multilingual-mpnet-base-v2`; and `valence_mismatch` $= |\text{valence}_{\text{opt}} - \text{valence}_{\text{prev}}|$.
+  - *Surface controls (8):* character length `n_chars` (raw pair-difference SD $= 2.56$ characters after the $\pm 5\%$ caliper), mean characters per word `word_len`, mean English log word frequency `zipf` (`wordfreq` Zipf scale), type-token ratio `ttr`, function-word fraction `stop_share`, punctuation density `punct_per_word`, `flesch` reading ease (`textstat`), and story-prefix lexical novelty `lex_novelty_full` (share of content words absent from all preceding turns).
+
+- **Core mixed-effects specification:** Because pairs are clustered within 120 targets nested inside 98 stories and paired against four alternative generator models (`alt_model`), all primary models are fit by REML as:
+  $$y_{ijk} = \beta_0 + \gamma\,\text{human}_{jk} + \sum_{m} \beta_m \Delta_{m,ijk} + \alpha_{g(ijk)} + v_k + u_{jk} + \varepsilon_{ijk}$$
+  with fixed effects $\alpha_g$ for `alt_model` and nested random intercepts $v_k \sim \mathcal{N}(0, \sigma_{\text{story}}^2)$ and $u_{jk} \sim \mathcal{N}(0, \sigma_{\text{target}}^2)$ (`(1 | story_id / target_id)`). Fixed-effect $p$-values use Satterthwaite degrees of freedom (`lmerTest`).
+
+- **Primary estimand (`share`) and cluster bootstrap uncertainty:** Comparing the `human` slope in the baseline model without text predictors ($\gamma_0$) to the adjusted slope ($\gamma$), proportional attenuation is $\text{share} = 1 - \gamma / \gamma_0$. Note that `share` is not bounded to $[0, 1]$: a negative share indicates **statistical suppression** (human turns hold an advantage on a feature that judges reward, so controlling for it widens the residual human penalty). Because $\gamma_0$ and $\gamma$ are estimated on the same clustered data, we quantify uncertainty on `share` using **95% story-cluster percentile bootstrap confidence intervals** ($B = 500$ resamples of the 98 stories stratified by platform `hh` vs. `ha`, assigning unique resampled cluster IDs and refitting baseline and adjusted models jointly on every draw).
+
+```{r setup}
+# Core packages for Parquet I/O, data wrangling, mixed models, and tables
+library(arrow)
+library(dplyr)
+library(tidyr)
+library(purrr)
+library(tibble)
+library(lme4)
+library(lmerTest)
+library(knitr)
+library(parallel)
+
+# Paths, judge labels, clipping bound, and output folder
+root <- normalizePath("..")
+ver <- "v1.3"
+judges <- c(
+  jev_window    = "Jev 1.14",
+  kev27b_window = "Kev-27B",
+  kev9b_window  = "Kev-9B",
+  kev4b_window  = "Kev-4B"
+)
+clip <- 0.005
+n_boot <- 500L
+unlink("out", recursive = TRUE)
+dir.create("out", showWarnings = FALSE)
+
+# Predictor groups (prefixed with "d_" once differenced as real minus alt)
+emnlp <- c(
+  "d_novelty_g31b", "d_sem_dist_prev", "d_valence_mismatch", "d_valence"
+)
+surf <- c(
+  "d_n_chars", "d_word_len", "d_zipf", "d_ttr",
+  "d_stop_share", "d_punct_per_word", "d_flesch", "d_lex_novelty_full"
+)
+measures <- c(
+  "novelty_g31b", "novelty_g12b", "sem_dist_prev", "valence_mismatch",
+  "valence", "n_chars", "word_len", "zipf", "ttr",
+  "stop_share", "punct_per_word", "flesch", "lex_novelty_full"
+)
+
+# Load option-level markers, surface features, generator IDs, and target info
+options <- read_parquet(
+  file.path(root, "data/markers", ver, "markers.parquet")
+) |>
+  left_join(
+    read_parquet(file.path(root, "data/markers", ver, "surface.parquet")),
+    by = "stim_id"
+  )
+
+stims <- read_parquet(
+  file.path(
+    root, "data/stimuli", ver, "analysis", paste0("stimuli_", ver, ".parquet")
+  )
+) |>
+  select(alt = stim_id, alt_model = model_id)
+
+targets <- read_parquet(
+  file.path(
+    root, "data/stimuli", ver, "analysis", paste0("targets_", ver, ".parquet")
+  )
+) |>
+  select(target_id, story_id, platform, type = target_type)
+
+# Build pair-level data for one judge (real minus alt differences)
+load_pairs <- function(j) {
+  o <- read_parquet(
+    file.path(root, "data/judges", ver, j, "option_probs.parquet")
+  )
+  real <- o |>
+    filter(is_real) |>
+    select(
+      item_key, target_id, real = stim_id,
+      p_real = p_mean, order_sd = p_sd_over_orders
+    )
+  alt <- o |>
+    filter(!is_real) |>
+    select(item_key, alt = stim_id)
+
+  P <- inner_join(real, alt, by = "item_key", relationship = "one-to-one") |>
+    left_join(targets, by = "target_id") |>
+    left_join(stims, by = "alt") |>
+    mutate(
+      judge = judges[[j]],
+      human = as.integer(type != "B"),
+      hh = as.integer(type == "A_HH"),
+      ha = as.integer(type == "A_HA"),
+      y = qlogis(pmin(pmax(p_real, clip), 1 - clip)),
+      choice_real = as.integer(p_real > 0.5),
+      certainty = abs(p_real - 0.5) * 2
+    )
+  R <- options[match(P$real, options$stim_id), measures]
+  A <- options[match(P$alt,  options$stim_id), measures]
+  bind_cols(P, setNames(as_tibble(R - A), paste0("d_", measures)))
+}
+
+# Standardize all d_* columns by one shared SD vector without centering
+raw <- map(names(judges), load_pairs) |> set_names(judges)
+sds <- sapply(raw[["Kev-27B"]][paste0("d_", measures)], sd)
+std <- function(P) {
+  for (c in names(sds)) P[[c]] <- P[[c]] / sds[[c]]
+  P
+}
+PZ <- map(raw, std)
+ALL <- bind_rows(PZ)
+
+# Core REML mixed-model helpers with alt_model + (1 | story_id / target_id)
+rhs <- function(...) paste(c(...), collapse = " + ")
+fit_ctrl <- lmerControl(
+  check.conv.singular = .makeCC(action = "ignore", tol = 1e-4)
+)
+fit <- function(terms_rhs, P) {
+  f <- as.formula(
+    paste("y ~", terms_rhs, "+ alt_model + (1 | story_id / target_id)")
+  )
+  lmer(f, data = P, REML = TRUE, control = fit_ctrl)
+}
+co <- function(m, term) {
+  s <- summary(m)$coefficients
+  b <- s[term, "Estimate"]
+  se <- s[term, "Std. Error"]
+  tibble(
+    b = b, se = se, p = s[term, "Pr(>|t|)"],
+    lo = b - 1.96 * se, hi = b + 1.96 * se
+  )
+}
+
+# Pre-generate stratified story-cluster bootstrap draws (shared across judges)
+set.seed(20261207)
+ref_P <- PZ[["Kev-27B"]]
+st_hh <- unique(ref_P$story_id[ref_P$platform == "hh"])
+st_ha <- unique(ref_P$story_id[ref_P$platform == "ha"])
+boot_draws <- replicate(
+  n_boot,
+  c(
+    sample(st_hh, length(st_hh), replace = TRUE),
+    sample(st_ha, length(st_ha), replace = TRUE)
+  ),
+  simplify = FALSE
+)
+
+# Fast refit helper used inside each story-cluster bootstrap replicate
+# (In B, all 40 targets come from 40 distinct stories: target_id = story_id)
+fast_ctrl <- lmerControl(
+  calc.derivs = FALSE,
+  check.conv.singular = .makeCC(action = "ignore", tol = 1e-4)
+)
+boot_judge <- function(P) {
+  by_st <- split(as.data.frame(P), P$story_id)
+  f_base <- y ~ human + alt_model + (1 | story_id / target_id)
+  f_em <- as.formula(
+    paste("y ~ human + alt_model +", rhs(emnlp), "+ (1 | story_id/target_id)")
+  )
+  f_sf <- as.formula(
+    paste("y ~ human + alt_model +", rhs(surf), "+ (1 | story_id/target_id)")
+  )
+  f_all <- as.formula(
+    paste(
+      "y ~ human + alt_model +", rhs(emnlp, surf),
+      "+ (1 | story_id/target_id)"
+    )
+  )
+  f_hh0 <- y ~ hh + ha + alt_model + (1 | story_id / target_id)
+  f_hh1 <- as.formula(
+    paste(
+      "y ~ hh + ha + alt_model +", rhs(emnlp, surf),
+      "+ (1 | story_id/target_id)"
+    )
+  )
+  f_b_em  <- as.formula(paste("y ~ alt_model +", rhs(emnlp), "+ (1 | target_id)"))
+  f_b_sf  <- as.formula(paste("y ~ alt_model +", rhs(surf), "+ (1 | target_id)"))
+  f_b_all <- as.formula(
+    paste("y ~ alt_model +", rhs(emnlp, surf), "+ (1 | target_id)")
+  )
+
+  vapply(boot_draws, function(ids) {
+    D <- do.call(rbind, lapply(seq_along(ids), function(i) {
+      d <- by_st[[ids[i]]]
+      d$story_id <- paste0("s", i)
+      d$target_id <- paste0("s", i, "_", d$target_id)
+      d
+    }))
+    g0 <- fixef(lmer(f_base, D, control = fast_ctrl))[["human"]]
+    ge <- fixef(lmer(f_em,   D, control = fast_ctrl))[["human"]]
+    gs <- fixef(lmer(f_sf,   D, control = fast_ctrl))[["human"]]
+    ga <- fixef(lmer(f_all,  D, control = fast_ctrl))[["human"]]
+
+    h0 <- fixef(lmer(f_hh0, D, control = fast_ctrl))[c("hh", "ha")]
+    h1 <- fixef(lmer(f_hh1, D, control = fast_ctrl))[c("hh", "ha")]
+
+    DB <- D[D$human == 0L, ]
+    DA <- D[D$type == "A_HA", ]
+    DH <- D[D$type == "A_HH", ]
+    b_sh <- function(fm) {
+      mb <- lmer(fm, DB, control = fast_ctrl)
+      pB <- mean(predict(mb, newdata = DB, re.form = NA))
+      yB <- mean(DB$y)
+      c(
+        (mean(predict(mb, newdata = DA, re.form = NA)) - pB) /
+          (mean(DA$y) - yB),
+        (mean(predict(mb, newdata = DH, re.form = NA)) - pB) /
+          (mean(DH$y) - yB)
+      )
+    }
+    c(
+      emnlp = 1 - ge / g0,
+      surf = 1 - gs / g0,
+      all = 1 - ga / g0,
+      hh = 1 - h1[["hh"]] / h0[["hh"]],
+      ha = 1 - h1[["ha"]] / h0[["ha"]],
+      ba_em = b_sh(f_b_em),
+      ba_sf = b_sh(f_b_sf),
+      ba_all = b_sh(f_b_all)
+    )
+  }, numeric(11L))
+}
+
+# Run 500 story-cluster bootstrap replicates on a PSOCK cluster
+# (separate worker processes avoid fork + Arrow threadpool deadlock on macOS)
+cl <- makePSOCKcluster(min(4L, detectCores()))
+invisible(clusterEvalQ(cl, library(lme4)))
+clusterExport(
+  cl, c("boot_draws", "emnlp", "surf", "rhs", "fast_ctrl", "boot_judge"),
+  envir = environment()
+)
+BOOT <- parLapply(cl, PZ, boot_judge)
+stopCluster(cl)
+ci_lo <- function(j, row) quantile(BOOT[[j]][row, ], 0.025, names = FALSE)
+ci_hi <- function(j, row) quantile(BOOT[[j]][row, ], 0.975, names = FALSE)
+
+# Verify pair, clipping, and exact-tie counts per judge
+ALL |>
+  group_by(judge) |>
+  summarise(
+    A_HA = sum(type == "A_HA"),
+    A_HH = sum(type == "A_HH"),
+    B = sum(type == "B"),
+    clipped_lo = sum(p_real <= clip),
+    clipped_hi = sum(p_real >= 1 - clip),
+    exact_ties = sum(p_real == 0.5),
+    .groups = "drop"
+  ) |>
+  arrange(match(judge, judges))
+```
+
+## 1. How strongly does each judge reject the human turn?
+
+We summarize raw judge behavior using **two-stage target-level aggregation**: pair-level quantities are averaged within each `target_id` first, and those 40 target means per condition are then averaged across targets so every target receives equal weight regardless of how many pairs passed QC.
+
+The stacked table below reports five target-level metrics per judge and pair type:
+
+- `P_real`: mean target-level probability assigned to the real turn.
+- `targets_above_half`: share of targets (out of 40) where target-mean $P(\text{real}) > 0.5$.
+- `choice_rate`: mean target-level share of pairs where $P(\text{real}) > 0.5$.
+- `certainty`: mean target-level distance from indifference, $2\,|P(\text{real}) - 0.5| \in [0, 1]$.
+- `order_sd`: mean SD of $P(\text{real})$ across the two option orders (`A/B` vs. `B/A`).
+
+```{r descriptives}
+# Stage 1: average pair-level metrics within each target_id
+tl <- ALL |>
+  group_by(judge, type, target_id) |>
+  summarise(
+    p = mean(p_real),
+    choice = mean(choice_real),
+    cert = mean(certainty),
+    osd = mean(order_sd),
+    .groups = "drop"
+  )
+
+# Stage 2: average across the 40 targets in each (judge, type) cell
+desc <- tl |>
+  group_by(judge, type) |>
+  summarise(
+    P_real = mean(p),
+    targets_above_half = mean(p > 0.5),
+    choice_rate = mean(choice),
+    certainty = mean(cert),
+    order_sd = mean(osd),
+    .groups = "drop"
+  ) |>
+  arrange(match(judge, judges), match(type, c("A_HA", "A_HH", "B")))
+
+write.csv(desc, "out/01_descriptives.csv", row.names = FALSE)
+desc |> mutate(across(where(is.numeric), \(x) round(x, 3)))
+```
+
+To check whether judges express higher confidence when rejecting a human turn than when choosing between two AI turns, we stratify pair-level `certainty` by pair class (`human vs AI` vs. `AI vs AI`) and choice direction (`picks real` vs. `picks alt`), excluding exact ties ($p = 0.5$, which occurs on 1 `AI vs AI` pair in `Jev 1.14` and 0 pairs elsewhere).
+
+```{r certainty}
+# Pair-level certainty by pair class and direction (excluding exact ties)
+ALL |>
+  filter(p_real != 0.5) |>
+  mutate(
+    pair = if_else(human == 1L, "human vs AI", "AI vs AI"),
+    direction = if_else(p_real > 0.5, "picks real", "picks alt")
+  ) |>
+  group_by(judge, pair, direction) |>
+  summarise(
+    certainty = round(mean(certainty), 3),
+    n = n(),
+    .groups = "drop"
+  ) |>
+  pivot_wider(names_from = direction, values_from = c(certainty, n)) |>
+  arrange(match(judge, judges), desc(pair))
+```
+
+## 2. Do the measures differ between the real turn and its alternative?
+
+For a feature to explain the human penalty, its pairwise difference $\Delta$ must both affect judge preferences and differ between human pairs (`A_HA`, `A_HH`) and AI-vs-AI pairs (`B`). Below we report the mean standardized $\Delta$ by pair type, the Pearson correlation of each $\Delta$ with `human`, and each predictor's variance inflation factor (`VIF`) across all 12 measures.
+
+Two structural patterns stand out:
+
+- **Asymmetric human novelty:** Human turns in `A_HA` stories are substantially more novel in context than their AI alternatives (`d_novelty_g31b = +1.05 SD`), whereas human turns in `A_HH` stories barely differ from AI alternatives on novelty (`+0.07 SD`). Human turns in both conditions are slightly closer semantically to the preceding turn (`d_sem_dist_prev = -0.15 SD` in `A_HA`, `-0.38 SD` in `A_HH`) and use shorter words (`d_word_len = -0.42 SD` in `A_HA`, `-0.64 SD` in `A_HH`).
+- **Generational baseline differences in `B`:** In `B`, real turns are in-situ round-1 AI continuations (2025 models), whereas alternatives are fresh 2026 continuations. The round-1 AI turns carry higher affective valence (`d_valence = +0.60 SD`) and more punctuation (`d_punct_per_word = +0.48 SD`) than fresh 2026 draws, while `d_n_chars = +0.31 SD` reflects a sub-character residual gap ($0.31 \times 2.56 = 0.80$ characters) inside the $\pm 5\%$ length caliper. Because `human` is contrasted against `B`, negative `corr_with_human` values on `d_valence` and `d_punct_per_word` primarily reflect this `B` baseline gap rather than human turns diverging from their paired alternatives.
+
+```{r differences}
+# Predictors are identical across judges; compute pair-type means and VIFs
+P0 <- PZ[["Kev-27B"]]
+all_feats <- c(emnlp, surf)
+vifs <- diag(solve(cor(as.matrix(P0[, all_feats]))))
+
+dd <- P0 |>
+  group_by(type) |>
+  summarise(across(all_of(all_feats), mean), .groups = "drop") |>
+  pivot_longer(-type, names_to = "measure") |>
+  pivot_wider(names_from = type, values_from = value) |>
+  mutate(
+    corr_with_human = sapply(measure, \(c) cor(P0[[c]], P0$human)),
+    VIF = vifs[measure]
+  )
+
+write.csv(dd, "out/02_marker_differences.csv", row.names = FALSE)
+dd |> mutate(across(where(is.numeric), \(x) round(x, 2)))
+```
+
+## 3. How much of the rejection do the measures explain?
+
+For each judge, we fit four nested REML mixed models (`y ~ human + ... + alt_model + (1 | story_id / target_id)`): `none` (unadjusted $\gamma_0$), `EMNLP markers` (4 measures), `surface` (8 measures), and `EMNLP + surface` (all 12 measures). Table 1 reports the explained share ($1 - \gamma/\gamma_0$) with its 95% story-cluster bootstrap confidence interval; Table 2 reports the `human` log-odds coefficient $\gamma$ with its Wald 95% CI.
+
+```{r main}
+sets <- list(
+  "EMNLP markers"   = emnlp,
+  "surface"         = surf,
+  "EMNLP + surface" = c(emnlp, surf)
+)
+boot_row <- c(
+  "EMNLP markers" = "emnlp", "surface" = "surf", "EMNLP + surface" = "all"
+)
+
+# Fit baseline and adjusted models; attach 95% story-cluster bootstrap CIs
+main <- imap_dfr(PZ, function(P, j) {
+  m0 <- fit("human", P)
+  g0 <- fixef(m0)[["human"]]
+  base_tbl <- co(m0, "human") |>
+    mutate(model = "none", share = 0, share_lo = NA_real_, share_hi = NA_real_)
+  adj_tbl <- imap_dfr(sets, function(fs, nm) {
+    r <- boot_row[[nm]]
+    co(fit(rhs("human", fs), P), "human") |>
+      mutate(
+        model = nm,
+        share = 1 - b / g0,
+        share_lo = ci_lo(j, r),
+        share_hi = ci_hi(j, r)
+      )
+  })
+  bind_rows(base_tbl, adj_tbl) |> mutate(judge = j)
+})
+write.csv(main, "out/03_explained_share.csv", row.names = FALSE)
+
+# Table 1: explained share and 95% story-cluster bootstrap CI
+main |>
+  filter(model != "none") |>
+  transmute(
+    model, judge,
+    cell = sprintf("%.3f [%.3f, %.3f]", share, share_lo, share_hi)
+  ) |>
+  pivot_wider(names_from = judge, values_from = cell)
+
+# Table 2: human log-odds penalty (gamma) and Wald 95% CI
+main |>
+  transmute(
+    model, judge,
+    gamma = sprintf("%.2f [%.2f, %.2f]", b, lo, hi)
+  ) |>
+  pivot_wider(names_from = judge, values_from = gamma)
+```
+
+### Weights in the full model
+
+Each slope below is the expected change in log-odds of picking the real turn per 1-SD increase in $\Delta$, controlling for `human`, `alt_model`, and the remaining 11 measures. Negative slopes indicate that the judge prefers options scoring *lower* on that measure (`*` $p < .05$, `**` $p < .01$, `***` $p < .001$, unadjusted two-sided Satterthwaite tests; isolated marginal stars among correlated readability controls should be interpreted cautiously).
+
+```{r weights}
+# Extract conditional slopes for human and all 12 standardized Delta terms
+terms_full <- c("human", emnlp, surf)
+W <- imap_dfr(PZ, function(P, j) {
+  m <- fit(rhs("human", emnlp, surf), P)
+  map_dfr(terms_full, \(t) co(m, t) |> mutate(term = t, judge = j))
+})
+write.csv(W, "out/03_weights_full_model.csv", row.names = FALSE)
+
+W |>
+  mutate(
+    stars = case_when(
+      p < 0.001 ~ "***", p < 0.01 ~ "**", p < 0.05 ~ "*", TRUE ~ ""
+    ),
+    cell = sprintf("%.2f%s", b, stars)
+  ) |>
+  select(term, judge, cell) |>
+  pivot_wider(names_from = judge, values_from = cell)
+```
+
+## 4. Which measure carries it?
+
+We decompose individual feature contributions in two ways:
+
+- **Alone (marginal attenuation):** add a single measure $\Delta_k$ to `y ~ human + alt_model + (1 | story_id / target_id)` and compute $1 - \gamma_k / \gamma_0$.
+- **Unique (leave-one-out drop):** drop $\Delta_k$ from the full 12-measure model and compute $(\gamma_{-k} - \gamma_{\text{full}}) / \gamma_0$.
+
+Contextual novelty (`d_novelty_g31b`) is the dominant positive contributor both standalone (`0.138–0.171`) and uniquely (`0.134–0.157`). By contrast, `d_sem_dist_prev` yields consistently **negative** `alone` (`-0.022` to `-0.043`) and `unique` (`-0.027` to `-0.058`) shares despite strongly negative slopes in Section 3. This is classical **statistical suppression**: judges prefer continuations that stay semantically close to the previous turn, and human turns are slightly closer to the previous turn than AI alternatives (Section 2), so holding semantic distance constant removes a human advantage and widens the residual human penalty. This suppression explains why `d_novelty_g31b` alone attenuates slightly more of the penalty than all four `EMNLP markers` combined.
+
+```{r per-measure}
+# Standalone ("alone") and leave-one-out ("unique") explained shares
+U <- imap_dfr(PZ, function(P, j) {
+  g0 <- fixef(fit("human", P))[["human"]]
+  gfull <- fixef(fit(rhs("human", emnlp, surf), P))[["human"]]
+  map_dfr(c(emnlp, surf), function(f) {
+    rest <- setdiff(c(emnlp, surf), f)
+    tibble(
+      judge = j,
+      term = f,
+      alone = 1 - fixef(fit(rhs("human", f), P))[["human"]] / g0,
+      unique = (fixef(fit(rhs("human", rest), P))[["human"]] - gfull) / g0
+    )
+  })
+})
+write.csv(U, "out/04_per_measure.csv", row.names = FALSE)
+
+# Table 1: standalone explained share ("alone")
+U |>
+  select(term, judge, alone) |>
+  pivot_wider(names_from = judge, values_from = alone) |>
+  mutate(across(where(is.numeric), \(x) round(x, 3)))
+
+# Table 2: leave-one-out drop from the full model ("unique")
+U |>
+  select(term, judge, unique) |>
+  pivot_wider(names_from = judge, values_from = unique) |>
+  mutate(across(where(is.numeric), \(x) round(x, 3)))
+```
+
+## 5. Anchored on the AI-vs-AI pairs
+
+To ensure that feature weights are not absorbing variance confounded with `human`, we fit `y ~ Δs + alt_model + (1 | target_id)` strictly on `B` pairs (`human == 0`, $n = 330$ pairs across 40 targets from 40 distinct stories, where `story_id` and `target_id` coincide) and project fixed-effect predictions (`re.form = NA`) out-of-domain onto `A_HA` and `A_HH` pairs. For each human condition, **share reproduced** is $(\overline{\hat{y}}_{\text{type}} - \overline{\hat{y}}_B) / (\overline{y}_{\text{type}} - \overline{y}_B)$, reported below alongside its 95% story-cluster bootstrap CI and the pair-level correlation `r_pred_obs` between predicted and observed log-odds. Because `B` comprises 40 targets and spans the round-1 vs. 2026 generator shift on surface punctuation/valence (Section 2), confidence intervals are wider and projections onto `A_HH` (where novelty gaps are near zero) hover around zero, whereas projections onto `A_HA` reproduce `15.5–22.0%` of the rejection with the 4 EMNLP markers (`9.6–22.4%` with all 12 measures).
+
+```{r b-anchored}
+ba_row <- list(
+  "EMNLP markers"   = c(A_HA = "ba_em1",  A_HH = "ba_em2"),
+  "surface"         = c(A_HA = "ba_sf1",  A_HH = "ba_sf2"),
+  "EMNLP + surface" = c(A_HA = "ba_all1", A_HH = "ba_all2")
+)
+
+# Train feature weights strictly on B pairs (where all 40 targets come from
+# 40 distinct stories, so story_id and target_id coincide)
+fit_B <- function(terms_rhs, B) {
+  f <- as.formula(paste("y ~", terms_rhs, "+ alt_model + (1 | target_id)"))
+  lmer(f, data = B, REML = TRUE, control = fit_ctrl)
+}
+BA <- imap_dfr(PZ, function(P, j) {
+  B <- filter(P, human == 0L)
+  imap_dfr(sets, function(fs, nm) {
+    m <- fit_B(rhs(fs), B)
+    pB <- mean(predict(m, newdata = B, re.form = NA))
+    yB <- mean(B$y)
+    H <- filter(P, human == 1L)
+    H$pred <- predict(m, newdata = H, re.form = NA)
+    H |>
+      group_by(type) |>
+      summarise(
+        observed = mean(y),
+        predicted = mean(pred),
+        r_pred_obs = cor(pred, y),
+        .groups = "drop"
+      ) |>
+      mutate(
+        judge = j,
+        features = nm,
+        share_reproduced = (predicted - pB) / (observed - yB),
+        lo = sapply(type, \(tp) ci_lo(j, ba_row[[nm]][[tp]])),
+        hi = sapply(type, \(tp) ci_hi(j, ba_row[[nm]][[tp]]))
+      )
+  })
+})
+write.csv(BA, "out/05_B_anchored.csv", row.names = FALSE)
+
+BA |>
+  transmute(
+    judge, features, type,
+    share_95ci = sprintf("%.3f [%.3f, %.3f]", share_reproduced, lo, hi),
+    r_pred_obs = round(r_pred_obs, 3)
+  )
+```
+
+## 6. HH against HA stories
+
+Splitting `human` into separate `A_HH` (`hh`) and `A_HA` (`ha`) indicators relative to `B` directly tests whether the much larger novelty gap in `A_HA` (+1.05 SD vs. +0.07 SD in `A_HH`) translates into greater attenuation. Across all four judges, the 12 measures explain **25–30%** of the `A_HA` penalty (with 95% bootstrap CIs bounded well above zero), compared to only **2–11%** of the `A_HH` penalty (whose 95% CIs all straddle zero), confirming that measurable novelty divergence accounts for a substantial fraction of `A_HA` rejection while `A_HH` rejection remains largely unexplained by these features.
+
+```{r hh-ha}
+# Separate baseline and adjusted penalties for A_HH and A_HA relative to B
+HH <- imap_dfr(PZ, function(P, j) {
+  m0 <- fixef(fit("hh + ha", P))
+  m1 <- fixef(fit(rhs("hh + ha", emnlp, surf), P))
+  tibble(
+    judge = j,
+    type = c("A_HA", "A_HH"),
+    gamma0 = m0[c("ha", "hh")],
+    gamma_measures = m1[c("ha", "hh")],
+    share = 1 - m1[c("ha", "hh")] / m0[c("ha", "hh")],
+    lo = c(ci_lo(j, "ha"), ci_lo(j, "hh")),
+    hi = c(ci_hi(j, "ha"), ci_hi(j, "hh"))
+  )
+})
+write.csv(HH, "out/06_hh_ha.csv", row.names = FALSE)
+
+HH |>
+  transmute(
+    judge, type,
+    gamma0 = round(gamma0, 3),
+    gamma_measures = round(gamma_measures, 3),
+    share_95ci = sprintf("%.3f [%.3f, %.3f]", share, lo, hi)
+  )
+```
+
+## 7. Robustness and the simple baseline
+
+We check sensitivity of the explained share ($1 - \gamma/\gamma_0$) across eight rows (two primary reference models and six sensitivity checks, shown as rows with judges as columns):
+
+- `main_EMNLP`: primary specification (`alt_model + (1 | story_id / target_id)`) with the 4 EMNLP markers.
+- `gemma12b_EMNLP`: replaces 31B novelty with 12B novelty (`d_novelty_g12b`).
+- `simple_len_freq`: minimal 2-feature surface baseline (`d_n_chars + d_zipf`).
+- `main_all_12`: primary specification with all 12 measures (`EMNLP + surface`).
+- `target_RE_only`: all 12 measures with a target-only random intercept `(1 | target_id)` and no `alt_model` fixed effects, verifying invariance to story nesting and generator controls.
+- `mundlak_within`: Mundlak within–between specification adding 12 target-mean covariates $\bar{\Delta}_j$ alongside $(\Delta_{ij} - \bar{\Delta}_j)$ to check whether pooling within- and between-target variation biases attenuation of the target-level `human` indicator (because 12 target-level means compete across 120 targets, individual judge estimates are noisier [`0.003–0.272`], but their cross-judge mean [`0.156`] aligns closely with `main_all_12` [`0.150–0.194`]).
+- `clip_001` and `clip_010`: primary 12-measure model under tighter (`0.001`) and wider (`0.01`) probability clipping bounds (affecting only `Jev 1.14`, since `Kev` probabilities never reach `[0.01, 0.99]`).
+
+```{r robustness}
+e12 <- c("d_novelty_g12b", emnlp[-1])
+simple <- c("d_n_chars", "d_zipf")
+all12 <- c(emnlp, surf)
+
+share_main <- function(P, fs) {
+  g0 <- fixef(fit("human", P))[["human"]]
+  1 - fixef(fit(rhs("human", fs), P))[["human"]] / g0
+}
+share_target_re <- function(P, fs) {
+  f0 <- y ~ human + (1 | target_id)
+  f1 <- as.formula(paste("y ~ human +", rhs(fs), "+ (1 | target_id)"))
+  1 - fixef(lmer(f1, P))[["human"]] / fixef(lmer(f0, P))[["human"]]
+}
+share_mundlak <- function(P, fs) {
+  Pm <- P |>
+    group_by(target_id) |>
+    mutate(across(all_of(fs), list(bar = mean), .names = "{.col}_bar")) |>
+    ungroup()
+  for (c in fs) Pm[[c]] <- Pm[[c]] - Pm[[paste0(c, "_bar")]]
+  bars <- paste0(fs, "_bar")
+  g0 <- fixef(fit("human", Pm))[["human"]]
+  1 - fixef(fit(rhs("human", fs, bars), Pm))[["human"]] / g0
+}
+share_clip <- function(P, fs, cl) {
+  Pc <- mutate(P, y = qlogis(pmin(pmax(p_real, cl), 1 - cl)))
+  share_main(Pc, fs)
+}
+
+RB <- imap_dfr(PZ, function(P, j) {
+  tibble(
+    judge = j,
+    main_EMNLP = share_main(P, emnlp),
+    gemma12b_EMNLP = share_main(P, e12),
+    simple_len_freq = share_main(P, simple),
+    main_all_12 = share_main(P, all12),
+    target_RE_only = share_target_re(P, all12),
+    mundlak_within = share_mundlak(P, all12),
+    clip_001 = share_clip(P, all12, 0.001),
+    clip_010 = share_clip(P, all12, 0.010)
+  )
+})
+write.csv(RB, "out/07_robustness.csv", row.names = FALSE)
+
+RB |>
+  pivot_longer(-judge, names_to = "specification", values_to = "share") |>
+  mutate(share = round(share, 3)) |>
+  pivot_wider(names_from = judge, values_from = share)
+```
+
+## 8. Summary for the paper
+
+The table below consolidates all headline metrics for the 4-page paper (with metrics as rows and judges as columns): target-level mean $P(\text{real})$ by condition (Section 1), unadjusted rejection $\gamma_0$ and pooled explained shares with 95% story-cluster bootstrap CIs (Section 3), split in-sample explained shares for `A_HA` vs. `A_HH` (Section 6), and out-of-domain B-anchored shares for `A_HA` vs. `A_HH` (Section 5).
+
+```{r summary}
+# Assemble compact judge-by-metric summary table with ASCII/PDF-safe labels
+S_wide <- desc |>
+  select(judge, type, P_real) |>
+  pivot_wider(
+    names_from = type, values_from = P_real, names_prefix = "P_real_"
+  ) |>
+  left_join(
+    main |>
+      filter(model == "none") |>
+      transmute(
+        judge,
+        gamma0 = b,
+        gamma0_str = sprintf("%.2f [%.2f, %.2f]", b, lo, hi)
+      ),
+    by = "judge"
+  ) |>
+  left_join(
+    main |>
+      filter(model != "none") |>
+      mutate(str = sprintf("%.3f [%.3f, %.3f]", share, share_lo, share_hi)) |>
+      select(judge, model, str) |>
+      pivot_wider(names_from = model, values_from = str),
+    by = "judge"
+  ) |>
+  left_join(
+    HH |>
+      mutate(str = sprintf("%.3f [%.3f, %.3f]", share, lo, hi)) |>
+      select(judge, type, str) |>
+      pivot_wider(
+        names_from = type, values_from = str, names_prefix = "insample_"
+      ),
+    by = "judge"
+  ) |>
+  left_join(
+    BA |>
+      filter(features == "EMNLP + surface") |>
+      mutate(str = sprintf("%.3f [%.3f, %.3f]", share_reproduced, lo, hi)) |>
+      select(judge, type, str) |>
+      pivot_wider(
+        names_from = type, values_from = str, names_prefix = "B_anchored_"
+      ),
+    by = "judge"
+  ) |>
+  arrange(match(judge, judges))
+
+write.csv(S_wide, "out/08_summary.csv", row.names = FALSE)
+
+S_disp <- S_wide |>
+  transmute(
+    judge,
+    `P(real): A_HA` = sprintf("%.3f", P_real_A_HA),
+    `P(real): A_HH` = sprintf("%.3f", P_real_A_HH),
+    `P(real): B` = sprintf("%.3f", P_real_B),
+    `Rejection gamma_0 [95% CI]` = gamma0_str,
+    `Share: EMNLP [95% CI]` = `EMNLP markers`,
+    `Share: surface [95% CI]` = surface,
+    `Share: EMNLP + surface [95% CI]` = `EMNLP + surface`,
+    `Share (EMNLP + surface): A_HA` = insample_A_HA,
+    `Share (EMNLP + surface): A_HH` = insample_A_HH,
+    `B-anchored (EMNLP + surface): A_HA` = B_anchored_A_HA,
+    `B-anchored (EMNLP + surface): A_HH` = B_anchored_A_HH
+  ) |>
+  pivot_longer(-judge, names_to = "metric", values_to = "val") |>
+  pivot_wider(names_from = judge, values_from = val)
+
+S_disp
+```
+
+```{r session}
+# Record R and core package versions for computational reproducibility
+sessionInfo()$R.version$version.string
+sapply(
+  c("lme4", "lmerTest", "arrow", "dplyr"),
+  \(p) as.character(packageVersion(p))
+)
+```

@@ -9,7 +9,7 @@ can matter to these models, so every item is scored under both orders, which giv
 
 Two item sets:
   frozen  the exact binary main trials in the frozen client lists (real turn vs the one main sample a reader sees);
-  pool    the real turn vs EVERY other usable sample of the same target (same generator model, QC passed, inside the
+  pool    the real turn vs EVERY other usable sample of the same target (non-original generator models, QC passed, inside the
           length caliper), so the judge's verdict on a target does not rest on one draw. Readers never see these.
 Simulated judge "respondents" take every frozen list like a participant (seeded order per trial, choice sampled from
 the probabilities for exactly that order). Rows follow `reception_trials_TEXT` with respondent_id = judge_<tag>_<run>.

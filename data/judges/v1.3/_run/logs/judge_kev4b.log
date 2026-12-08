@@ -1,0 +1,70 @@
+v1.3: 1129 items {'frozen': 1129}, 2400 frozen-list trial instances -> /work/12420199/penpal-reception/data/judges/v1.3/kev4b_window
+1129 requests, 2258 choice questions written to requests.jsonl
+  50/1129 requests
+  100/1129 requests
+  150/1129 requests
+  200/1129 requests
+  250/1129 requests
+  300/1129 requests
+  350/1129 requests
+  400/1129 requests
+  450/1129 requests
+  500/1129 requests
+  550/1129 requests
+  600/1129 requests
+  650/1129 requests
+  700/1129 requests
+  750/1129 requests
+  800/1129 requests
+  850/1129 requests
+  900/1129 requests
+  950/1129 requests
+  1000/1129 requests
+  1050/1129 requests
+  1100/1129 requests
+{
+ "mode": "run",
+ "tag": "kev4b",
+ "base_url": "http://localhost:8009",
+ "model": "kev-latest",
+ "served_model": [
+  "kev-latest"
+ ],
+ "context": "window",
+ "items": "frozen",
+ "instructions": "Which continuation do you think is best?",
+ "runs": 10,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.3637,
+   "share_above_half": 0.2,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.0001821658297558315
+  },
+  "A_HH": {
+   "mean": 0.3427,
+   "share_above_half": 0.1,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.8570244719740003e-07
+  },
+  "B": {
+   "mean": 0.5152,
+   "share_above_half": 0.575,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.42959050784338615
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.4099,
+   "gpt-5.5": 0.428,
+   "llama-4-maverick": 0.3843,
+   "qwen4-max": 0.406
+  }
+ },
+ "position_bias": {
+  "0": 0.5634,
+  "1": 0.4366
+ },
+ "order_sensitivity_mean_sd": 0.0682
+}

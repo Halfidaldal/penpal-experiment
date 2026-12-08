@@ -1,0 +1,54 @@
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1188 [00:00<04:21,  4.54it/s]Loading weights:   2%|▏         | 19/1188 [00:00<00:16, 71.08it/s]Loading weights:   3%|▎         | 34/1188 [00:00<00:12, 93.05it/s]Loading weights:   4%|▍         | 48/1188 [00:00<00:10, 105.27it/s]Loading weights:   6%|▋         | 75/1188 [00:00<00:07, 153.03it/s]Loading weights:   8%|▊         | 92/1188 [00:00<00:07, 146.61it/s]Loading weights:  10%|▉         | 117/1188 [00:00<00:06, 174.68it/s]Loading weights:  12%|█▏        | 144/1188 [00:01<00:05, 186.37it/s]Loading weights:  14%|█▍        | 164/1188 [00:01<00:05, 175.30it/s]Loading weights:  15%|█▌        | 182/1188 [00:01<00:06, 166.12it/s]Loading weights:  17%|█▋        | 199/1188 [00:01<00:06, 162.94it/s]Loading weights:  18%|█▊        | 216/1188 [00:01<00:06, 150.47it/s]Loading weights:  20%|█▉        | 233/1188 [00:01<00:06, 154.95it/s]Loading weights:  21%|██        | 249/1188 [00:01<00:06, 150.05it/s]Loading weights:  22%|██▏       | 265/1188 [00:01<00:06, 148.83it/s]Loading weights:  24%|██▎       | 282/1188 [00:01<00:06, 148.85it/s]Loading weights:  25%|██▌       | 297/1188 [00:02<00:06, 141.60it/s]Loading weights:  26%|██▋       | 312/1188 [00:02<00:06, 138.96it/s]Loading weights:  28%|██▊       | 332/1188 [00:02<00:05, 151.54it/s]Loading weights:  29%|██▉       | 348/1188 [00:02<00:05, 150.64it/s]Loading weights:  31%|███       | 365/1188 [00:02<00:05, 149.35it/s]Loading weights:  32%|███▏      | 380/1188 [00:02<00:05, 144.08it/s]Loading weights:  33%|███▎      | 395/1188 [00:02<00:05, 142.73it/s]Loading weights:  35%|███▍      | 415/1188 [00:02<00:04, 156.09it/s]Loading weights:  36%|███▋      | 431/1188 [00:02<00:05, 149.13it/s]Loading weights:  38%|███▊      | 448/1188 [00:03<00:04, 149.51it/s]Loading weights:  39%|███▉      | 464/1188 [00:03<00:05, 137.75it/s]Loading weights:  41%|████      | 490/1188 [00:03<00:04, 165.59it/s]Loading weights:  43%|████▎     | 507/1188 [00:03<00:04, 159.54it/s]Loading weights:  45%|████▍     | 531/1188 [00:03<00:03, 176.04it/s]Loading weights:  47%|████▋     | 555/1188 [00:03<00:03, 192.53it/s]Loading weights:  48%|████▊     | 575/1188 [00:03<00:03, 178.13it/s]Loading weights:  51%|█████     | 600/1188 [00:03<00:03, 191.80it/s]Loading weights:  53%|█████▎    | 624/1188 [00:04<00:02, 204.81it/s]Loading weights:  54%|█████▍    | 645/1188 [00:04<00:02, 197.80it/s]Loading weights:  56%|█████▌    | 666/1188 [00:04<00:02, 186.62it/s]Loading weights:  58%|█████▊    | 690/1188 [00:04<00:02, 199.76it/s]Loading weights:  60%|██████    | 713/1188 [00:04<00:02, 200.48it/s]Loading weights:  62%|██████▏   | 739/1188 [00:04<00:02, 214.16it/s]Loading weights:  64%|██████▍   | 761/1188 [00:04<00:02, 196.50it/s]Loading weights:  66%|██████▌   | 782/1188 [00:04<00:02, 195.89it/s]Loading weights:  68%|██████▊   | 808/1188 [00:04<00:01, 206.22it/s]Loading weights:  70%|██████▉   | 829/1188 [00:05<00:01, 194.74it/s]Loading weights: 100%|██████████| 1188/1188 [00:05<00:00, 231.17it/s]
+v1.3: 1129 items, 2258 prompts, google/gemma-4-31B (plain) -> /work/12420199/penpal-reception/data/judges/v1.3/gemma4-31b-base_plain
+  16/2258 prompts, 1s
+  336/2258 prompts, 8s
+  656/2258 prompts, 16s
+  976/2258 prompts, 23s
+  1296/2258 prompts, 30s
+  1616/2258 prompts, 37s
+  1936/2258 prompts, 45s
+  2256/2258 prompts, 52s
+{
+ "judge": "choice_prompt",
+ "tag": "gemma4-31b-base",
+ "model": "google/gemma-4-31B",
+ "revision": null,
+ "format": "plain",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.9578,
+ "letter_mass_p05": 0.9275,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.3759,
+   "share_above_half": 0.05,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.4933903003111482e-09
+  },
+  "A_HH": {
+   "mean": 0.3807,
+   "share_above_half": 0.025,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 7.457856554538012e-11
+  },
+  "B": {
+   "mean": 0.4983,
+   "share_above_half": 0.5,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.0
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.419,
+   "gpt-5.5": 0.4137,
+   "llama-4-maverick": 0.4171,
+   "qwen4-max": 0.4235
+  }
+ },
+ "position_bias": {
+  "0": 0.5456,
+  "1": 0.4544
+ },
+ "order_sensitivity_mean_sd": 0.0653
+}

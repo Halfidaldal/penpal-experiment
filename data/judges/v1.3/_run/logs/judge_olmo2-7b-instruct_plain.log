@@ -1,0 +1,50 @@
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   0%|          | 1/355 [00:00<00:38,  9.12it/s]Loading weights:  10%|▉         | 35/355 [00:00<00:01, 192.93it/s]Loading weights:  17%|█▋        | 60/355 [00:00<00:01, 209.20it/s]Loading weights:  27%|██▋       | 97/355 [00:00<00:00, 266.91it/s]Loading weights:  39%|███▊      | 137/355 [00:00<00:00, 308.64it/s]Loading weights:  48%|████▊     | 170/355 [00:00<00:00, 311.55it/s]Loading weights:  57%|█████▋    | 202/355 [00:00<00:00, 294.25it/s]Loading weights:  69%|██████▊   | 244/355 [00:00<00:00, 331.26it/s]Loading weights:  78%|███████▊  | 278/355 [00:00<00:00, 316.08it/s]Loading weights:  88%|████████▊ | 311/355 [00:01<00:00, 298.72it/s]Loading weights:  97%|█████████▋| 344/355 [00:01<00:00, 302.92it/s]Loading weights: 100%|██████████| 355/355 [00:01<00:00, 289.13it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-1124-7B-Instruct (plain) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-7b-instruct_plain
+  32/2258 prompts, 0s
+  672/2258 prompts, 4s
+  1312/2258 prompts, 8s
+  1952/2258 prompts, 12s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-7b-instruct",
+ "model": "allenai/OLMo-2-1124-7B-Instruct",
+ "revision": null,
+ "format": "plain",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.9795,
+ "letter_mass_p05": 0.9045,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.4038,
+   "share_above_half": 0.275,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.006426576095691416
+  },
+  "A_HH": {
+   "mean": 0.4093,
+   "share_above_half": 0.25,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.0022214337732293643
+  },
+  "B": {
+   "mean": 0.5271,
+   "share_above_half": 0.55,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.6358280026288412
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.4449,
+   "gpt-5.5": 0.4592,
+   "llama-4-maverick": 0.4191,
+   "qwen4-max": 0.4633
+  }
+ },
+ "position_bias": {
+  "0": 0.4376,
+  "1": 0.5624
+ },
+ "order_sensitivity_mean_sd": 0.1282
+}

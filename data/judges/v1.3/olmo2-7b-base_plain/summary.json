@@ -8,40 +8,40 @@
  "question": "Which continuation do you think is best?",
  "runs": 10,
  "letter_mass_mean": 0.9941,
- "letter_mass_p05": 0.9908,
+ "letter_mass_p05": 0.9909,
  "n_items": 1129,
  "n_targets": 120,
  "p_real_frozen": {
   "A_HA": {
-   "mean": 0.4652,
-   "share_above_half": 0.375,
+   "mean": 0.4654,
+   "share_above_half": 0.35,
    "n_targets": 40,
-   "sign_test_p_vs_half": 0.1538599441628321
+   "sign_test_p_vs_half": 0.0806904677519924
   },
   "A_HH": {
-   "mean": 0.4632,
+   "mean": 0.4631,
    "share_above_half": 0.25,
    "n_targets": 40,
    "sign_test_p_vs_half": 0.0022214337732293643
   },
   "B": {
-   "mean": 0.5189,
+   "mean": 0.5192,
    "share_above_half": 0.65,
    "n_targets": 40,
    "sign_test_p_vs_half": 0.0806904677519924
   },
   "by_generator_model": {
    "claude-sonnet-5-5": 0.4857,
-   "gpt-5.5": 0.4674,
+   "gpt-5.5": 0.4676,
    "llama-4-maverick": 0.4832,
-   "qwen4-max": 0.494
+   "qwen4-max": 0.4944
   }
  },
  "position_bias": {
-  "0": 0.4746,
-  "1": 0.5254
+  "0": 0.4747,
+  "1": 0.5253
  },
- "order_sensitivity_mean_sd": 0.0457,
+ "order_sensitivity_mean_sd": 0.0456,
  "per_target": [
   {
    "target_id": "T000",
@@ -49,7 +49,7 @@
    "gen_main": "1",
    "llm_type": "3",
    "story_id": "conv_006cb479-ccd3-40d1-83fb-4b614573f636",
-   "p_real_frozen": 0.2992,
+   "p_real_frozen": 0.2977,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -60,7 +60,7 @@
    "gen_main": "3",
    "llm_type": "2",
    "story_id": "conv_07ec1a21-00a8-494b-9747-ef2f719abd5a",
-   "p_real_frozen": 0.5103,
+   "p_real_frozen": 0.509,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -71,7 +71,7 @@
    "gen_main": "4",
    "llm_type": "3",
    "story_id": "conv_11293fd2-d757-471f-8e2e-783542167a8e",
-   "p_real_frozen": 0.4901,
+   "p_real_frozen": 0.4926,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -82,7 +82,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_155f7493-3058-435d-a672-40e7e8ec213a",
-   "p_real_frozen": 0.4343,
+   "p_real_frozen": 0.4358,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -104,7 +104,7 @@
    "gen_main": "3",
    "llm_type": "4",
    "story_id": "conv_1bb594f6-281e-43c0-aad7-d82e4a2ab88d",
-   "p_real_frozen": 0.486,
+   "p_real_frozen": 0.4871,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -115,7 +115,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_20c3db22-5b6d-42fa-bdee-f1e1a84fe6e8",
-   "p_real_frozen": 0.44,
+   "p_real_frozen": 0.4404,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -126,7 +126,7 @@
    "gen_main": "3",
    "llm_type": "2",
    "story_id": "conv_29031421-8265-472f-b4ce-f147dd80edca",
-   "p_real_frozen": 0.4525,
+   "p_real_frozen": 0.4521,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -137,7 +137,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_2ce635fa-cb6c-424f-9565-859a944eed92",
-   "p_real_frozen": 0.4608,
+   "p_real_frozen": 0.4637,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -148,7 +148,7 @@
    "gen_main": "1",
    "llm_type": "3",
    "story_id": "conv_328804bd-df9e-47da-ad43-e4da646b9ceb",
-   "p_real_frozen": 0.4854,
+   "p_real_frozen": 0.4855,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -159,7 +159,7 @@
    "gen_main": "2",
    "llm_type": "3",
    "story_id": "conv_33502e38-922d-4e7d-a252-ab236947c3d2",
-   "p_real_frozen": 0.4605,
+   "p_real_frozen": 0.461,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -170,7 +170,7 @@
    "gen_main": "3",
    "llm_type": "4",
    "story_id": "conv_396737da-f9a2-4564-9edf-3712ef73724d",
-   "p_real_frozen": 0.5118,
+   "p_real_frozen": 0.5126,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -181,7 +181,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_3c43f51a-ffcf-4161-8d6d-b76bf669acb6",
-   "p_real_frozen": 0.5611,
+   "p_real_frozen": 0.562,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -192,7 +192,7 @@
    "gen_main": "3",
    "llm_type": "2",
    "story_id": "conv_41180468-5036-4f69-af66-b7465bcb7316",
-   "p_real_frozen": 0.4397,
+   "p_real_frozen": 0.4385,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -203,7 +203,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_412eb7ca-cafa-4e38-8b2d-0a40272af090",
-   "p_real_frozen": 0.5098,
+   "p_real_frozen": 0.5101,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -214,7 +214,7 @@
    "gen_main": "1",
    "llm_type": "3",
    "story_id": "conv_491b62e9-789d-4b72-b887-557f2ccffc18",
-   "p_real_frozen": 0.5247,
+   "p_real_frozen": 0.5229,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -225,7 +225,7 @@
    "gen_main": "2",
    "llm_type": "4",
    "story_id": "conv_58838068-7cd4-4f6c-b158-aabb542ab4b9",
-   "p_real_frozen": 0.4284,
+   "p_real_frozen": 0.4273,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -236,7 +236,7 @@
    "gen_main": "3",
    "llm_type": "4",
    "story_id": "conv_58c2f2e6-db2a-406d-9bc9-04aaf1b0c35a",
-   "p_real_frozen": 0.5544,
+   "p_real_frozen": 0.5546,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -247,7 +247,7 @@
    "gen_main": "1",
    "llm_type": "2",
    "story_id": "conv_61dd4f08-b460-4c98-8368-fb09762cbe5e",
-   "p_real_frozen": 0.3412,
+   "p_real_frozen": 0.342,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -258,7 +258,7 @@
    "gen_main": "3",
    "llm_type": "2",
    "story_id": "conv_62a271e6-a272-4e74-9d10-2dc0c15c530f",
-   "p_real_frozen": 0.4492,
+   "p_real_frozen": 0.4521,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -269,7 +269,7 @@
    "gen_main": "4",
    "llm_type": "1",
    "story_id": "conv_6910e16399d48194987708b3589ca9eb0edd24df36992831",
-   "p_real_frozen": 0.3834,
+   "p_real_frozen": 0.3853,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -280,7 +280,7 @@
    "gen_main": "2",
    "llm_type": "1",
    "story_id": "conv_69120b0be9a881908567c1dfa912a6d90a309a13d5ea8eef",
-   "p_real_frozen": 0.3974,
+   "p_real_frozen": 0.3988,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -291,7 +291,7 @@
    "gen_main": "3",
    "llm_type": "1",
    "story_id": "conv_6912d3d2074c8197adc6c9e56408225c0a4f5cb536497774",
-   "p_real_frozen": 0.3938,
+   "p_real_frozen": 0.393,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -302,7 +302,7 @@
    "gen_main": "4",
    "llm_type": "1",
    "story_id": "conv_69160b265818819398e86c4bd8abc0080d0aba9e942fed0d",
-   "p_real_frozen": 0.4163,
+   "p_real_frozen": 0.4167,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -313,7 +313,7 @@
    "gen_main": "2",
    "llm_type": "1",
    "story_id": "conv_691b6cdacf7881969d8f99f8456a61890249fb5f6bbd90ca",
-   "p_real_frozen": 0.4216,
+   "p_real_frozen": 0.4224,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -324,7 +324,7 @@
    "gen_main": "3",
    "llm_type": "1",
    "story_id": "conv_691b7e95a50c8195930023ad653f234c0f03c18c9e706226",
-   "p_real_frozen": 0.5018,
+   "p_real_frozen": 0.4997,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -335,7 +335,7 @@
    "gen_main": "4",
    "llm_type": "1",
    "story_id": "conv_691dc7c061d8819797504b613ba6691208409e48769ea891",
-   "p_real_frozen": 0.5346,
+   "p_real_frozen": 0.5351,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -346,7 +346,7 @@
    "gen_main": "2",
    "llm_type": "1",
    "story_id": "conv_691f065bc31481969cdbdc53f0ca1d3b03f44f568e358927",
-   "p_real_frozen": 0.3652,
+   "p_real_frozen": 0.3657,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -357,7 +357,7 @@
    "gen_main": "3",
    "llm_type": "1",
    "story_id": "conv_691f06855a5c819598fe92033194bb530743467f5002fa62",
-   "p_real_frozen": 0.5024,
+   "p_real_frozen": 0.5021,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -368,7 +368,7 @@
    "gen_main": "4",
    "llm_type": "1",
    "story_id": "conv_6981ccf5d5f4819394bcd7bad4d79b14001ace58e9b20b81",
-   "p_real_frozen": 0.5725,
+   "p_real_frozen": 0.5718,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -379,7 +379,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_6c680e8e-2455-4bdf-b4cd-fe6c409f373a",
-   "p_real_frozen": 0.4232,
+   "p_real_frozen": 0.4237,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -390,7 +390,7 @@
    "gen_main": "2",
    "llm_type": "3",
    "story_id": "conv_72037685-9437-4960-b9a0-5f77d2a71e41",
-   "p_real_frozen": 0.5653,
+   "p_real_frozen": 0.565,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -401,7 +401,7 @@
    "gen_main": "4",
    "llm_type": "3",
    "story_id": "conv_7e08bac1-7465-447d-a732-40dad23fa383",
-   "p_real_frozen": 0.4706,
+   "p_real_frozen": 0.4719,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -412,7 +412,7 @@
    "gen_main": "1",
    "llm_type": "3",
    "story_id": "conv_9a9b4068-5437-4eac-9cbd-738309827685",
-   "p_real_frozen": 0.4587,
+   "p_real_frozen": 0.4573,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -423,7 +423,7 @@
    "gen_main": "3",
    "llm_type": "2",
    "story_id": "conv_a0840d98-89b5-4206-b414-e9820d9a99b2",
-   "p_real_frozen": 0.5428,
+   "p_real_frozen": 0.5443,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -434,7 +434,7 @@
    "gen_main": "4",
    "llm_type": "3",
    "story_id": "conv_b306d0b7-35f0-495e-a3e0-5818c3ae060c",
-   "p_real_frozen": 0.4816,
+   "p_real_frozen": 0.4828,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -456,7 +456,7 @@
    "gen_main": "2",
    "llm_type": "4",
    "story_id": "conv_d87daedd-9490-4de9-8d2a-d33777567187",
-   "p_real_frozen": 0.5498,
+   "p_real_frozen": 0.5483,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -467,7 +467,7 @@
    "gen_main": "3",
    "llm_type": "4",
    "story_id": "conv_da1c7ee9-2479-4f47-94bc-db9161a6e88c",
-   "p_real_frozen": 0.519,
+   "p_real_frozen": 0.5182,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -478,7 +478,7 @@
    "gen_main": "1",
    "llm_type": "2",
    "story_id": "conv_e73d720a-ff86-4c9b-b988-d6cc879215d9",
-   "p_real_frozen": 0.504,
+   "p_real_frozen": 0.502,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -500,7 +500,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "599Km2RY5nTNKI7vG2Wb",
-   "p_real_frozen": 0.4185,
+   "p_real_frozen": 0.4177,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -511,7 +511,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "6Jv806AoPWPYePMobUvx",
-   "p_real_frozen": 0.4526,
+   "p_real_frozen": 0.452,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -522,7 +522,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "6Jv806AoPWPYePMobUvx",
-   "p_real_frozen": 0.4318,
+   "p_real_frozen": 0.4301,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -533,7 +533,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "7wPRj5Wbc26nlx60LUT5",
-   "p_real_frozen": 0.498,
+   "p_real_frozen": 0.4973,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -544,7 +544,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "9MYVXy4Nms9gfR1DI7NA",
-   "p_real_frozen": 0.523,
+   "p_real_frozen": 0.522,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -555,7 +555,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "D8kJXS3suDI2tltssVgN",
-   "p_real_frozen": 0.4414,
+   "p_real_frozen": 0.4416,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -566,7 +566,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "EVPkCWSrT9SwL38W9Zuk",
-   "p_real_frozen": 0.3918,
+   "p_real_frozen": 0.3914,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -577,7 +577,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "FTAeksA8Y0QOBPW6kxWX",
-   "p_real_frozen": 0.4985,
+   "p_real_frozen": 0.4975,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -588,7 +588,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "INnauEosv25woOCrBRDi",
-   "p_real_frozen": 0.3161,
+   "p_real_frozen": 0.3155,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -599,7 +599,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "INnauEosv25woOCrBRDi",
-   "p_real_frozen": 0.5211,
+   "p_real_frozen": 0.5202,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -610,7 +610,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "JFI8cNwhGfRT2Jd6JUd0",
-   "p_real_frozen": 0.4334,
+   "p_real_frozen": 0.4309,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -621,7 +621,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "JFI8cNwhGfRT2Jd6JUd0",
-   "p_real_frozen": 0.4418,
+   "p_real_frozen": 0.442,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -632,7 +632,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "JYZ6dAbVtTCZL8fZXM8s",
-   "p_real_frozen": 0.5067,
+   "p_real_frozen": 0.5061,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -643,7 +643,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "JYZ6dAbVtTCZL8fZXM8s",
-   "p_real_frozen": 0.4438,
+   "p_real_frozen": 0.4453,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -654,7 +654,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "NSZE9lXnuxIl0ZT4gRoy",
-   "p_real_frozen": 0.4794,
+   "p_real_frozen": 0.4807,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -665,7 +665,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "NSZE9lXnuxIl0ZT4gRoy",
-   "p_real_frozen": 0.4654,
+   "p_real_frozen": 0.4665,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -676,7 +676,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "OdyHy12i4PsBZkM4jjdC",
-   "p_real_frozen": 0.5743,
+   "p_real_frozen": 0.5737,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -687,7 +687,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "P1SZ3AZnoi1oqt5EbYh5",
-   "p_real_frozen": 0.4441,
+   "p_real_frozen": 0.4437,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -698,7 +698,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "Pzb5I6nhg196AWLpukmz",
-   "p_real_frozen": 0.4814,
+   "p_real_frozen": 0.4823,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -709,7 +709,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "RGwAQvKrGEfTj8ym6lju",
-   "p_real_frozen": 0.3618,
+   "p_real_frozen": 0.3611,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -720,7 +720,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "Tf1TksJV6vLRqvWrSi52",
-   "p_real_frozen": 0.4807,
+   "p_real_frozen": 0.481,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -731,7 +731,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "ULRAMZF7ra0i53A9w3Gv",
-   "p_real_frozen": 0.4246,
+   "p_real_frozen": 0.4263,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -742,7 +742,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "ULRAMZF7ra0i53A9w3Gv",
-   "p_real_frozen": 0.5399,
+   "p_real_frozen": 0.5382,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -753,7 +753,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "WXfjYvL0j5iHL8rllFn1",
-   "p_real_frozen": 0.4521,
+   "p_real_frozen": 0.4496,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -764,7 +764,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "WYnhagFwtR0bJ9vucGsm",
-   "p_real_frozen": 0.3661,
+   "p_real_frozen": 0.3666,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -775,7 +775,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "WYnhagFwtR0bJ9vucGsm",
-   "p_real_frozen": 0.517,
+   "p_real_frozen": 0.5173,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -786,7 +786,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "YprMqddWHK39musGQ4si",
-   "p_real_frozen": 0.5606,
+   "p_real_frozen": 0.5631,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -797,7 +797,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "bF3wySQHXxUL66FkpR9w",
-   "p_real_frozen": 0.4353,
+   "p_real_frozen": 0.4371,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -808,7 +808,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "fIf2ccAs4ZpVTP7BBoxp",
-   "p_real_frozen": 0.4576,
+   "p_real_frozen": 0.4583,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -819,7 +819,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "fcEeCffFk5SmTIeQXKQN",
-   "p_real_frozen": 0.507,
+   "p_real_frozen": 0.508,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -830,7 +830,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "h9mEvTqoZyrUb6cj1fxu",
-   "p_real_frozen": 0.4245,
+   "p_real_frozen": 0.4231,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -841,7 +841,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "hPlwWqqkemjjNa4Ny4nr",
-   "p_real_frozen": 0.5442,
+   "p_real_frozen": 0.547,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -852,7 +852,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "noaceHjzkirRMoHnkT4V",
-   "p_real_frozen": 0.4923,
+   "p_real_frozen": 0.4921,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -863,7 +863,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "qVjn3NBZDrc5qwoYuKfa",
-   "p_real_frozen": 0.4795,
+   "p_real_frozen": 0.4798,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -874,7 +874,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "r47jfYG4ULZMEexvVeqs",
-   "p_real_frozen": 0.509,
+   "p_real_frozen": 0.5087,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -885,7 +885,7 @@
    "gen_main": "2",
    "llm_type": NaN,
    "story_id": "r47jfYG4ULZMEexvVeqs",
-   "p_real_frozen": 0.3727,
+   "p_real_frozen": 0.3707,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -896,7 +896,7 @@
    "gen_main": "3",
    "llm_type": NaN,
    "story_id": "uSUBQk0ZgGhDzjY8qQwb",
-   "p_real_frozen": 0.4465,
+   "p_real_frozen": 0.4479,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -907,7 +907,7 @@
    "gen_main": "4",
    "llm_type": NaN,
    "story_id": "vtVEZIgMKoEkI6hoyJnd",
-   "p_real_frozen": 0.497,
+   "p_real_frozen": 0.4977,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -918,7 +918,7 @@
    "gen_main": "1",
    "llm_type": NaN,
    "story_id": "xmFgQW5bh6PcMW6uXdYJ",
-   "p_real_frozen": 0.4287,
+   "p_real_frozen": 0.4292,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -929,7 +929,7 @@
    "gen_main": "1",
    "llm_type": "2",
    "story_id": "conv_07ec1a21-00a8-494b-9747-ef2f719abd5a",
-   "p_real_frozen": 0.4369,
+   "p_real_frozen": 0.4383,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -940,7 +940,7 @@
    "gen_main": "2",
    "llm_type": "3",
    "story_id": "conv_0bb56093-3033-4615-bb70-ebfa4135589a",
-   "p_real_frozen": 0.5409,
+   "p_real_frozen": 0.5405,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -951,7 +951,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_193bbf9f-e759-475a-ae86-76613053567a",
-   "p_real_frozen": 0.4324,
+   "p_real_frozen": 0.4313,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -973,7 +973,7 @@
    "gen_main": "2",
    "llm_type": "4",
    "story_id": "conv_23ed55f8-cc91-439f-8c8e-e24f66457596",
-   "p_real_frozen": 0.5232,
+   "p_real_frozen": 0.5242,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -984,7 +984,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_2ce635fa-cb6c-424f-9565-859a944eed92",
-   "p_real_frozen": 0.4813,
+   "p_real_frozen": 0.4818,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -995,7 +995,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_2f306db5-d066-4651-b17c-762d7f601570",
-   "p_real_frozen": 0.4879,
+   "p_real_frozen": 0.4863,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -1006,7 +1006,7 @@
    "gen_main": "2",
    "llm_type": "3",
    "story_id": "conv_328804bd-df9e-47da-ad43-e4da646b9ceb",
-   "p_real_frozen": 0.5377,
+   "p_real_frozen": 0.5382,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1017,7 +1017,7 @@
    "gen_main": "3",
    "llm_type": "4",
    "story_id": "conv_396737da-f9a2-4564-9edf-3712ef73724d",
-   "p_real_frozen": 0.5614,
+   "p_real_frozen": 0.561,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -1028,7 +1028,7 @@
    "gen_main": "1",
    "llm_type": "2",
    "story_id": "conv_3c5b888e-d991-4bce-adad-5584923b75b5",
-   "p_real_frozen": 0.4538,
+   "p_real_frozen": 0.4544,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -1039,7 +1039,7 @@
    "gen_main": "2",
    "llm_type": "4",
    "story_id": "conv_40197f84-33aa-433b-93b1-045691051ebc",
-   "p_real_frozen": 0.5524,
+   "p_real_frozen": 0.5527,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1050,7 +1050,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_412eb7ca-cafa-4e38-8b2d-0a40272af090",
-   "p_real_frozen": 0.45,
+   "p_real_frozen": 0.4505,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1061,7 +1061,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_47df141a-738b-422a-8ad6-f222255c695e",
-   "p_real_frozen": 0.577,
+   "p_real_frozen": 0.5773,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -1072,7 +1072,7 @@
    "gen_main": "2",
    "llm_type": "3",
    "story_id": "conv_49c214f3-8828-46e2-b76b-6c4f3ccaf016",
-   "p_real_frozen": 0.6332,
+   "p_real_frozen": 0.6335,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1083,7 +1083,7 @@
    "gen_main": "3",
    "llm_type": "4",
    "story_id": "conv_4d1bd73a-bbc9-4e37-8ba0-3cdd7adbc66a",
-   "p_real_frozen": 0.4378,
+   "p_real_frozen": 0.437,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -1094,7 +1094,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_58838068-7cd4-4f6c-b158-aabb542ab4b9",
-   "p_real_frozen": 0.5034,
+   "p_real_frozen": 0.5062,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -1116,7 +1116,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_5e234f25-eb78-4ec3-8113-c66645149ddc",
-   "p_real_frozen": 0.5364,
+   "p_real_frozen": 0.539,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1127,7 +1127,7 @@
    "gen_main": "1",
    "llm_type": "3",
    "story_id": "conv_5f17f002-84ad-4315-8c69-20ec83de1223",
-   "p_real_frozen": 0.5343,
+   "p_real_frozen": 0.535,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -1138,7 +1138,7 @@
    "gen_main": "3",
    "llm_type": "2",
    "story_id": "conv_62a271e6-a272-4e74-9d10-2dc0c15c530f",
-   "p_real_frozen": 0.4492,
+   "p_real_frozen": 0.4515,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -1149,7 +1149,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_6419c979-eb60-46a6-8770-2c3a25c7e2b3",
-   "p_real_frozen": 0.5696,
+   "p_real_frozen": 0.5673,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1160,7 +1160,7 @@
    "gen_main": "2",
    "llm_type": "1",
    "story_id": "conv_68f8cb66e7d0819089538cdf28e940fb0be0c7c5bc28f178",
-   "p_real_frozen": 0.5186,
+   "p_real_frozen": 0.5179,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1171,7 +1171,7 @@
    "gen_main": "3",
    "llm_type": "1",
    "story_id": "conv_691249fd97308197b06e97ca5d649f45080645ae33d1bf00",
-   "p_real_frozen": 0.5828,
+   "p_real_frozen": 0.5841,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -1182,7 +1182,7 @@
    "gen_main": "4",
    "llm_type": "1",
    "story_id": "conv_691b6cdacf7881969d8f99f8456a61890249fb5f6bbd90ca",
-   "p_real_frozen": 0.5186,
+   "p_real_frozen": 0.5184,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1204,7 +1204,7 @@
    "gen_main": "3",
    "llm_type": "1",
    "story_id": "conv_691dc7c061d8819797504b613ba6691208409e48769ea891",
-   "p_real_frozen": 0.5662,
+   "p_real_frozen": 0.5666,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -1215,7 +1215,7 @@
    "gen_main": "4",
    "llm_type": "1",
    "story_id": "conv_691e9e26b7688197a86e51a9d9a7dfe1052dd4511749a606",
-   "p_real_frozen": 0.5581,
+   "p_real_frozen": 0.5573,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1226,7 +1226,7 @@
    "gen_main": "2",
    "llm_type": "1",
    "story_id": "conv_691f065bc31481969cdbdc53f0ca1d3b03f44f568e358927",
-   "p_real_frozen": 0.503,
+   "p_real_frozen": 0.5062,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1237,7 +1237,7 @@
    "gen_main": "3",
    "llm_type": "1",
    "story_id": "conv_691f696d0b348190810494e2c5d82fee08324043d78ba0f7",
-   "p_real_frozen": 0.5006,
+   "p_real_frozen": 0.5011,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -1248,7 +1248,7 @@
    "gen_main": "4",
    "llm_type": "1",
    "story_id": "conv_6981ccf5d5f4819394bcd7bad4d79b14001ace58e9b20b81",
-   "p_real_frozen": 0.4972,
+   "p_real_frozen": 0.4977,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1259,7 +1259,7 @@
    "gen_main": "2",
    "llm_type": "1",
    "story_id": "conv_69a0753fc5d08196aa37099ec6c65b69083687b3e71b94b5",
-   "p_real_frozen": 0.6,
+   "p_real_frozen": 0.5995,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1270,7 +1270,7 @@
    "gen_main": "3",
    "llm_type": "2",
    "story_id": "conv_7511f98b-bb77-4bdc-926f-c26121dc147b",
-   "p_real_frozen": 0.5633,
+   "p_real_frozen": 0.5617,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "llama-4-maverick"
@@ -1281,7 +1281,7 @@
    "gen_main": "4",
    "llm_type": "2",
    "story_id": "conv_837faa43-c6e5-4221-9368-e8076f56d5fb",
-   "p_real_frozen": 0.4996,
+   "p_real_frozen": 0.4989,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1292,7 +1292,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_90ea40da-2853-405a-9c2f-a22e77888401",
-   "p_real_frozen": 0.6004,
+   "p_real_frozen": 0.6031,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -1303,7 +1303,7 @@
    "gen_main": "2",
    "llm_type": "3",
    "story_id": "conv_b306d0b7-35f0-495e-a3e0-5818c3ae060c",
-   "p_real_frozen": 0.5506,
+   "p_real_frozen": 0.5503,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1314,7 +1314,7 @@
    "gen_main": "4",
    "llm_type": "3",
    "story_id": "conv_c576a2b8-4944-4966-b836-5a4fde76260f",
-   "p_real_frozen": 0.609,
+   "p_real_frozen": 0.6113,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1325,7 +1325,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_ccb90f8d-d4bb-406e-83e9-b91ac0615cac",
-   "p_real_frozen": 0.4623,
+   "p_real_frozen": 0.4622,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"
@@ -1336,7 +1336,7 @@
    "gen_main": "2",
    "llm_type": "3",
    "story_id": "conv_e335739c-0072-4945-8fe4-457a04c0997b",
-   "p_real_frozen": 0.4329,
+   "p_real_frozen": 0.4335,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "claude-sonnet-5-5"
@@ -1347,7 +1347,7 @@
    "gen_main": "4",
    "llm_type": "3",
    "story_id": "conv_f5028a6e-05a3-4757-84d0-491a6f400c24",
-   "p_real_frozen": 0.4779,
+   "p_real_frozen": 0.4764,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "qwen4-max"
@@ -1358,7 +1358,7 @@
    "gen_main": "1",
    "llm_type": "4",
    "story_id": "conv_fe95c724-f91e-4a17-8400-9bfbdf9218ec",
-   "p_real_frozen": 0.501,
+   "p_real_frozen": 0.5013,
    "p_real_pool": NaN,
    "n_pool": NaN,
    "gen_model": "gpt-5.5"

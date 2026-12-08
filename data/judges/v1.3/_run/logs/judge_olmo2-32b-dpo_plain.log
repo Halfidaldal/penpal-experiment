@@ -1,0 +1,55 @@
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:59<12:58, 59.89s/it]Fetching 14 files:  14%|█▍        | 2/14 [01:00<04:59, 24.93s/it]Fetching 14 files:  29%|██▊       | 4/14 [01:00<01:33,  9.39s/it]Fetching 14 files:  43%|████▎     | 6/14 [01:01<00:40,  5.08s/it]Fetching 14 files:  50%|█████     | 7/14 [01:01<00:26,  3.83s/it]Fetching 14 files:  57%|█████▋    | 8/14 [01:02<00:18,  3.03s/it]Fetching 14 files:  64%|██████▍   | 9/14 [01:12<00:25,  5.10s/it]Fetching 14 files:  71%|███████▏  | 10/14 [02:23<01:34, 23.54s/it]Fetching 14 files:  79%|███████▊  | 11/14 [02:23<00:50, 16.96s/it]Fetching 14 files:  86%|████████▌ | 12/14 [02:24<00:24, 12.16s/it]Fetching 14 files:  93%|█████████▎| 13/14 [02:25<00:08,  8.86s/it]Fetching 14 files: 100%|██████████| 14/14 [02:26<00:00,  6.56s/it]Fetching 14 files: 100%|██████████| 14/14 [02:26<00:00, 10.45s/it]
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 3/707 [00:00<00:25, 27.45it/s]Loading weights:   4%|▎         | 25/707 [00:00<00:05, 131.20it/s]Loading weights:   7%|▋         | 47/707 [00:00<00:03, 166.75it/s]Loading weights:  10%|▉         | 69/707 [00:00<00:03, 183.16it/s]Loading weights:  13%|█▎        | 91/707 [00:00<00:03, 192.29it/s]Loading weights:  16%|█▌        | 113/707 [00:00<00:03, 191.46it/s]Loading weights:  19%|█▉        | 133/707 [00:00<00:03, 190.94it/s]Loading weights:  22%|██▏       | 153/707 [00:00<00:03, 181.18it/s]Loading weights:  24%|██▍       | 172/707 [00:00<00:03, 175.34it/s]Loading weights:  27%|██▋       | 191/707 [00:01<00:02, 177.42it/s]Loading weights:  30%|██▉       | 212/707 [00:01<00:02, 183.73it/s]Loading weights:  33%|███▎      | 231/707 [00:01<00:02, 184.80it/s]Loading weights:  35%|███▌      | 250/707 [00:01<00:02, 176.94it/s]Loading weights:  38%|███▊      | 268/707 [00:01<00:02, 177.75it/s]Loading weights:  41%|████      | 290/707 [00:01<00:02, 186.19it/s]Loading weights:  44%|████▍     | 312/707 [00:01<00:02, 193.36it/s]Loading weights:  47%|████▋     | 334/707 [00:01<00:01, 191.27it/s]Loading weights:  50%|█████     | 355/707 [00:01<00:01, 193.41it/s]Loading weights:  53%|█████▎    | 375/707 [00:02<00:01, 193.74it/s]Loading weights:  56%|█████▌    | 395/707 [00:02<00:01, 184.70it/s]Loading weights:  59%|█████▊    | 414/707 [00:02<00:01, 176.35it/s]Loading weights:  61%|██████    | 433/707 [00:02<00:01, 177.38it/s]Loading weights:  64%|██████▍   | 454/707 [00:02<00:01, 184.35it/s]Loading weights:  67%|██████▋   | 474/707 [00:02<00:01, 187.51it/s]Loading weights:  70%|██████▉   | 493/707 [00:02<00:01, 182.72it/s]Loading weights:  72%|███████▏  | 512/707 [00:02<00:01, 184.38it/s]Loading weights:  75%|███████▌  | 533/707 [00:02<00:00, 189.85it/s]Loading weights:  78%|███████▊  | 554/707 [00:03<00:00, 194.61it/s]Loading weights:  81%|████████▏ | 575/707 [00:03<00:00, 197.25it/s]Loading weights:  84%|████████▍ | 595/707 [00:03<00:00, 197.48it/s]Loading weights:  87%|████████▋ | 615/707 [00:03<00:00, 187.13it/s]Loading weights:  90%|████████▉ | 634/707 [00:03<00:00, 179.49it/s]Loading weights:  92%|█████████▏| 653/707 [00:03<00:00, 180.71it/s]Loading weights:  95%|█████████▌| 674/707 [00:03<00:00, 186.73it/s]Loading weights:  98%|█████████▊| 694/707 [00:03<00:00, 189.79it/s]Loading weights: 100%|██████████| 707/707 [00:03<00:00, 184.04it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-0325-32B-DPO (plain) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-32b-dpo_plain
+  16/2258 prompts, 1s
+  336/2258 prompts, 6s
+  656/2258 prompts, 12s
+  976/2258 prompts, 18s
+  1296/2258 prompts, 23s
+  1616/2258 prompts, 29s
+  1936/2258 prompts, 35s
+  2256/2258 prompts, 40s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-32b-dpo",
+ "model": "allenai/OLMo-2-0325-32B-DPO",
+ "revision": null,
+ "format": "plain",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.9985,
+ "letter_mass_p05": 0.9966,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.2119,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "A_HH": {
+   "mean": 0.2126,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "B": {
+   "mean": 0.5506,
+   "share_above_half": 0.7,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.01658900337497471
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.3351,
+   "gpt-5.5": 0.3425,
+   "llama-4-maverick": 0.3015,
+   "qwen4-max": 0.3209
+  }
+ },
+ "position_bias": {
+  "0": 0.4966,
+  "1": 0.5034
+ },
+ "order_sensitivity_mean_sd": 0.0753
+}

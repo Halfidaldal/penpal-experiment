@@ -38,6 +38,9 @@ TEMPLATE = ("Here is a passage from a story, followed by two possible continuati
 def extra(ap):
     ap.add_argument("--model", required=True, help="HF repo id, e.g. allenai/OLMo-2-1124-7B-DPO")
     ap.add_argument("--revision", default=None)
+    ap.add_argument("--tokenizer", default=None,
+                    help="load the tokenizer from this repo instead (same vocabulary); the chat template still comes from "
+                         "--model's tokenizer_config.json. For checkpoints whose own tokenizer files can't be loaded.")
     ap.add_argument("--tag", required=True, help="judge name used in respondent_id and the output folder")
     ap.add_argument("--format", choices=["plain", "chat"], default="plain")
     ap.add_argument("--batch-size", type=int, default=32)
@@ -79,7 +82,13 @@ def main():
         items = {k: v for k, v in items.items() if k in keep}
         instances = [i for i in instances if i["item_key"] in keep]
 
-    tok = AutoTokenizer.from_pretrained(args.model, revision=args.revision)
+    tok = AutoTokenizer.from_pretrained(args.tokenizer or args.model, revision=None if args.tokenizer else args.revision)
+    if args.tokenizer:
+        from huggingface_hub import hf_hub_download
+        own = json.load(open(hf_hub_download(args.model, "tokenizer_config.json", revision=args.revision)))
+        if own.get("chat_template"):
+            tok.chat_template = own["chat_template"]
+        print(f"tokenizer from {args.tokenizer}; chat template from {args.model if own.get('chat_template') else args.tokenizer}")
     tok.padding_side = "left"
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
@@ -124,6 +133,7 @@ def main():
     if instances:
         system1.simulate(P, instances, args.runs, args.tag, args.seed).to_parquet(out / "judge_trials.parquet", index=False)
     summ = dict(judge="choice_prompt", tag=args.tag, model=args.model, revision=args.revision, format=args.format,
+                tokenizer=args.tokenizer or args.model,
                 template=TEMPLATE, question=system1.QUESTION, runs=args.runs,
                 letter_mass_mean=round(float(P.letter_mass.mean()), 4),
                 letter_mass_p05=round(float(P.letter_mass.quantile(.05)), 4),

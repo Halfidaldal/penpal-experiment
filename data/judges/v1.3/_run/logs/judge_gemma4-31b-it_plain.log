@@ -1,0 +1,54 @@
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1188 [00:00<04:32,  4.36it/s]Loading weights:   1%|▏         | 16/1188 [00:00<00:19, 60.16it/s]Loading weights:   3%|▎         | 33/1188 [00:00<00:11, 97.08it/s]Loading weights:   4%|▍         | 48/1188 [00:00<00:11, 100.20it/s]Loading weights:   6%|▌         | 69/1188 [00:00<00:08, 130.09it/s]Loading weights:   7%|▋         | 84/1188 [00:00<00:08, 135.50it/s]Loading weights:   9%|▊         | 103/1188 [00:00<00:07, 143.63it/s]Loading weights:  11%|█         | 131/1188 [00:01<00:06, 174.04it/s]Loading weights:  13%|█▎        | 155/1188 [00:01<00:05, 189.28it/s]Loading weights:  15%|█▍        | 175/1188 [00:01<00:06, 162.05it/s]Loading weights:  16%|█▌        | 193/1188 [00:01<00:05, 166.38it/s]Loading weights:  18%|█▊        | 211/1188 [00:01<00:05, 168.74it/s]Loading weights:  19%|█▉        | 229/1188 [00:01<00:06, 149.61it/s]Loading weights:  21%|██        | 249/1188 [00:01<00:05, 157.06it/s]Loading weights:  22%|██▏       | 266/1188 [00:01<00:05, 157.12it/s]Loading weights:  24%|██▍       | 283/1188 [00:01<00:06, 149.87it/s]Loading weights:  25%|██▌       | 299/1188 [00:02<00:06, 145.95it/s]Loading weights:  27%|██▋       | 318/1188 [00:02<00:05, 151.79it/s]Loading weights:  28%|██▊       | 334/1188 [00:02<00:05, 148.89it/s]Loading weights:  30%|██▉       | 351/1188 [00:02<00:05, 152.43it/s]Loading weights:  31%|███       | 367/1188 [00:02<00:05, 139.57it/s]Loading weights:  33%|███▎      | 387/1188 [00:02<00:05, 153.72it/s]Loading weights:  34%|███▍      | 403/1188 [00:02<00:05, 154.36it/s]Loading weights:  35%|███▌      | 419/1188 [00:02<00:05, 141.08it/s]Loading weights:  37%|███▋      | 434/1188 [00:03<00:05, 143.23it/s]Loading weights:  38%|███▊      | 449/1188 [00:03<00:05, 137.17it/s]Loading weights:  39%|███▉      | 463/1188 [00:03<00:05, 136.59it/s]Loading weights:  40%|████      | 477/1188 [00:03<00:05, 128.63it/s]Loading weights:  42%|████▏     | 498/1188 [00:03<00:04, 138.57it/s]Loading weights:  44%|████▎     | 517/1188 [00:03<00:04, 148.21it/s]Loading weights:  45%|████▍     | 532/1188 [00:03<00:04, 146.13it/s]Loading weights:  46%|████▌     | 547/1188 [00:03<00:04, 142.66it/s]Loading weights:  48%|████▊     | 566/1188 [00:03<00:04, 155.39it/s]Loading weights:  49%|████▉     | 582/1188 [00:04<00:03, 152.80it/s]Loading weights:  50%|█████     | 598/1188 [00:04<00:03, 151.30it/s]Loading weights:  52%|█████▏    | 614/1188 [00:04<00:04, 143.23it/s]Loading weights:  53%|█████▎    | 630/1188 [00:04<00:03, 147.42it/s]Loading weights:  55%|█████▍    | 650/1188 [00:04<00:03, 161.68it/s]Loading weights:  56%|█████▌    | 667/1188 [00:04<00:03, 153.24it/s]Loading weights:  57%|█████▋    | 683/1188 [00:04<00:03, 149.55it/s]Loading weights:  59%|█████▉    | 699/1188 [00:04<00:03, 152.40it/s]Loading weights:  61%|██████    | 725/1188 [00:04<00:02, 181.49it/s]Loading weights:  63%|██████▎   | 744/1188 [00:05<00:02, 159.60it/s]Loading weights:  64%|██████▍   | 761/1188 [00:05<00:02, 156.42it/s]Loading weights:  65%|██████▌   | 778/1188 [00:05<00:02, 157.10it/s]Loading weights:  67%|██████▋   | 795/1188 [00:05<00:02, 149.48it/s]Loading weights:  69%|██████▉   | 822/1188 [00:05<00:02, 160.42it/s]Loading weights:  85%|████████▍ | 1006/1188 [00:05<00:00, 581.34it/s]Loading weights: 100%|██████████| 1188/1188 [00:05<00:00, 207.71it/s]
+v1.3: 1129 items, 2258 prompts, google/gemma-4-31B-it (plain) -> /work/12420199/penpal-reception/data/judges/v1.3/gemma4-31b-it_plain
+  16/2258 prompts, 1s
+  336/2258 prompts, 8s
+  656/2258 prompts, 15s
+  976/2258 prompts, 22s
+  1296/2258 prompts, 30s
+  1616/2258 prompts, 37s
+  1936/2258 prompts, 44s
+  2256/2258 prompts, 51s
+{
+ "judge": "choice_prompt",
+ "tag": "gemma4-31b-it",
+ "model": "google/gemma-4-31B-it",
+ "revision": null,
+ "format": "plain",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.8702,
+ "letter_mass_p05": 0.1491,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.2472,
+   "share_above_half": 0.075,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.946500560734421e-08
+  },
+  "A_HH": {
+   "mean": 0.3434,
+   "share_above_half": 0.2,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.0001821658297558315
+  },
+  "B": {
+   "mean": 0.4931,
+   "share_above_half": 0.45,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.6358280026288412
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.3874,
+   "gpt-5.5": 0.344,
+   "llama-4-maverick": 0.3222,
+   "qwen4-max": 0.3927
+  }
+ },
+ "position_bias": {
+  "0": 0.813,
+  "1": 0.187
+ },
+ "order_sensitivity_mean_sd": 0.3151
+}

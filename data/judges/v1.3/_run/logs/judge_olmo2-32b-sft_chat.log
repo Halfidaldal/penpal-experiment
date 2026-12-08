@@ -1,0 +1,56 @@
+tokenizer from allenai/OLMo-2-0325-32B-DPO; chat template from allenai/OLMo-2-0325-32B-SFT
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 2/707 [00:00<00:36, 19.43it/s]Loading weights:   2%|▏         | 16/707 [00:00<00:08, 85.62it/s]Loading weights:   5%|▌         | 37/707 [00:00<00:04, 140.01it/s]Loading weights:   8%|▊         | 59/707 [00:00<00:03, 162.16it/s]Loading weights:  11%|█▏        | 81/707 [00:00<00:03, 174.18it/s]Loading weights:  14%|█▍        | 102/707 [00:00<00:03, 183.51it/s]Loading weights:  17%|█▋        | 121/707 [00:00<00:03, 182.17it/s]Loading weights:  20%|█▉        | 140/707 [00:00<00:03, 166.34it/s]Loading weights:  22%|██▏       | 158/707 [00:01<00:03, 161.01it/s]Loading weights:  25%|██▌       | 179/707 [00:01<00:03, 168.65it/s]Loading weights:  28%|██▊       | 197/707 [00:01<00:03, 164.46it/s]Loading weights:  30%|███       | 214/707 [00:01<00:03, 152.41it/s]Loading weights:  33%|███▎      | 235/707 [00:01<00:02, 161.91it/s]Loading weights:  36%|███▌      | 256/707 [00:01<00:02, 166.09it/s]Loading weights:  39%|███▊      | 273/707 [00:01<00:02, 165.57it/s]Loading weights:  41%|████      | 291/707 [00:01<00:02, 162.38it/s]Loading weights:  44%|████▍     | 312/707 [00:01<00:02, 174.94it/s]Loading weights:  47%|████▋     | 333/707 [00:02<00:02, 180.36it/s]Loading weights:  50%|████▉     | 352/707 [00:02<00:02, 176.25it/s]Loading weights:  52%|█████▏    | 370/707 [00:02<00:02, 160.97it/s]Loading weights:  55%|█████▌    | 389/707 [00:02<00:01, 162.97it/s]Loading weights:  58%|█████▊    | 410/707 [00:02<00:01, 166.83it/s]Loading weights:  60%|██████    | 427/707 [00:02<00:01, 161.70it/s]Loading weights:  63%|██████▎   | 444/707 [00:02<00:01, 157.72it/s]Loading weights:  66%|██████▌   | 464/707 [00:02<00:01, 168.93it/s]Loading weights:  68%|██████▊   | 482/707 [00:02<00:01, 159.49it/s]Loading weights:  71%|███████   | 499/707 [00:03<00:01, 161.78it/s]Loading weights:  74%|███████▎  | 521/707 [00:03<00:01, 170.22it/s]Loading weights:  77%|███████▋  | 542/707 [00:03<00:00, 179.75it/s]Loading weights:  79%|███████▉  | 561/707 [00:03<00:00, 173.18it/s]Loading weights:  82%|████████▏ | 579/707 [00:03<00:00, 159.74it/s]Loading weights:  84%|████████▍ | 597/707 [00:03<00:00, 164.48it/s]Loading weights:  87%|████████▋ | 614/707 [00:03<00:00, 158.15it/s]Loading weights:  89%|████████▉ | 631/707 [00:03<00:00, 154.92it/s]Loading weights:  92%|█████████▏| 651/707 [00:03<00:00, 167.06it/s]Loading weights:  94%|█████████▍| 668/707 [00:04<00:00, 153.86it/s]Loading weights:  97%|█████████▋| 686/707 [00:04<00:00, 152.57it/s]Loading weights: 100%|██████████| 707/707 [00:04<00:00, 163.33it/s]
+v1.3: 1129 items, 2258 prompts, allenai/OLMo-2-0325-32B-SFT (chat) -> /work/12420199/penpal-reception/data/judges/v1.3/olmo2-32b-sft_chat
+  16/2258 prompts, 1s
+  336/2258 prompts, 7s
+  656/2258 prompts, 13s
+  976/2258 prompts, 19s
+  1296/2258 prompts, 25s
+  1616/2258 prompts, 31s
+  1936/2258 prompts, 37s
+  2256/2258 prompts, 43s
+{
+ "judge": "choice_prompt",
+ "tag": "olmo2-32b-sft",
+ "model": "allenai/OLMo-2-0325-32B-SFT",
+ "revision": null,
+ "format": "chat",
+ "tokenizer": "allenai/OLMo-2-0325-32B-DPO",
+ "question": "Which continuation do you think is best?",
+ "runs": 10,
+ "letter_mass_mean": 0.5461,
+ "letter_mass_p05": 0.3813,
+ "n_items": 1129,
+ "n_targets": 120,
+ "p_real_frozen": {
+  "A_HA": {
+   "mean": 0.3402,
+   "share_above_half": 0.025,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 7.457856554538012e-11
+  },
+  "A_HH": {
+   "mean": 0.3623,
+   "share_above_half": 0.05,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 1.4933903003111482e-09
+  },
+  "B": {
+   "mean": 0.536,
+   "share_above_half": 0.725,
+   "n_targets": 40,
+   "sign_test_p_vs_half": 0.006426576095691416
+  },
+  "by_generator_model": {
+   "claude-sonnet-5-5": 0.4092,
+   "gpt-5.5": 0.4253,
+   "llama-4-maverick": 0.4076,
+   "qwen4-max": 0.4086
+  }
+ },
+ "position_bias": {
+  "0": 0.4797,
+  "1": 0.5203
+ },
+ "order_sensitivity_mean_sd": 0.0649
+}

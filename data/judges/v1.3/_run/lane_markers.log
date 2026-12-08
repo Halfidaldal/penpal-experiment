@@ -1,0 +1,10 @@
+env surp ok 16:13:55
+env emb ok 16:13:55
+ok Kingsoft-LLM/QZhou-Embedding
+ok google/gemma-4-12B
+ok google/gemma-4-31B
+ok sentence-transformers/paraphrase-multilingual-mpnet-base-v2
+embed done 16:23:46
+surprisal done 16:27:17
+merge done
+MARKERS DONE
