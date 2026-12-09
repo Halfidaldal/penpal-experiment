@@ -35,6 +35,8 @@ All analyses are estimated separately for each of the four judges on the same 1,
   - *EMNLP markers (4):* contextual novelty `novelty_g31b` $= s(T \mid C) - s(T \mid \text{BOS} + \text{"Speaker:"})$ in mean bits/token under `google/gemma-4-31B` (higher = more surprising in the story context relative to standalone phrasing; `novelty_g12b` uses `gemma-4-12B` for robustness); lag-1 semantic distance `sem_dist_prev` $= 1 - \cos(e_{\text{opt}}, e_{\text{prev}})$ using normalized `Kingsoft-LLM/QZhou-Embedding` vectors; affective `valence` projected via `paraphrase-multilingual-mpnet-base-v2`; and `valence_mismatch` $= |\text{valence}_{\text{opt}} - \text{valence}_{\text{prev}}|$.
   - *Surface controls (8):* character length `n_chars` (raw pair-difference SD $= 2.56$ characters after the $\pm 5\%$ caliper), mean characters per word `word_len`, mean English log word frequency `zipf` (`wordfreq` Zipf scale), type-token ratio `ttr`, function-word fraction `stop_share`, punctuation density `punct_per_word`, `flesch` reading ease (`textstat`), and story-prefix lexical novelty `lex_novelty_full` (share of content words absent from all preceding turns).
 
+- **Two-term surprisal decomposition (main result, Section 5):** novelty is a difference of two surprisals, so its single weight can hide two opposite pressures. Section 5 replaces `d_novelty_g31b` with its components, in-context surprisal `d_surp_ctx_g31b` $= s(T \mid C)$ and context-free surprisal `d_surp_bos_g31b` $= s(T \mid \text{BOS} + \text{"Speaker:"})$, both from `gemma-4-31B` and standardised like every other $\Delta$. Because $\Delta_{\text{novelty}} = \Delta_{\text{ctx}} - \Delta_{\text{bos}}$ in raw bits, the same model can be rewritten as novelty plus in-context surprisal, which shows how much of the penalty is on novelty and how much is on in-context surprisal over and above novelty.
+
 - **Core mixed-effects specification:** Because pairs are clustered within 120 targets nested inside 98 stories and paired against four alternative generator models (`alt_model`), all primary models are fit by REML as:
   $$y_{ijk} = \beta_0 + \gamma\,\text{human}_{jk} + \sum_{m} \beta_m \Delta_{m,ijk} + \alpha_{g(ijk)} + v_k + u_{jk} + \varepsilon_{ijk}$$
   with fixed effects $\alpha_g$ for `alt_model` and nested random intercepts $v_k \sim \mathcal{N}(0, \sigma_{\text{story}}^2)$ and $u_{jk} \sim \mathcal{N}(0, \sigma_{\text{target}}^2)$ (`(1 | story_id / target_id)`). Fixed-effect $p$-values use Satterthwaite degrees of freedom (`lmerTest`).
@@ -75,8 +77,11 @@ surf <- c(
   "d_n_chars", "d_word_len", "d_zipf", "d_ttr",
   "d_stop_share", "d_punct_per_word", "d_flesch", "d_lex_novelty_full"
 )
+# Two-term version of the EMNLP block: novelty replaced by its two surprisal terms
+e2t <- c("d_surp_ctx_g31b", "d_surp_bos_g31b", emnlp[-1])
 measures <- c(
-  "novelty_g31b", "novelty_g12b", "sem_dist_prev", "valence_mismatch",
+  "novelty_g31b", "novelty_g12b", "surp_ctx_g31b", "surp_bos_g31b",
+  "sem_dist_prev", "valence_mismatch",
   "valence", "n_chars", "word_len", "zipf", "ttr",
   "stop_share", "punct_per_word", "flesch", "lex_novelty_full"
 )
@@ -148,6 +153,8 @@ ALL <- bind_rows(PZ)
 
 # Core REML mixed-model helpers with alt_model + (1 | story_id / target_id)
 rhs <- function(...) paste(c(...), collapse = " + ")
+rng <- function(x, d = 2) sprintf(paste0("%.", d, "f to %.", d, "f"), min(x), max(x))
+rngd <- function(x, d = 3) sprintf(paste0("%.", d, "f–%.", d, "f"), min(x), max(x))
 fit_ctrl <- lmerControl(
   check.conv.singular = .makeCC(action = "ignore", tol = 1e-4)
 )
@@ -209,6 +216,15 @@ boot_judge <- function(P) {
       "+ (1 | story_id/target_id)"
     )
   )
+  f_tt <- as.formula(
+    paste("y ~ human + alt_model +", rhs(e2t), "+ (1 | story_id/target_id)")
+  )
+  f_tt_all <- as.formula(
+    paste(
+      "y ~ human + alt_model +", rhs(e2t, surf),
+      "+ (1 | story_id/target_id)"
+    )
+  )
   f_b_em  <- as.formula(paste("y ~ alt_model +", rhs(emnlp), "+ (1 | target_id)"))
   f_b_sf  <- as.formula(paste("y ~ alt_model +", rhs(surf), "+ (1 | target_id)"))
   f_b_all <- as.formula(
@@ -226,6 +242,8 @@ boot_judge <- function(P) {
     ge <- fixef(lmer(f_em,   D, control = fast_ctrl))[["human"]]
     gs <- fixef(lmer(f_sf,   D, control = fast_ctrl))[["human"]]
     ga <- fixef(lmer(f_all,  D, control = fast_ctrl))[["human"]]
+    gt <- fixef(lmer(f_tt,   D, control = fast_ctrl))[["human"]]
+    gta <- fixef(lmer(f_tt_all, D, control = fast_ctrl))[["human"]]
 
     h0 <- fixef(lmer(f_hh0, D, control = fast_ctrl))[c("hh", "ha")]
     h1 <- fixef(lmer(f_hh1, D, control = fast_ctrl))[c("hh", "ha")]
@@ -252,9 +270,11 @@ boot_judge <- function(P) {
       ha = 1 - h1[["ha"]] / h0[["ha"]],
       ba_em = b_sh(f_b_em),
       ba_sf = b_sh(f_b_sf),
-      ba_all = b_sh(f_b_all)
+      ba_all = b_sh(f_b_all),
+      tt = 1 - gt / g0,
+      tt_all = 1 - gta / g0
     )
-  }, numeric(11L))
+  }, numeric(13L))
 }
 
 # Run 500 story-cluster bootstrap replicates on a PSOCK cluster
@@ -262,7 +282,7 @@ boot_judge <- function(P) {
 cl <- makePSOCKcluster(min(4L, detectCores()))
 invisible(clusterEvalQ(cl, library(lme4)))
 clusterExport(
-  cl, c("boot_draws", "emnlp", "surf", "rhs", "fast_ctrl", "boot_judge"),
+  cl, c("boot_draws", "emnlp", "surf", "e2t", "rhs", "fast_ctrl", "boot_judge"),
   envir = environment()
 )
 BOOT <- parLapply(cl, PZ, boot_judge)
@@ -490,7 +510,97 @@ U |>
   mutate(across(where(is.numeric), \(x) round(x, 3)))
 ```
 
-## 5. Anchored on the AI-vs-AI pairs
+## 5. Splitting novelty: in-context against context-free surprisal
+
+Novelty is in-context surprisal minus context-free surprisal, so a single novelty weight could hide two pressures pulling in opposite directions. Here the 4-marker EMNLP block keeps semantic distance, valence and valence mismatch, and replaces `d_novelty_g31b` with its two terms (`d_surp_ctx_g31b`, `d_surp_bos_g31b`). Everything else is as in Section 3: `alt_model` fixed effects, `(1 | story_id / target_id)`, REML, shares with 95% story-cluster bootstrap CIs.
+
+```{r two-term-diffs}
+# How the two terms differ between real turns and alternatives (SD units)
+P0 <- PZ[["Kev-27B"]]
+tt_diffs <- P0 |>
+  group_by(type) |>
+  summarise(across(c(d_novelty_g31b, d_surp_ctx_g31b, d_surp_bos_g31b), mean), .groups = "drop")
+r_ctx_bos <- cor(P0$d_surp_ctx_g31b, P0$d_surp_bos_g31b)
+vif_tt <- diag(solve(cor(as.matrix(P0[, c(e2t, surf)]))))[c("d_surp_ctx_g31b", "d_surp_bos_g31b")]
+tt_diffs |> mutate(across(where(is.numeric), \(x) round(x, 2)))
+```
+
+```{r two-term}
+# Weights: the two surprisal terms, and the same model reparametrised as
+# novelty + in-context surprisal (identical fit, since novelty = ctx - bos in raw bits)
+e2r <- c("d_novelty_g31b", "d_surp_ctx_g31b", emnlp[-1])
+TT <- imap_dfr(PZ, function(P, j) {
+  m2 <- fit(rhs("human", e2t), P)
+  m2r <- fit(rhs("human", e2r), P)
+  m2a <- fit(rhs("human", e2t, surf), P)
+  bind_rows(
+    co(m2, "d_surp_ctx_g31b") |> mutate(term = "in-context surprisal", model = "EMNLP"),
+    co(m2, "d_surp_bos_g31b") |> mutate(term = "context-free surprisal", model = "EMNLP"),
+    co(m2r, "d_novelty_g31b") |> mutate(term = "novelty", model = "EMNLP, reparametrised"),
+    co(m2r, "d_surp_ctx_g31b") |> mutate(term = "in-context surprisal beyond novelty", model = "EMNLP, reparametrised"),
+    co(m2a, "d_surp_ctx_g31b") |> mutate(term = "in-context surprisal", model = "EMNLP + surface"),
+    co(m2a, "d_surp_bos_g31b") |> mutate(term = "context-free surprisal", model = "EMNLP + surface")
+  ) |> mutate(judge = j)
+})
+write.csv(TT, "out/05_two_term_weights.csv", row.names = FALSE)
+
+TT |>
+  mutate(cell = sprintf("%.2f [%.2f, %.2f]", b, lo, hi)) |>
+  select(model, term, judge, cell) |>
+  pivot_wider(names_from = judge, values_from = cell)
+```
+
+```{r two-term-share}
+# Explained share: novelty version against two-term version, with bootstrap CIs
+TTS <- imap_dfr(PZ, function(P, j) {
+  g0 <- fixef(fit("human", P))[["human"]]
+  sh <- function(fs) 1 - fixef(fit(rhs("human", fs), P))[["human"]] / g0
+  tibble(
+    judge = j,
+    model = c("EMNLP (novelty)", "EMNLP (two-term)", "EMNLP + surface (novelty)", "EMNLP + surface (two-term)"),
+    share = c(sh(emnlp), sh(e2t), sh(c(emnlp, surf)), sh(c(e2t, surf))),
+    lo = c(ci_lo(j, "emnlp"), ci_lo(j, "tt"), ci_lo(j, "all"), ci_lo(j, "tt_all")),
+    hi = c(ci_hi(j, "emnlp"), ci_hi(j, "tt"), ci_hi(j, "all"), ci_hi(j, "tt_all"))
+  )
+})
+write.csv(TTS, "out/05_two_term_share.csv", row.names = FALSE)
+
+TTS |>
+  transmute(model, judge, cell = sprintf("%.3f [%.3f, %.3f]", share, lo, hi)) |>
+  pivot_wider(names_from = judge, values_from = cell)
+```
+
+```{r two-term-hh-ha}
+# Where the gain comes from: share of the A_HA and A_HH penalties, novelty against two-term
+TTH <- imap_dfr(PZ, function(P, j) {
+  m0 <- fixef(fit("hh + ha", P))
+  map_dfr(list(`EMNLP (novelty)` = emnlp, `EMNLP (two-term)` = e2t), function(fs) {
+    m1 <- fixef(fit(rhs("hh + ha", fs), P))
+    tibble(type = c("A_HA", "A_HH"), share = 1 - m1[c("ha", "hh")] / m0[c("ha", "hh")])
+  }, .id = "model") |> mutate(judge = j)
+})
+write.csv(TTH, "out/05_two_term_hh_ha.csv", row.names = FALSE)
+
+TTH |>
+  mutate(share = round(share, 3)) |>
+  pivot_wider(names_from = judge, values_from = share)
+```
+
+```{r two-term-text, include = FALSE}
+w <- \(t, m = "EMNLP") filter(TT, term == t, model == m)$b
+s2 <- \(m) filter(TTS, model == m)$share
+hh2 <- \(m, tp) filter(TTH, model == m, type == tp)$share
+```
+
+**Result.** Split into its two terms, novelty behaves very differently. Every judge penalises **in-context surprisal** (`r rng(w("in-context surprisal"))` log-odds per SD) and, holding that fixed, rewards **context-free surprisal** (`r rng(w("context-free surprisal"))`). All eight weights are far from zero, and the pattern survives adding the 8 surface measures (in-context `r rng(w("in-context surprisal", "EMNLP + surface"))`, context-free `r rng(w("context-free surprisal", "EMNLP + surface"))`). The penalty is largest for `Jev 1.14` and smallest for `Kev-4B`, in the same order as the overall rejection.
+
+**What the two weights mean together.** The two Δs are correlated (*r* = `r sprintf("%.2f", r_ctx_bos)`; VIF `r sprintf("%.1f", min(vif_tt))`–`r sprintf("%.1f", max(vif_tt))` in the 13-measure model), so the context-free weight is not a reward for unusual wording as such. It is a weight *at fixed in-context surprisal*: between two options that are equally predictable from the story, the judge prefers the one that is less predictable on its own, that is, the one whose predictability comes from the story rather than from generic phrasing. The reparametrised rows make this explicit: the same model is a penalty on novelty (`r rng(w("novelty", "EMNLP, reparametrised"))`) plus an additional penalty on in-context surprisal beyond novelty (`r rng(w("in-context surprisal beyond novelty", "EMNLP, reparametrised"))`). In short, the judges want continuations that the story makes predictable. Both kinds of surprise are penalised: the break with the context (the novelty weight) and surprise in the turn's own wording at fixed novelty (the extra in-context weight). For the larger judges the novelty penalty is the bigger of the two; for `Kev-4B` they are about equal.
+
+**Why the explained share rises.** With the two terms, the EMNLP block explains `r rng(s2("EMNLP (two-term)"), 3)` of the rejection, against `r rng(s2("EMNLP (novelty)"), 3)` with novelty alone; with the surface measures it is `r rng(s2("EMNLP + surface (two-term)"), 3)` against `r rng(s2("EMNLP + surface (novelty)"), 3)`. The gain is largest for the smallest judge (`Kev-4B`). The by-type split shows where it comes from. Human turns in `A_HH` stories are barely more novel than their alternatives (`r sprintf("%+.2f", tt_diffs$d_novelty_g31b[tt_diffs$type == "A_HH"])` SD), but they are less predictable in context (`r sprintf("%+.2f", tt_diffs$d_surp_ctx_g31b[tt_diffs$type == "A_HH"])` SD), because they are also less predictable on their own (`r sprintf("%+.2f", tt_diffs$d_surp_bos_g31b[tt_diffs$type == "A_HH"])` SD). Novelty, a difference, cancels this out; the two-term model does not. Across judges, the share of the `A_HH` penalty explained moves from `r rngd(hh2("EMNLP (novelty)", "A_HH"))` to `r rngd(hh2("EMNLP (two-term)", "A_HH"))`, and the `A_HA` share from `r rngd(hh2("EMNLP (novelty)", "A_HA"))` to `r rngd(hh2("EMNLP (two-term)", "A_HA"))`. Most of the `A_HH` penalty is still unexplained.
+
+**Link to the EMNLP paper.** In production, human turns bring material the story could not predict. These judges penalise exactly that: the more a continuation's surprise survives the story context, the less they choose it. The decomposition still leaves most of the rejection unexplained (Sections 3 and 7), so this is the clearest *measurable* part of it, not the whole of it.
+
+## 6. Anchored on the AI-vs-AI pairs
 
 To ensure that feature weights are not absorbing variance confounded with `human`, we fit `y ~ Δs + alt_model + (1 | target_id)` strictly on `B` pairs (`human == 0`, $n = 330$ pairs across 40 targets from 40 distinct stories, where `story_id` and `target_id` coincide) and project fixed-effect predictions (`re.form = NA`) out-of-domain onto `A_HA` and `A_HH` pairs. For each human condition, **share reproduced** is $(\overline{\hat{y}}_{\text{type}} - \overline{\hat{y}}_B) / (\overline{y}_{\text{type}} - \overline{y}_B)$, reported below alongside its 95% story-cluster bootstrap CI and the pair-level correlation `r_pred_obs` between predicted and observed log-odds. Because `B` comprises 40 targets and spans the round-1 vs. 2026 generator shift on surface punctuation/valence (Section 2), confidence intervals are wider and projections onto `A_HH` (where novelty gaps are near zero) hover around zero, whereas projections onto `A_HA` reproduce `15.5–22.0%` of the rejection with the 4 EMNLP markers (`9.6–22.4%` with all 12 measures).
 
@@ -542,7 +652,7 @@ BA |>
   )
 ```
 
-## 6. HH against HA stories
+## 7. HH against HA stories
 
 Splitting `human` into separate `A_HH` (`hh`) and `A_HA` (`ha`) indicators relative to `B` directly tests whether the much larger novelty gap in `A_HA` (+1.05 SD vs. +0.07 SD in `A_HH`) translates into greater attenuation. Across all four judges, the 12 measures explain **25–30%** of the `A_HA` penalty (with 95% bootstrap CIs bounded well above zero), compared to only **2–11%** of the `A_HH` penalty (whose 95% CIs all straddle zero), confirming that measurable novelty divergence accounts for a substantial fraction of `A_HA` rejection while `A_HH` rejection remains largely unexplained by these features.
 
@@ -572,7 +682,7 @@ HH |>
   )
 ```
 
-## 7. Robustness and the simple baseline
+## 8. Robustness and the simple baseline
 
 We check sensitivity of the explained share ($1 - \gamma/\gamma_0$) across eight rows (two primary reference models and six sensitivity checks, shown as rows with judges as columns):
 
@@ -634,9 +744,9 @@ RB |>
   pivot_wider(names_from = judge, values_from = share)
 ```
 
-## 8. Summary for the paper
+## 9. Summary for the paper
 
-The table below consolidates all headline metrics for the 4-page paper (with metrics as rows and judges as columns): target-level mean $P(\text{real})$ by condition (Section 1), unadjusted rejection $\gamma_0$ and pooled explained shares with 95% story-cluster bootstrap CIs (Section 3), split in-sample explained shares for `A_HA` vs. `A_HH` (Section 6), and out-of-domain B-anchored shares for `A_HA` vs. `A_HH` (Section 5).
+The table below consolidates all headline metrics for the 4-page paper (with metrics as rows and judges as columns): target-level mean $P(\text{real})$ by condition (Section 1), unadjusted rejection $\gamma_0$ and pooled explained shares with 95% story-cluster bootstrap CIs (Section 3), the two-term surprisal shares and weights (Section 5), split in-sample explained shares for `A_HA` vs. `A_HH` (Section 7), and out-of-domain B-anchored shares for `A_HA` vs. `A_HH` (Section 6).
 
 ```{r summary}
 # Assemble compact judge-by-metric summary table with ASCII/PDF-safe labels
@@ -661,6 +771,22 @@ S_wide <- desc |>
       mutate(str = sprintf("%.3f [%.3f, %.3f]", share, share_lo, share_hi)) |>
       select(judge, model, str) |>
       pivot_wider(names_from = model, values_from = str),
+    by = "judge"
+  ) |>
+  left_join(
+    TTS |>
+      filter(grepl("two-term", model)) |>
+      mutate(str = sprintf("%.3f [%.3f, %.3f]", share, lo, hi), model = paste0("tt_", sub(" \\(two-term\\)", "", model))) |>
+      select(judge, model, str) |>
+      pivot_wider(names_from = model, values_from = str),
+    by = "judge"
+  ) |>
+  left_join(
+    TT |>
+      filter(model == "EMNLP") |>
+      mutate(str = sprintf("%.2f [%.2f, %.2f]", b, lo, hi), term = paste0("w_", term)) |>
+      select(judge, term, str) |>
+      pivot_wider(names_from = term, values_from = str),
     by = "judge"
   ) |>
   left_join(
@@ -696,6 +822,10 @@ S_disp <- S_wide |>
     `Share: EMNLP [95% CI]` = `EMNLP markers`,
     `Share: surface [95% CI]` = surface,
     `Share: EMNLP + surface [95% CI]` = `EMNLP + surface`,
+    `Share: EMNLP, two-term [95% CI]` = `tt_EMNLP`,
+    `Share: EMNLP + surface, two-term [95% CI]` = `tt_EMNLP + surface`,
+    `Weight: in-context surprisal [95% CI]` = `w_in-context surprisal`,
+    `Weight: context-free surprisal [95% CI]` = `w_context-free surprisal`,
     `Share (EMNLP + surface): A_HA` = insample_A_HA,
     `Share (EMNLP + surface): A_HH` = insample_A_HH,
     `B-anchored (EMNLP + surface): A_HA` = B_anchored_A_HA,
